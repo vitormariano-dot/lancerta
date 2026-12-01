@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lancerta — seu consórcio é crédito. Trate como crédito.</title>
+<meta name="description" content="Lancerta compara o custo efetivo de cada cota de consórcio com as taxas do Banco Central, estima a chance do seu lance e mostra qual cota vale a pena — sem enviar seus dados a ninguém.">
+<meta name="theme-color" content="#070b18">
+<meta property="og:title" content="Lancerta — consórcio como crédito">
+<meta property="og:description" content="CET da cota vs. taxas BCB, simulador de lance, ranking de cotas e fluxo de caixa. Seus dados ficam no seu navegador.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="./"><span class="logo">L</span>Lancerta</a>
+  <div class="links"><a href="#como">Como funciona</a><a href="#recursos">Recursos</a><a href="#comparativo">Comparativo</a><a href="#planos">Planos</a><a href="#corretores">Para corretores</a></div>
+  <a class="btn sm" href="app.html">Abrir demo</a>
+</div></nav>
+
+<header class="hero"><div class="wrap grid g2" style="align-items:center">
+  <div>
+    <span class="pill">● Beta · dados ficam só no seu navegador</span>
+    <h1>Seu consórcio é crédito.<br><span class="grad">Trate como crédito.</span></h1>
+    <p class="lead">O Lancerta calcula o <b>custo efetivo</b> de cada cota — lance embutido, lance em dinheiro e parcelas corrigidas — e compara com o que os bancos cobram segundo o Banco Central. Você vê quanto ofertar, a chance de ser contemplado e quando é melhor outra forma de crédito.</p>
+    <div class="cta"><a class="btn" href="app.html">Testar com dados de exemplo</a><a class="btn ghost" href="#planos">Ver planos</a></div>
+    <p class="small">Sem cadastro. Sem conexão bancária. Nada é enviado para servidor.</p>
+  </div>
+  <div class="mock">
+    <div class="toolbar"><b>Cota Imóvel · Grupo 1001</b><span class="tag-ex">EXEMPLO</span></div>
+    <div class="grid g3" style="margin:14px 0">
+      <div class="kpi"><span class="l">Custo da cota</span><span class="v good">0,56% a.m.</span></div>
+      <div class="kpi"><span class="l">Chance no mês</span><span class="v">70%</span></div>
+      <div class="kpi"><span class="l">Do bolso</span><span class="v">R$ 13,8 mil</span></div>
+    </div>
+    <div class="cmp"><span class="n">Esta cota</span><div class="bar"><i style="width:7%;background:var(--acc)"></i></div><span class="v">0,56%</span></div>
+    <div class="cmp"><span class="n">Imobiliário (BCB)</span><div class="bar"><i style="width:13%;background:var(--acc2)"></i></div><span class="v">0,99%</span></div>
+    <div class="cmp"><span class="n">Consignado (BCB)</span><div class="bar"><i style="width:27%;background:var(--acc2)"></i></div><span class="v">2,11%</span></div>
+    <div class="cmp"><span class="n">Pessoal (BCB)</span><div class="bar"><i style="width:84%;background:var(--bad)"></i></div><span class="v">6,42%</span></div>
+    <div class="verdict ok">✓ Vale dar lance: esta cota sai mais barata que qualquer empréstimo de referência.</div>
+  </div>
+</div></header>
+
+<section id="como"><div class="wrap">
+  <h2>Como funciona</h2><p class="sub">Três passos, cinco minutos, nenhum dado sai do seu aparelho.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ic">1</div><h3>Cadastre suas cotas</h3><p>Carta, taxa de administração, prazo, parcelas pagas, regra de lance embutido e o histórico das últimas assembleias (menor, média e maior lance).</p></div>
+    <div class="card"><div class="ic">2</div><h3>Simule o lance</h3><p>Arraste o embutido de 0 a 30%, some dinheiro e veja na hora a chance por assembleia, a nova parcela e o custo efetivo da cota.</p></div>
+    <div class="card"><div class="ic">3</div><h3>Decida com o ranking</h3><p>O Lancerta ordena as cotas pelo quanto ficam mais baratas que o consignado ou o pessoal — e avisa quando outro crédito sai melhor.</p></div>
+  </div>
+</div></section>
+
+<section id="recursos" style="background:var(--bg2)"><div class="wrap">
+  <h2>Feito para quem usa consórcio como alavanca</h2><p class="sub">Apps de finanças controlam gastos. Simuladores de lance estimam chance. O Lancerta junta as duas coisas com a conta que importa: quanto custa esse dinheiro.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ic">%</div><h3>CET-equivalente da cota</h3><p>A TIR do crédito líquido recebido contra as parcelas restantes, em termos reais e nominais (com IPCA/INCC). Visão marginal ou vida inteira da cota.</p></div>
+    <div class="card"><div class="ic">⚖</div><h3>Comparação com o Banco Central</h3><p>Pessoal, consignado, imobiliário, cheque especial e rotativo, já com IOF financiado. Taxas editáveis para usar a oferta do seu banco.</p></div>
+    <div class="card"><div class="ic">🎯</div><h3>Chance de contemplação</h3><p>Modelo pelo histórico do <b>seu grupo</b> + sorteio, com ajuste sazonal para dezembro e janeiro, quando o 13º engorda os lances.</p></div>
+    <div class="card"><div class="ic">🏆</div><h3>Ranking de cotas</h3><p>Para cada cota: lance mínimo para a chance-alvo, quanto sai do bolso, custo efetivo e veredito contra o crédito alternativo.</p></div>
+    <div class="card"><div class="ic">📈</div><h3>Fluxo de caixa com lances</h3><p>Renda, despesas, 13º, parcelas e lances planejados mês a mês. Mostra o menor saldo e os meses no vermelho antes de você ofertar.</p></div>
+    <div class="card"><div class="ic">🔒</div><h3>Privado por padrão</h3><p>Perfis múltiplos salvos no navegador (localStorage). Exporte e importe um arquivo quando quiser. Sem conta, sem Open Finance obrigatório.</p></div>
+  </div>
+</div></section>
+
+<section id="comparativo"><div class="wrap">
+  <h2>Onde o Lancerta se encaixa</h2><p class="sub">Levantamento em 01/12/2026 nos sites oficiais. Preços podem mudar.</p>
+  <div class="tscroll"><table>
+    <thead><tr><th>Recurso</th><th>Lancerta</th><th>Apps de finanças<br><span class="small">Mobills, Organizze</span></th><th>Calculadoras de lance<br><span class="small">Consorciômetro, Radar</span></th><th>App da administradora<br><span class="small">HSF, Sicoob</span></th><th>Marketplaces de cartas<br><span class="small">Contemplei, Carta Segura</span></th></tr></thead>
+    <tbody>
+      <tr><td>Custo efetivo (CET) da cota</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td><td>Só da carta à venda</td></tr>
+      <tr><td>Compara com taxas BCB de empréstimo</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td></tr>
+      <tr><td>Chance pelo histórico do seu grupo</td><td class="yes">Sim</td><td class="no">Não</td><td>Média de mercado</td><td class="yes">Sim, só 1 administradora</td><td class="no">—</td></tr>
+      <tr><td>Várias cotas e administradoras juntas</td><td class="yes">Sim</td><td>Como despesa</td><td class="no">Uma por vez</td><td class="no">Não</td><td class="no">—</td></tr>
+      <tr><td>Fluxo de caixa com plano de lances</td><td class="yes">Sim</td><td>Só orçamento</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td></tr>
+      <tr><td>Dados só no aparelho</td><td class="yes">Sim</td><td class="no">Nuvem</td><td>—</td><td class="no">Nuvem</td><td class="no">Cadastro</td></tr>
+      <tr><td>Preço</td><td>Grátis · Pro R$ 14,90/mês</td><td>R$ 99,90/ano a R$ 79/mês</td><td>Grátis (gera lead)</td><td>Grátis para cliente</td><td>Comissão na venda</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="planos" style="background:var(--bg2)"><div class="wrap">
+  <h2>Planos</h2><p class="sub">Comece grátis. Pague quando o Lancerta já tiver te poupado juros.</p>
+  <div class="grid g3">
+    <div class="card price-card"><h3>Grátis</h3><div class="price">R$ 0</div>
+      <ul class="ck"><li>Até 2 cotas</li><li>Simulador de lance e chance</li><li>CET vs. taxas BCB</li><li>Dados no navegador</li></ul><a class="btn ghost" href="app.html">Começar</a></div>
+    <div class="card price-card hl"><h3>Pro</h3><div class="price">R$ 14,90 <small>/mês · ou R$ 119/ano</small></div>
+      <ul class="ck"><li>Cotas e perfis ilimitados</li><li>Ranking e plano de lances</li><li>Fluxo de caixa de 36 meses</li><li>Alertas de assembleia e de lance sazonal</li><li>Exportar para PDF e para IAs (Gemini, Claude)</li></ul><a class="btn" href="app.html">Testar o Pro na demo</a></div>
+    <div class="card price-card" id="corretores"><h3>Corretor</h3><div class="price">R$ 129 <small>/consultor/mês</small></div>
+      <ul class="ck"><li>Carteira de clientes</li><li>Relatório "consórcio x empréstimo" com sua marca</li><li>Link de simulação para o cliente</li><li>Histórico de assembleias compartilhado</li><li>Sem fidelidade</li></ul><a class="btn ghost" href="app.html">Ver a demo</a></div>
+  </div>
+  <p class="small" style="margin-top:14px">Preços provisórios de lançamento. Cobrança ainda não ativa nesta versão beta.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>O que é o "custo efetivo" de uma cota?</summary><p class="small">É a taxa mensal que iguala o dinheiro que você recebe na contemplação (carta menos lance embutido, menos o lance em dinheiro) às parcelas que ainda vai pagar. Funciona como o CET de um empréstimo, por isso dá para comparar direto com as taxas do Banco Central.</p></details>
+  <details><summary>Como vocês estimam a chance do meu lance?</summary><p class="small">Com o menor, o médio e o maior lance contemplado das últimas assembleias do seu grupo, mais a chance de sorteio. É uma estimativa, não garantia: os lances dos outros cotistas não são públicos.</p></details>
+  <details><summary>Meus dados vão para algum servidor?</summary><p class="small">Não. Tudo fica no armazenamento local do seu navegador. Se limpar o navegador, os dados somem — exporte um arquivo para guardar.</p></details>
+  <details><summary>O Lancerta vende consórcio?</summary><p class="small">Não. É uma ferramenta de cálculo independente. Se no futuro houver parcerias com administradoras ou marketplaces, elas serão sinalizadas e nunca mudam a ordem do ranking.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p class="disc">O Lancerta é uma ferramenta educativa de cálculo. Não é recomendação de investimento, consultoria (Res. CVM 19 e 20/2021) nem oferta de crédito ou de consórcio. Consórcios são regidos pela Lei 11.795/2008 e supervisionados pelo Banco Central; confira sempre o regulamento do seu grupo. Taxas de referência: médias do Banco Central (pessoa física, set/2026), editáveis.</p>
+  <p>© 2026 Lancerta (nome provisório) · Beta · <a href="app.html">Demo</a></p>
+</div></footer>
+</body></html>

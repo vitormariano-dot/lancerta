@@ -145,5 +145,38 @@
     return out;
   };
 
+
+  // Troca do bem de referência
+  // Hipótese alinhada à Res. BCB 285/2023 art. 30, § único, I: o saldo é recalculado
+  // pelo percentual ainda não amortizado, já com taxa de administração e fundo de reserva.
+  // Lei 11.795/2008 art. 24: o crédito do contemplado é o do bem na assembleia.
+  E.bemFator = c => 1 + (Number(c.taxaAdm || 0) + Number(c.fundoReserva || 0)) / 100;
+  E.bemFrac = function (c) {
+    const n = Math.max(1, Number(c.prazo) || 1);
+    const r = Math.max(1, n - (Number(c.pagas) || 0));
+    return { n, r, f: r / n };
+  };
+  E.inferBem = function (c) {
+    const fat = E.bemFator(c), fr = E.bemFrac(c);
+    const p = Number(c.parcela) || (c.carta * fat / fr.n);
+    return { C1: p * fr.n / fat, S1: p * fr.r, fat, n: fr.n, r: fr.r, p };
+  };
+  E.simBem = function (c, C1, travado, metodo) {
+    const C0 = Number(c.carta) || 0, fat = E.bemFator(c), fr = E.bemFrac(c);
+    const p0 = c.carta * fat / fr.n;
+    const S0 = Number(c.saldoDev) || (C0 * fat * fr.f);
+    const dC = C1 - C0, dS = dC * fat * fr.f;
+    const Sperc = Math.max(0, C1 * fat * fr.f), Sinc = Math.max(0, S0 + dS);
+    const S1 = metodo === 'saldo' ? Sinc : Sperc;
+    const p1 = S1 / fr.r;
+    const locked = !!(c.contemplada && travado);
+    const carta = locked ? C0 : C1;
+    const flows = [carta];
+    for (let t = 1; t <= fr.r; t++) flows.push(-p1);
+    const cet = flows[0] > 0 ? E.irr(flows) : NaN;
+    return { C0, C1, S0, S1, p0, p1, dC, dS, fat, n: fr.n, r: fr.r, f: fr.f, carta, locked, cet, dParcela: p1 - p0, pag: p1 * fr.r, metodo: metodo === 'saldo' ? 'saldo' : 'perc' };
+  };
+
   g.LancertaEngine = E;
 })(typeof window !== 'undefined' ? window : globalThis);
+

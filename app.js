@@ -20,7 +20,8 @@
         { id: 'c1', nome: 'Imóvel · Grupo 1001 · cota 12', adm: 'Administradora A (exemplo)', tipo: 'imovel', carta: 300000, taxaAdm: 18, fundoReserva: 2, prazo: 200, pagas: 12, embutidoMax: 30, hist: { min: 22, media: 30, max: 41 }, sorteioPct: 0.5, destino: 'bem', carencia: 6 },
         { id: 'c2', nome: 'Auto · Grupo 2002 · cota 87', adm: 'Administradora B (exemplo)', tipo: 'auto', carta: 90000, taxaAdm: 14, fundoReserva: 1, prazo: 80, pagas: 8, embutidoMax: 25, hist: { min: 15, media: 24, max: 38 }, sorteioPct: 1.2, destino: 'bem', carencia: 6 },
         { id: 'c3', nome: 'Imóvel · Grupo 3003 · cota 140', adm: 'Administradora C (exemplo)', tipo: 'imovel', carta: 200000, taxaAdm: 22, fundoReserva: 3, prazo: 180, pagas: 5, embutidoMax: 30, hist: { min: 35, media: 45, max: 55 }, sorteioPct: 0.4, destino: 'caixa', carencia: 6 },
-        { id: 'c4', nome: 'Serviços · Grupo 4004 · cota 9', adm: 'Administradora D (exemplo)', tipo: 'servico', carta: 30000, taxaAdm: 20, fundoReserva: 2, prazo: 40, pagas: 4, embutidoMax: 0, hist: { min: 20, media: 30, max: 45 }, sorteioPct: 2, destino: 'caixa', carencia: 6 }
+        { id: 'c4', nome: 'Serviços · Grupo 4004 · cota 9', adm: 'Administradora D (exemplo)', tipo: 'servico', carta: 30000, taxaAdm: 20, fundoReserva: 2, prazo: 40, pagas: 4, embutidoMax: 0, hist: { min: 20, media: 30, max: 45 }, sorteioPct: 2, destino: 'caixa', carencia: 6 },
+        { id: 'c5', nome: 'Imóvel · Grupo 1105 · cota 21 (contemplada)', adm: 'Administradora A (exemplo)', tipo: 'imovel', carta: 180000, taxaAdm: 15, fundoReserva: 2, prazo: 180, pagas: 60, embutidoMax: 30, hist: { min: 20, media: 28, max: 40 }, sorteioPct: 0.5, destino: 'bem', carencia: 6, contemplada: true }
       ],
       plano: [{ id: 'pl1', cotaId: 'c2', mes: 1, embPct: 25, din: 4300, modo: 'parcela' }, { id: 'pl2', cotaId: 'c1', mes: 2, embPct: 30, din: 13800, modo: 'parcela' }]
     };
@@ -68,7 +69,7 @@
   }
 
   // ---------- navegação ----------
-  const TABS = [['inicio', '🏠', 'Início'], ['cotas', '📄', 'Cotas'], ['lance', '🎯', 'Lance'], ['ranking', '🏆', 'Ranking'], ['fluxo', '📈', 'Fluxo'], ['dados', '⚙️', 'Dados']];
+  const TABS = [['inicio', '🏠', 'Início'], ['cotas', '📄', 'Cotas'], ['lance', '🎯', 'Lance'], ['bem', '⌂', 'Bem'], ['ranking', '🏆', 'Ranking'], ['fluxo', '📈', 'Fluxo'], ['dados', '⚙️', 'Dados']];
   let tab = (location.hash.match(/tab=(\w+)/) || [])[1] || 'inicio';
   let sel = { cota: null, emb: null, din: 0, modo: 'parcela', k: 3, vida: false, mes: 1 };
   function nav() {
@@ -258,6 +259,93 @@
       '', 'Pergunta sugerida para a IA: "Com base nesses números, qual sequência de lances minimiza meu custo de crédito sem deixar o caixa negativo?"'].join('\n');
   }
 
-  function render() { nav(); ({ inicio: rInicio, cotas: rCotas, lance: rLance, ranking: rRanking, fluxo: rFluxo, dados: rDados }[tab] || rInicio)(); }
+
+  function rBem() {
+    const p = P(), E = window.LancertaEngine;
+    if (!p.cotas.length) { $('#p-bem').innerHTML = '<div class="card"><p>Cadastre uma cota em <b>Cotas</b> para simular a troca do bem de referência.</p></div>'; return; }
+    if (!sel.cota || !p.cotas.find(c => c.id === sel.cota)) sel.cota = p.cotas[0].id;
+    const c = p.cotas.find(x => x.id === sel.cota);
+    const fat = E.bemFator(c), fr = E.bemFrac(c);
+    if (sel.bemNovo == null) sel.bemNovo = c.carta;
+    if (sel.bemMetodo == null) sel.bemMetodo = 'perc';
+    if (sel.bemTravado == null) sel.bemTravado = !!c.contemplada;
+    const C1 = Number(sel.bemNovo) || c.carta;
+    const A = E.simBem(Object.assign({}, c, { contemplada: true }), C1, true, sel.bemMetodo);
+    const B = E.simBem(Object.assign({}, c, { contemplada: c.contemplada }), C1, false, sel.bemMetodo);
+    const sim = (c.contemplada && sel.bemTravado) ? A : B;
+    const ref = refTaxa(p);
+    const cetRef = E.cetEmprestimo(ref.taxa, Math.max(sim.r, 12));
+    const cons = (p.taxas.find(t => t.id === 'cons_serv') || p.taxas.find(t => t.id === 'cons_tot') || ref);
+    const pes = (p.taxas.find(t => t.id === 'pessoal') || ref);
+    const imob = (p.taxas.find(t => t.id === 'imob') || ref);
+    const cetCons = E.cetEmprestimo(cons.taxa, 96), cetPes = E.cetEmprestimo(pes.taxa, 24), cetImob = E.cetEmprestimo(imob.taxa, 240);
+    function verd(s) {
+      if (s.locked && s.dC > 1) return { k: 'no', t: 'Não faz sentido. A cota já contemplada tem o crédito travado na assembleia (Lei 11.795, art. 24). Aumentar o bem, se a administradora aceitar, só aumenta a parcela — a carta permanece ' + brl(s.carta) + '.' };
+      if (s.locked && s.dC < -1) return { k: 'no', t: 'O crédito do contemplado em regra não cai com a troca do bem. Confirme com a administradora: o manual do BB veda troca em cota contemplada.' };
+      if (s.dC > 1) {
+        if (isFinite(s.cet) && s.cet < cetCons) return { k: 'ok', t: 'Faz sentido aumentar se você precisa da carta maior (por exemplo, para comprar ou abater um imóvel) e o caixa aguenta a parcela de ' + brl(s.p1) + ' (mais ' + brl(s.dParcela) + ' por mês). O CET de ' + pct(s.cet * 100) + ' a.m. fica abaixo do consignado de referência.' };
+        return { k: 'no', t: 'A carta maior ajuda a cobrir um bem mais caro, mas o CET de ' + pct(s.cet * 100) + ' a.m. não é melhor que o consignado. Só aumente se for usar a carta no imóvel e o mês aguentar mais ' + brl(s.dParcela) + '.' };
+      }
+      if (s.dC < -1) return { k: 'ok', t: 'Reduzir o bem alivia a parcela em ' + brl(-s.dParcela) + ' por mês. Só vale se você não precisa da carta cheia. Se o novo bem for menor do que já foi pago, em geral não é possível ofertar lance.' };
+      return { k: 'ok', t: 'O bem simulado é o atual: nada muda.' };
+    }
+    const vv = verd(sim), vA = verd(A), vB = verd(B);
+    const pcts = [-0.3, -0.15, 0, 0.15, 0.3, 0.5, 1];
+    const faixas = pcts.map(x => ({ x, C1: c.carta * (1 + x), s: E.simBem(c, c.carta * (1 + x), sel.bemTravado, sel.bemMetodo) }));
+    const flPts0 = [], flPts1 = []; let a = 0, b = 0;
+    for (let t = 1; t <= sim.r; t++) { a += sim.p0; b += sim.p1; flPts0.push([t, a]); flPts1.push([t, b]); }
+    const card = (title, s, v) => `<div class="card"><h3>${title}</h3>
+      <div class="grid g3" style="margin:10px 0">
+        <div class="kpi"><span class="l">Nova carta</span><span class="v">${brl(s.carta)}</span><span class="small">${s.locked ? 'travada na contemplação' : (s.dC >= 0 ? '+' : '') + brl(s.dC)}</span></div>
+        <div class="kpi"><span class="l">Novo saldo</span><span class="v">${brl(s.S1)}</span><span class="small">antes ${brl(s.S0)}</span></div>
+        <div class="kpi"><span class="l">Nova parcela</span><span class="v ${s.dParcela > 0 ? 'bad' : 'good'}">${brl(s.p1)}</span><span class="small">${s.dParcela >= 0 ? '+' : ''}${brl(s.dParcela)} / mês</span></div>
+      </div>
+      <div class="kpi" style="margin-bottom:8px"><span class="l">CET-equivalente</span><span class="v ${isFinite(s.cet) && s.cet < cetCons ? 'good' : 'bad'}">${pct(s.cet * 100)} a.m.</span><span class="small">carta contra as ${s.r} parcelas restantes</span></div>
+      <div class="verdict ${v.k}">${v.k === 'ok' ? '✓' : '✗'} ${esc(v.t)}</div></div>`;
+    $('#p-bem').innerHTML = `
+      <div class="toolbar"><h2 style="margin:0">Bem de referência</h2><span class="tag-ex">SIMULAÇÃO</span></div>
+      <p class="small" style="margin:6px 0 14px">Troca do bem da cota: nova carta, novo saldo, nova parcela, CET e impacto no mês. A conta é uma hipótese documentada no final desta página — confirme o recálculo na administradora.</p>
+      <div class="card">
+        <div class="row3">
+          <label>Cota<select id="bemCota">${p.cotas.map(x => `<option value="${esc(x.id)}" ${x.id === c.id ? 'selected' : ''}>${esc(x.nome)}</option>`).join('')}</select></label>
+          <label>Novo bem (R$)<input id="bemNovo" type="number" min="0" step="1000" value="${C1}"></label>
+          <label>Como recalcular o saldo<select id="bemMetodo">
+            <option value="perc" ${sel.bemMetodo === 'perc' ? 'selected' : ''}>Pelo % ainda a pagar (padrão)</option>
+            <option value="saldo" ${sel.bemMetodo === 'saldo' ? 'selected' : ''}>Somar a diferença ao saldo atual</option>
+          </select></label>
+        </div>
+        <label class="small" style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="bemTravado" ${sel.bemTravado ? 'checked' : ''}> Crédito travado na contemplação (Lei 11.795, art. 24)</label>
+        <p class="small" style="margin:8px 0 0">Bem atual ${brl(c.carta)} · ${c.pagas || 0} pagas, ${fr.r} restantes de ${fr.n} · taxa adm ${pct(c.taxaAdm, 1)} + fundo ${pct(c.fundoReserva || 0, 1)} · fração a pagar ${pct(fr.f * 100, 1)}${c.contemplada ? ' · contemplada' : ''}${p.exemplo ? ' · dados de exemplo' : ''}</p>
+      </div>
+      ${c.contemplada ? `<div class="grid g2" style="margin-top:16px">${card('Se o crédito acompanhou o bem', B, vB)}${card('Se o crédito ficou travado na contemplação', A, vA)}</div>` : `<div style="margin-top:16px">${card('Resultado da troca', sim, vv)}</div>`}
+      <div class="card" style="margin-top:16px"><h3>Impacto no fluxo (parcelas acumuladas)</h3>
+        <p class="small">A parcela passa de ${brl(sim.p0)} para ${brl(sim.p1)} (${sim.dParcela >= 0 ? '+' : ''}${brl(sim.dParcela)}/mês) nos ${sim.r} meses restantes. Total ainda a pagar: ${brl(sim.pag)}.</p>
+        ${lineChart([{ name: 'Parcela atual', color: '#818cf8', dash: true, pts: flPts0 }, { name: 'Parcela simulada', color: '#34d399', fill: true, pts: flPts1 }], { label: 'Parcelas acumuladas', yfmt: v => brl(v).replace('R$\xa0','R$ ') })}
+      </div>
+      <div class="card" style="margin-top:16px"><h3>CET contra as taxas do Banco Central</h3>
+        ${cmpBars([
+          { n: 'Esta simulação', v: isFinite(sim.cet) ? sim.cet * 100 : 0, c: '#34d399' },
+          { n: cons.nome, v: cetCons * 100, c: '#38bdf8' },
+          { n: pes.nome, v: cetPes * 100, c: '#fbbf24' },
+          { n: imob.nome, v: cetImob * 100, c: '#818cf8' }
+        ])}
+      </div>
+      <div class="card" style="margin-top:16px"><h3>Quando faz sentido aumentar — e quando não</h3>
+        <div class="tscroll"><table><thead><tr><th>Variação</th><th>Novo bem</th><th>Carta</th><th>Parcela</th><th>Δ mês</th><th>CET a.m.</th><th>Veredito</th></tr></thead><tbody>
+          ${faixas.map(x => { const v = verd(x.s); return `<tr><td>${x.x === 0 ? 'Atual' : ((x.x > 0 ? '+' : '') + pct(x.x * 100, 0))}</td><td>${brl(x.C1)}</td><td>${brl(x.s.carta)}</td><td>${brl(x.s.p1)}</td><td>${x.s.dParcela >= 0 ? '+' : ''}${brl(x.s.dParcela)}</td><td>${pct(x.s.cet * 100)}</td><td>${v.k === 'ok' ? 'Faz sentido' : 'Cuidado'}</td></tr>`; }).join('')}
+        </tbody></table></div>
+        <p class="small" style="margin-top:8px">Aumentar vale quando a carta maior é usada no bem e o CET do crédito extra fica abaixo do consignado, com caixa para a parcela nova. Não vale aumentar depois da contemplação se o crédito ficou travado. Reduzir alivia o mês, mas encolhe o crédito.</p>
+      </div>
+      <details class="card" style="margin-top:16px"><summary><b>Regra usada (norma e hipótese)</b></summary>
+        <p class="small">A Lei 11.795/2008 não descreve a conta da troca voluntária. O art. 27, § 1º, expressa obrigações em percentual do bem referenciado. O art. 24 fixa o crédito do contemplado no valor do bem na assembleia de contemplação. A Resolução BCB 285/2023, art. 30 (redação da Resolução BCB 362/2023), regula a substituição do bem do grupo aprovada em assembleia extraordinária: para não contemplados, o saldo do fundo comum e demais obrigações (taxa de administração e fundo de reserva) é recalculado pelo percentual já amortizado; para contemplados, as prestações não mudam na hora. A Circular BCB 3.432/2009, art. 24, foi substituída por essa Resolução. Manuais de administradoras (ex.: BB Consórcios, item 5) costumam admitir troca só em cota não contemplada, no mesmo segmento e na faixa de crédito do grupo, com o consorciado em dia.</p>
+        <p class="small"><b>Hipótese deste simulador</b> (não é a conta oficial da administradora): fator = 1 + taxa de administração + fundo de reserva; fração a pagar = restantes ÷ prazo; novo saldo (padrão) = bem novo × fator × fração a pagar; alternativa = saldo atual + (bem novo − bem atual) × fator × fração; nova parcela = novo saldo ÷ restantes. Confirme no contrato e no app.</p>
+      </details>`;
+    $('#bemCota').onchange = e => { sel.cota = e.target.value; sel.bemNovo = null; sel.bemTravado = null; render(); };
+    $('#bemNovo').onchange = e => { sel.bemNovo = Number(e.target.value); render(); };
+    $('#bemMetodo').onchange = e => { sel.bemMetodo = e.target.value; render(); };
+    $('#bemTravado').onchange = e => { sel.bemTravado = e.target.checked; render(); };
+  }
+
+    function render() { nav(); ({ inicio: rInicio, cotas: rCotas, lance: rLance, bem: rBem, ranking: rRanking, fluxo: rFluxo, dados: rDados }[tab] || rInicio)(); }
   render();
 })();

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lancerta — demo</title>
+<meta name="theme-color" content="#070b18"><meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="./"><span class="logo">L</span>Lancerta</a>
+  <div style="display:flex;gap:8px;align-items:center;min-width:0">
+    <select id="perfilSel" aria-label="Perfil" style="max-width:220px;padding:7px 10px;font-size:13px"></select>
+  </div>
+</div></nav>
+<main class="wrap app">
+  <div id="exBanner" class="disc" style="margin:10px 0">
+    <span class="tag-ex">DADOS DE EXEMPLO</span> Este perfil é fictício, só para demonstração. Crie um perfil seu em <b>Dados</b> — tudo fica salvo apenas neste navegador.
+  </div>
+  <div class="tabs" id="tabs"></div>
+
+  <section class="pane" id="p-inicio" style="padding:0"></section>
+  <section class="pane" id="p-cotas" style="padding:0"></section>
+  <section class="pane" id="p-lance" style="padding:0"></section>
+  <section class="pane" id="p-ranking" style="padding:0"></section>
+  <section class="pane" id="p-fluxo" style="padding:0"></section>
+  <section class="pane" id="p-dados" style="padding:0"></section>
+
+  <p class="disc" style="margin-top:22px">Ferramenta educativa de cálculo. Não é recomendação de investimento nem oferta de crédito. Estimativas de contemplação não são garantia. Taxas de referência: médias BCB (PF, set/2026), editáveis em Dados.</p>
+</main>
+<nav class="bnav" id="bnav"></nav>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body></html>

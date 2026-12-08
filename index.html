@@ -2,106 +2,220 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lancerta — seu consórcio é crédito. Trate como crédito.</title>
-<meta name="description" content="Lancerta compara o custo efetivo de cada cota de consórcio com as taxas do Banco Central, estima a chance do seu lance e mostra qual cota vale a pena — sem enviar seus dados a ninguém.">
-<meta name="theme-color" content="#070b18">
-<meta property="og:title" content="Lancerta — consórcio como crédito">
-<meta property="og:description" content="CET da cota vs. taxas BCB, simulador de lance, ranking de cotas e fluxo de caixa. Seus dados ficam no seu navegador.">
+<title>Lancerta — consórcio sem juros: aumente suas chances de ser contemplado e gaste menos que num financiamento</title>
+<meta name="description" content="Entenda o consórcio em 5 minutos, compare com financiamento imobiliário (SFH/SFI), de veículos, consignado e investimento no CDI com taxas atuais do Banco Central, e receba uma estratégia de lance para aumentar suas chances de contemplação.">
+<meta name="theme-color" content="#060914">
+<meta property="og:title" content="Lancerta — consórcio inteligente">
+<meta property="og:description" content="Compare consórcio x financiamento com dados do Banco Central e aumente suas chances de ser contemplado.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<nav class="nav"><div class="wrap">
-  <a class="brand" href="./"><span class="logo">L</span>Lancerta</a>
-  <div class="links"><a href="#como">Como funciona</a><a href="#recursos">Recursos</a><a href="#comparativo">Comparativo</a><a href="#planos">Planos</a><a href="#corretores">Para corretores</a></div>
-  <a class="btn sm" href="app.html">Abrir demo</a>
-</div></nav>
-
-<header class="hero"><div class="wrap grid g2" style="align-items:center">
-  <div>
-    <span class="pill">● Beta · dados ficam só no seu navegador</span>
-    <h1>Seu consórcio é crédito.<br><span class="grad">Trate como crédito.</span></h1>
-    <p class="lead">O Lancerta calcula o <b>custo efetivo</b> de cada cota — lance embutido, lance em dinheiro e parcelas corrigidas — e compara com o que os bancos cobram segundo o Banco Central. Você vê quanto ofertar, a chance de ser contemplado e quando é melhor outra forma de crédito.</p>
-    <div class="cta"><a class="btn" href="app.html">Testar com dados de exemplo</a><a class="btn ghost" href="#planos">Ver planos</a></div>
-    <p class="small">Sem cadastro. Sem conexão bancária. Nada é enviado para servidor.</p>
-  </div>
-  <div class="mock">
-    <div class="toolbar"><b>Cota Imóvel · Grupo 1001</b><span class="tag-ex">EXEMPLO</span></div>
-    <div class="grid g3" style="margin:14px 0">
-      <div class="kpi"><span class="l">Custo da cota</span><span class="v good">0,56% a.m.</span></div>
-      <div class="kpi"><span class="l">Chance no mês</span><span class="v">70%</span></div>
-      <div class="kpi"><span class="l">Do bolso</span><span class="v">R$ 13,8 mil</span></div>
-    </div>
-    <div class="cmp"><span class="n">Esta cota</span><div class="bar"><i style="width:7%;background:var(--acc)"></i></div><span class="v">0,56%</span></div>
-    <div class="cmp"><span class="n">Imobiliário (BCB)</span><div class="bar"><i style="width:13%;background:var(--acc2)"></i></div><span class="v">0,99%</span></div>
-    <div class="cmp"><span class="n">Consignado (BCB)</span><div class="bar"><i style="width:27%;background:var(--acc2)"></i></div><span class="v">2,11%</span></div>
-    <div class="cmp"><span class="n">Pessoal (BCB)</span><div class="bar"><i style="width:84%;background:var(--bad)"></i></div><span class="v">6,42%</span></div>
-    <div class="verdict ok">✓ Vale dar lance: esta cota sai mais barata que qualquer empréstimo de referência.</div>
-  </div>
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="#inicio" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="#simulador" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <button data-go="inicio">Início</button>
+    <button data-go="oque">O que é consórcio</button>
+    <button data-go="simulador">Simulador</button>
+    <button data-go="comparar">Comparar</button>
+    <button data-go="lance">Como funciona o lance</button>
+    <button data-go="precos">Preços</button>
+    <button data-go="seguranca">Segurança</button>
+    <button data-go="faq">Dúvidas</button>
+    <button data-go="privado" class="lock">🔒 Área privada</button>
+  </nav>
 </div></header>
 
-<section id="como"><div class="wrap">
-  <h2>Como funciona</h2><p class="sub">Três passos, cinco minutos, nenhum dado sai do seu aparelho.</p>
-  <div class="grid g3">
-    <div class="card"><div class="ic">1</div><h3>Cadastre suas cotas</h3><p>Carta, taxa de administração, prazo, parcelas pagas, regra de lance embutido e o histórico das últimas assembleias (menor, média e maior lance).</p></div>
-    <div class="card"><div class="ic">2</div><h3>Simule o lance</h3><p>Arraste o embutido de 0 a 30%, some dinheiro e veja na hora a chance por assembleia, a nova parcela e o custo efetivo da cota.</p></div>
-    <div class="card"><div class="ic">3</div><h3>Decida com o ranking</h3><p>O Lancerta ordena as cotas pelo quanto ficam mais baratas que o consignado ou o pessoal — e avisa quando outro crédito sai melhor.</p></div>
-  </div>
-</div></section>
+<main>
+<!-- ============ INÍCIO ============ -->
+<section class="pane" id="inicio">
+  <div class="hero"><div class="wrap">
+    <span class="kicker">SEM JUROS · REGULADO PELO BANCO CENTRAL</span>
+    <h1>Pare de pagar juros pelo que <span class="hl">você quer conquistar.</span></h1>
+    <p class="lead">Ajudamos você a <b>aumentar suas chances de ser contemplado</b> e a <b>gastar até <span class="y" data-k="manchete">37%</span> menos</b> do que gastaria num financiamento <span data-k="manchete_alvo">imobiliário a taxa de mercado</span>.<sup>*</sup></p>
+    <div class="ctas"><a class="btn" href="#simulador" data-go="simulador">Simular meu consórcio grátis →</a><a class="btn alt" href="#comparar" data-go="comparar">Ver a comparação</a></div>
+    <div class="trust"><span>✔ Lei 11.795/2008</span><span>✔ Fiscalizado pelo Banco Central</span><span>✔ <b data-k="cotas">13,38</b> milhões de cotas ativas no Brasil</span><span>✔ Taxas do Bacen atualizadas</span></div>
+  </div></div>
 
-<section id="recursos" style="background:var(--bg2)"><div class="wrap">
-  <h2>Feito para quem usa consórcio como alavanca</h2><p class="sub">Apps de finanças controlam gastos. Simuladores de lance estimam chance. O Lancerta junta as duas coisas com a conta que importa: quanto custa esse dinheiro.</p>
-  <div class="grid g3">
-    <div class="card"><div class="ic">%</div><h3>CET-equivalente da cota</h3><p>A TIR do crédito líquido recebido contra as parcelas restantes, em termos reais e nominais (com IPCA/INCC). Visão marginal ou vida inteira da cota.</p></div>
-    <div class="card"><div class="ic">⚖</div><h3>Comparação com o Banco Central</h3><p>Pessoal, consignado, imobiliário, cheque especial e rotativo, já com IOF financiado. Taxas editáveis para usar a oferta do seu banco.</p></div>
-    <div class="card"><div class="ic">🎯</div><h3>Chance de contemplação</h3><p>Modelo pelo histórico do <b>seu grupo</b> + sorteio, com ajuste sazonal para dezembro e janeiro, quando o 13º engorda os lances.</p></div>
-    <div class="card"><div class="ic">🏆</div><h3>Ranking de cotas</h3><p>Para cada cota: lance mínimo para a chance-alvo, quanto sai do bolso, custo efetivo e veredito contra o crédito alternativo.</p></div>
-    <div class="card"><div class="ic">📈</div><h3>Fluxo de caixa com lances</h3><p>Renda, despesas, 13º, parcelas e lances planejados mês a mês. Mostra o menor saldo e os meses no vermelho antes de você ofertar.</p></div>
-        <div class="card"><div class="ic">⌂</div><h3>Troca do bem de referência</h3><p>Simule aumentar ou reduzir o bem da cota: nova carta, novo saldo, nova parcela, CET contra as taxas do BCB e o impacto no caixa. A regra (Lei 11.795 e Resolução BCB 285) vem documentada na aba.</p></div>
-    <div class="card"><div class="ic">🔒</div><h3>Privado por padrão</h3><p>Perfis múltiplos salvos no navegador (localStorage). Exporte e importe um arquivo quando quiser. Sem conta, sem Open Finance obrigatório.</p></div>
-  </div>
-</div></section>
+  <section class="s"><div class="wrap">
+    <h2>Mesmo imóvel. <span class="hl">Muito menos dinheiro.</span></h2>
+    <p class="sub">Imóvel de <b data-k="im_valor">R$ 193 mil</b> (carta média do Brasil), somando tudo o que você paga, em valores de hoje:</p>
+    <div class="vs">
+      <div class="card bad"><span class="pill r">Financiamento a taxa de mercado (SFI)</span><div class="big red" data-k="im_fin">R$ 379.527</div><p>Juros de <b data-k="sfi">14,05%</b> ao ano, média do Banco Central. Você paga o imóvel quase <b data-k="im_vezes">2</b> vezes.</p></div>
+      <div class="card good"><span class="pill g">Consórcio de imóvel</span><div class="big grn" data-k="im_cons">R$ 237.757</div><p>Sem juros. Só a taxa de administração média de <b data-k="im_adm">21,19%</b> mais fundo de reserva, diluídos nas parcelas.</p></div>
+    </div>
+    <div class="band" style="margin-top:18px"><div><div class="big">Economia de <span class="y" data-k="im_econ_rs">R$ 141.770</span></div><span class="sub" style="margin:0">Mesmo no SFH (juros regulados de <span data-k="sfh">10,26%</span> a.a.) o consórcio sai <b data-k="im_econ_sfh">21%</b> mais barato.</span></div><a class="btn" href="#simulador" data-go="simulador">Fazer minha simulação</a></div>
+    <p class="note">* Premissas: carta média de imóvel, taxa de administração média e prazo médio dos grupos novos (Banco Central, dados agregados de consórcios, <span data-k="cons_data">jun/2026</span>) + 2% de fundo de reserva. Financiamento: tabela Price, 20% de entrada, 360 meses, taxa média do Banco Central (SGS <span data-k="sfi_cod">20772</span>, <span data-k="sfi_data">out/2026</span>), sem seguros e sem TR (o que deixaria o financiamento ainda mais caro). Valores trazidos a preços de hoje pelo IPCA de 12 meses (<span data-k="ipca">4,63%</span>). Consórcio não tem data garantida para a entrega do bem: veja <a href="#lance" data-go="lance">como aumentar suas chances</a>.</p>
+  </div></section>
 
-<section id="comparativo"><div class="wrap">
-  <h2>Onde o Lancerta se encaixa</h2><p class="sub">Levantamento em 01/12/2026 nos sites oficiais. Preços podem mudar.</p>
-  <div class="tscroll"><table>
-    <thead><tr><th>Recurso</th><th>Lancerta</th><th>Apps de finanças<br><span class="small">Mobills, Organizze</span></th><th>Calculadoras de lance<br><span class="small">Consorciômetro, Radar</span></th><th>App da administradora<br><span class="small">HSF, Sicoob</span></th><th>Marketplaces de cartas<br><span class="small">Contemplei, Carta Segura</span></th></tr></thead>
+  <section class="s alt-bg"><div class="wrap">
+    <h2>Consórcio em 30 segundos</h2>
+    <div class="grid g3">
+      <div class="card"><div class="num">👥</div><h3 style="margin-top:12px">Um grupo de pessoas</h3><p>Todos pagam uma parcela mensal para um fundo comum, gerido por uma administradora autorizada pelo Banco Central.</p></div>
+      <div class="card"><div class="num">🎯</div><h3 style="margin-top:12px">Todo mês alguém é contemplado</h3><p>Por <b>sorteio</b> ou por <b>lance</b> (uma oferta para antecipar). Quem é contemplado recebe a carta de crédito para comprar o bem.</p></div>
+      <div class="card"><div class="num">0%</div><h3 style="margin-top:12px">Sem juros</h3><p>Você paga o valor do bem + uma taxa de administração. A parcela é corrigida por um índice de preços, não por juros compostos.</p></div>
+    </div>
+    <p style="margin-top:18px"><a class="btn alt sm" href="#oque" data-go="oque">Entender melhor →</a></p>
+  </div></section>
+
+  <section class="s"><div class="wrap">
+    <h2>Como a Lancerta ajuda você a ser contemplado</h2>
+    <p class="sub">Ninguém pode garantir contemplação — e desconfie de quem promete. O que fazemos é <b>aumentar suas chances</b> com dados.</p>
+    <div class="grid g4 steps">
+      <div class="card"><h3>Lemos o seu grupo</h3><p>Menor, médio e maior lance vencedor das últimas assembleias para estimar sua chance real.</p></div>
+      <div class="card"><h3>Escolhemos a hora</h3><p>Em dezembro e janeiro o 13º salário engorda os lances. Mostramos quando a disputa esfria.</p></div>
+      <div class="card"><h3>Usamos o lance embutido</h3><p>Até 30% da carta (quando o grupo permite) para ofertar mais sem tirar dinheiro do bolso.</p></div>
+      <div class="card"><h3>Concentramos o fogo</h3><p>Com várias cotas, focamos numa por vez para dar um lance que ganha, em vez de vários que perdem.</p></div>
+    </div>
+    <div class="band" style="margin-top:22px"><div><h3 style="font-size:24px">Comece pelo simulador grátis</h3><span class="sub" style="margin:0">Sem cadastro. Seus dados ficam no seu aparelho.</span></div><a class="btn" href="#simulador" data-go="simulador">Simular agora</a></div>
+  </div></section>
+</section>
+
+<!-- ============ O QUE É ============ -->
+<section class="pane" id="oque"><section class="s"><div class="wrap">
+  <h2>O que é consórcio — sem juridiquês</h2>
+  <p class="sub">É uma forma de comprar um imóvel, carro, moto, caminhão ou pagar um serviço <b>em grupo e sem juros</b>. Existe desde os anos 1960 e é regido pela <a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11795.htm" target="_blank" rel="noopener">Lei 11.795/2008</a>.</p>
+  <div class="grid g2">
+    <div class="card"><h3>🇧🇷 Uma invenção brasileira</h3><p>O consórcio como conhecemos nasceu no Brasil e praticamente só existe aqui nesse formato: um sistema formal, com administradoras autorizadas e fiscalizadas pelo <b>Banco Central</b>, regras de assembleia, fundo de reserva e prestação de contas. Em outros países há versões informais (como as "tandas" ou os chit funds), mas sem a mesma regulação.</p></div>
+    <div class="card"><h3>🏛️ Altamente regulado</h3><p>O Banco Central autoriza cada administradora, define regras de funcionamento dos grupos e fiscaliza. O dinheiro do grupo fica separado do patrimônio da administradora. Hoje são <b data-k="cotas">13,38</b> milhões de cotas ativas e a inadimplência é de só <b data-k="inad">2,12%</b>.</p></div>
+  </div>
+  <h2 style="margin-top:34px">Quanto custa de verdade</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th>O que é</th><th>Valor típico</th></tr></thead>
     <tbody>
-      <tr><td>Custo efetivo (CET) da cota</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td><td>Só da carta à venda</td></tr>
-      <tr><td>Compara com taxas BCB de empréstimo</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td></tr>
-      <tr><td>Chance pelo histórico do seu grupo</td><td class="yes">Sim</td><td class="no">Não</td><td>Média de mercado</td><td class="yes">Sim, só 1 administradora</td><td class="no">—</td></tr>
-      <tr><td>Várias cotas e administradoras juntas</td><td class="yes">Sim</td><td>Como despesa</td><td class="no">Uma por vez</td><td class="no">Não</td><td class="no">—</td></tr>
-      <tr><td>Fluxo de caixa com plano de lances</td><td class="yes">Sim</td><td>Só orçamento</td><td class="no">Não</td><td class="no">Não</td><td class="no">Não</td></tr>
-      <tr><td>Simulador de troca do bem de referência</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td><td>Às vezes, só da própria administradora</td><td class="no">Não</td></tr>
-    <tr><td>Dados só no aparelho</td><td class="yes">Sim</td><td class="no">Nuvem</td><td>—</td><td class="no">Nuvem</td><td class="no">Cadastro</td></tr>
-      <tr><td>Preço</td><td>Grátis · Pro R$ 14,90/mês</td><td>R$ 99,90/ano a R$ 79/mês</td><td>Grátis (gera lead)</td><td>Grátis para cliente</td><td>Comissão na venda</td></tr>
-    </tbody>
-  </table></div>
-</div></section>
-
-<section id="planos" style="background:var(--bg2)"><div class="wrap">
-  <h2>Planos</h2><p class="sub">Comece grátis. Pague quando o Lancerta já tiver te poupado juros.</p>
-  <div class="grid g3">
-    <div class="card price-card"><h3>Grátis</h3><div class="price">R$ 0</div>
-      <ul class="ck"><li>Até 2 cotas</li><li>Simulador de lance e chance</li><li>CET vs. taxas BCB</li><li>Dados no navegador</li></ul><a class="btn ghost" href="app.html">Começar</a></div>
-    <div class="card price-card hl"><h3>Pro</h3><div class="price">R$ 14,90 <small>/mês · ou R$ 119/ano</small></div>
-      <ul class="ck"><li>Cotas e perfis ilimitados</li><li>Ranking e plano de lances</li><li>Fluxo de caixa de 36 meses</li><li>Alertas de assembleia e de lance sazonal</li><li>Exportar para PDF e para IAs (Gemini, Claude)</li></ul><a class="btn" href="app.html">Testar o Pro na demo</a></div>
-    <div class="card price-card" id="corretores"><h3>Corretor</h3><div class="price">R$ 129 <small>/consultor/mês</small></div>
-      <ul class="ck"><li>Carteira de clientes</li><li>Relatório "consórcio x empréstimo" com sua marca</li><li>Link de simulação para o cliente</li><li>Histórico de assembleias compartilhado</li><li>Sem fidelidade</li></ul><a class="btn ghost" href="app.html">Ver a demo</a></div>
+      <tr><td><b>Taxa de administração</b></td><td>Remuneração da administradora, diluída nas parcelas durante todo o plano.</td><td data-k="adm_tab">Imóvel 21,19% · Carro 15,16% · Moto 21,07% · Pesados 12,40% · Serviços 14,08%</td></tr>
+      <tr><td><b>Fundo de reserva</b></td><td>Colchão do grupo contra inadimplência. O que sobrar volta para você no fim.</td><td>1% a 3%</td></tr>
+      <tr><td><b>Correção da parcela</b></td><td>A carta e as parcelas sobem com um índice de preços (INCC, IPCA ou tabela do bem) para manter o poder de compra.</td><td>Inflação, não juros</td></tr>
+      <tr><td><b>Seguro</b></td><td>Opcional em muitos grupos (prestamista).</td><td>0% a 0,1% ao mês</td></tr>
+    </tbody></table></div>
+  <h2 style="margin-top:34px">Quando o consórcio é ótimo — e quando não é</h2>
+  <div class="grid g2">
+    <div class="card"><span class="pill g">Excelente para</span><ul class="ck"><li>Quem quer fugir dos juros do financiamento</li><li>Quem pode esperar alguns meses ou tem dinheiro para um lance</li><li>Quem quer disciplina para juntar (é uma "poupança com prêmio")</li><li>Investidor: carta contemplada pode ficar rendendo enquanto você paga</li></ul></div>
+    <div class="card"><span class="pill r">Pense duas vezes se</span><ul class="ck x"><li>Precisa do bem amanhã e não tem lance</li><li>Já tem o dinheiro: investir e comprar à vista costuma sair mais barato</li><li>Não aguenta a parcela por muitos anos</li></ul><p>Nós mostramos isso com números — inclusive quando outra opção é melhor.</p></div>
   </div>
-  <p class="small" style="margin-top:14px">Preços provisórios de lançamento. Cobrança ainda não ativa nesta versão beta.</p>
-</div></section>
+  <p style="margin-top:20px"><a class="btn" href="#simulador" data-go="simulador">Simular agora →</a></p>
+</div></section></section>
 
-<section><div class="wrap">
-  <h2>Perguntas frequentes</h2>
-  <details><summary>O que é o "custo efetivo" de uma cota?</summary><p class="small">É a taxa mensal que iguala o dinheiro que você recebe na contemplação (carta menos lance embutido, menos o lance em dinheiro) às parcelas que ainda vai pagar. Funciona como o CET de um empréstimo, por isso dá para comparar direto com as taxas do Banco Central.</p></details>
-  <details><summary>Como vocês estimam a chance do meu lance?</summary><p class="small">Com o menor, o médio e o maior lance contemplado das últimas assembleias do seu grupo, mais a chance de sorteio. É uma estimativa, não garantia: os lances dos outros cotistas não são públicos.</p></details>
-  <details><summary>Meus dados vão para algum servidor?</summary><p class="small">Não. Tudo fica no armazenamento local do seu navegador. Se limpar o navegador, os dados somem — exporte um arquivo para guardar.</p></details>
-  <details><summary>O Lancerta vende consórcio?</summary><p class="small">Não. É uma ferramenta de cálculo independente. Se no futuro houver parcerias com administradoras ou marketplaces, elas serão sinalizadas e nunca mudam a ordem do ranking.</p></details>
-</div></section>
+<!-- ============ SIMULADOR ============ -->
+<section class="pane" id="simulador"><section class="s"><div class="wrap">
+  <h2>Simulador: consórcio x financiamento x investir</h2>
+  <p class="sub">Escolha o que você quer, ajuste o valor e veja quanto você pagaria em cada caminho — com as taxas médias atuais do Banco Central.</p>
+  <div class="grid g2">
+    <div class="card">
+      <label>O que você quer conquistar?</label>
+      <div class="seg" id="sSeg"></div>
+      <label for="sValor">Valor do bem (R$)</label><input id="sValor" type="number" inputmode="numeric" min="5000" step="1000">
+      <div class="row"><div><label for="sPrazo">Prazo do consórcio (meses)</label><input id="sPrazo" type="number" inputmode="numeric" min="12" max="240"></div>
+      <div><label for="sAdm">Taxa de administração (%)</label><input id="sAdm" type="number" step="0.1" min="0" max="40"></div></div>
+      <div class="row"><div><label for="sAlt">Comparar com</label><select id="sAlt"></select></div>
+      <div><label for="sEnt">Entrada no financiamento (%)</label><input id="sEnt" type="number" min="0" max="80" step="5"></div></div>
+      <div class="row"><div><label for="sTaxa">Juros do financiamento (% a.a.)</label><input id="sTaxa" type="number" step="0.01"></div>
+      <div><label for="sPrazoF">Prazo do financiamento (meses)</label><input id="sPrazoF" type="number" min="6" max="420"></div></div>
+      <p class="note" id="sFonte"></p>
+    </div>
+    <div class="card res" id="sRes"></div>
+  </div>
+  <p class="note">Valores em reais de hoje (descontada a inflação pelo IPCA). Consórcio: parcela = (carta + taxa de administração + 2% de fundo de reserva) ÷ prazo, corrigida pela inflação. Financiamento: tabela Price com a taxa informada; IOF incluído em veículos e empréstimos; seguros e tarifas não incluídos. Investir: guardar a mesma parcela do consórcio no CDI (<span data-k="cdi">13,65%</span> a.a.) com 15% de IR. Simulação educativa, não é oferta nem recomendação.</p>
+  <p class="sub" style="margin-top:16px">Já tem cotas e quer planejar lances? <a href="app.html">Abrir o painel avançado (beta)</a>.</p>
+</div></section></section>
 
+<!-- ============ COMPARAR ============ -->
+<section class="pane" id="comparar"><section class="s"><div class="wrap">
+  <h2>Tudo o que dá para comparar</h2>
+  <p class="sub">Para cada tipo de bem, usamos a carta, a taxa e o prazo médios dos consórcios no Brasil e as taxas médias atuais do Banco Central para cada alternativa. Total pago em valores de hoje.</p>
+  <div id="cmpOut" class="grid"></div>
+  <h2 style="margin-top:34px">Taxas médias do Banco Central usadas</h2>
+  <div class="tw"><table id="taxTab"><thead><tr><th>Modalidade</th><th>% ao ano</th><th>% ao mês</th><th>Mês</th><th>Série SGS</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">Fonte: Banco Central do Brasil, Sistema Gerenciador de Séries Temporais (SGS), taxas médias das novas operações para pessoa física. Home equity: taxa "a partir de" divulgada pelos bancos (não há série no Bacen). Dados de consórcio: Banco Central, dados agregados do segmento de consórcios. Atualizado em <span data-k="atualizado">—</span>.</p>
+</div></section></section>
+
+<!-- ============ LANCE ============ -->
+<section class="pane" id="lance"><section class="s"><div class="wrap">
+  <h2>Como funciona o lance (e como aumentar suas chances)</h2>
+  <p class="sub">Todo mês, na assembleia, a administradora contempla cotas por <b>sorteio</b> e por <b>lance</b>. O lance é uma oferta para antecipar parcelas — vence quem oferece o maior percentual da carta.</p>
+  <div class="grid g3">
+    <div class="card"><h3>💵 Lance livre</h3><p>Você escolhe o percentual. Ganha quem oferece mais. Se ganhar, paga em poucos dias úteis (veja o regulamento).</p></div>
+    <div class="card"><h3>📌 Lance fixo</h3><p>Percentual definido pelo grupo (ex.: 25%). Se muitos ofertam, há sorteio entre eles.</p></div>
+    <div class="card"><h3>🧩 Lance embutido</h3><p>Usa parte da própria carta (normalmente até 30%) para dar o lance. Você recebe uma carta menor, mas não tira dinheiro do bolso.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:20px">
+    <div class="card"><h3>Calcule sua chance</h3>
+      <label for="lCarta">Valor da carta (R$)</label><input id="lCarta" type="number" value="200000" step="1000">
+      <div class="row"><div><label for="lEmb">Lance embutido (%)</label><input id="lEmb" type="number" value="30" min="0" max="30"></div><div><label for="lDin">Lance com dinheiro próprio (R$)</label><input id="lDin" type="number" value="20000" step="1000"></div></div>
+      <label>Lances vencedores nas últimas assembleias do seu grupo (% da carta)</label>
+      <div class="row" style="grid-template-columns:1fr 1fr 1fr"><input id="lMin" type="number" value="30" aria-label="menor"><input id="lMed" type="number" value="38" aria-label="médio"><input id="lMax" type="number" value="48" aria-label="maior"></div>
+      <p class="note" style="margin-top:8px">Menor · médio · maior. Está no extrato da assembleia ou no app da administradora.</p>
+    </div>
+    <div class="card" id="lRes"></div>
+  </div>
+  <h2 style="margin-top:34px">5 regras que aumentam suas chances</h2>
+  <div class="grid g2">
+    <div class="card"><h3>1. Fuja do pico do 13º</h3><p>Em dezembro e janeiro muita gente usa o 13º para ofertar, e o lance vencedor sobe. Fevereiro e março tendem a ser menos disputados.</p></div>
+    <div class="card"><h3>2. Uma cota por vez</h3><p>Vários lances médios em cotas diferentes costumam perder todos. Um lance forte numa cota ganha.</p></div>
+    <div class="card"><h3>3. Mire acima do menor vencedor</h3><p>Ofertar só o menor lance da última assembleia é moeda ao ar. Mire entre o médio e o maior.</p></div>
+    <div class="card"><h3>4. Use o embutido antes do bolso</h3><p>Se o grupo permite, o embutido aumenta seu percentual sem mexer na reserva.</p></div>
+    <div class="card"><h3>5. Não pare de pagar</h3><p>Cota em atraso não participa de sorteio nem de lance.</p></div>
+    <div class="card"><h3>Bônus: carta contemplada pode render</h3><p>Se você não precisa usar o crédito agora, a carta pode ficar aplicada enquanto você segue pagando as parcelas.</p></div>
+  </div>
+  <p class="note">A chance é uma estimativa com base no histórico informado e não é garantia de contemplação: os lances dos outros participantes não são públicos.</p>
+</div></section></section>
+
+<!-- ============ PREÇOS ============ -->
+<section class="pane" id="precos"><section class="s"><div class="wrap">
+  <h2>Planos que se pagam com a economia</h2>
+  <p class="sub">Num imóvel médio, o consórcio bem usado pode economizar <b data-k="im_econ_rs">R$ 141.770</b> frente ao financiamento de mercado. O plano Estratégia custa menos de <b data-k="pct_plano">1%</b> disso por ano.</p>
+  <div class="grid g3 plans">
+    <div class="card"><h3>Grátis</h3><div class="price">R$ 0</div><ul class="ck"><li>Simulador consórcio x financiamento x investir</li><li>Comparações com as taxas do Bacen</li><li>Calculadora de chance de lance</li><li>Painel avançado com até 2 cotas</li></ul><a class="btn alt" href="#simulador" data-go="simulador">Começar grátis</a></div>
+    <div class="card best"><span class="ribbon">RECOMENDADO</span><h3>Estratégia</h3><div class="price">R$ 39,90 <small>/mês</small></div><small style="color:var(--mut)">ou R$ 399/ano (2 meses grátis)</small><ul class="ck"><li>Diagnóstico das suas cotas: custo real de cada uma</li><li>Estratégia de lance todo mês: quanto, em qual cota e quando</li><li>Alerta de assembleia e de época de lance alto (13º)</li><li>Cotas ilimitadas e plano de caixa de 36 meses</li><li>Relatório para levar ao gerente ou à IA</li></ul><a class="btn" href="#simulador" data-go="simulador">Quero aumentar minhas chances</a></div>
+    <div class="card"><h3>Premium</h3><div class="price">R$ 149 <small>/mês</small></div><ul class="ck"><li>Tudo do Estratégia</li><li>Acompanhamento mensal com especialista</li><li>Análise de proposta antes de assinar e de carta contemplada à venda</li><li>Estratégia de alavancagem: várias cotas, portabilidade e uso da carta</li><li>Atendimento prioritário</li></ul><a class="btn alt" href="#faq" data-go="faq">Falar com a gente</a></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Por que esses valores</h3><p>• Apps de controle financeiro custam de R$ 99,90/ano (Mobills) a R$ 79/mês (Organizze), sem tratar consórcio. • Corretores pagam de R$ 100 a R$ 200/mês por CRM e simulador. • O plano Estratégia (R$ 399/ano) representa <b data-k="pct_plano">0,3%</b> da economia média estimada num imóvel e <b data-k="pct_plano_auto">1,8%</b> num carro. • Para corretores e administradoras: plano Parceiro a partir de R$ 129 por consultor/mês.</p></div>
+  <p class="note">Preços de lançamento sugeridos. Cobrança ainda não ativa nesta versão beta. A Lancerta é independente: não vendemos cotas e nenhuma parceria altera as comparações.</p>
+</div></section></section>
+
+<!-- ============ SEGURANÇA ============ -->
+<section class="pane" id="seguranca"><section class="s"><div class="wrap">
+  <h2>Antes de assinar: verifique em 2 minutos</h2>
+  <p class="sub">Golpes com "carta contemplada garantida" são comuns. A regra de ouro: <b>só administradora autorizada pelo Banco Central pode administrar grupos de consórcio.</b></p>
+  <div class="grid g2">
+    <div class="card"><h3>1. Consulte a administradora no Banco Central</h3><p>Abra a consulta oficial <b>Encontre uma instituição</b>, escolha o segmento "Administradora de Consórcio" e busque pelo <b>CNPJ</b> que está no contrato (não pelo nome). A situação deve estar "ativa".</p><p style="margin-top:14px"><a class="btn sm" href="https://www.bcb.gov.br/meubc/encontreinstituicao" target="_blank" rel="noopener">Abrir a consulta oficial do Bacen ↗</a></p></div>
+    <div class="card"><h3>2. Veja as reclamações</h3><p>O Banco Central publica o ranking de reclamações contra instituições, incluindo administradoras de consórcio. Também vale olhar o consumidor.gov.br.</p><p style="margin-top:14px"><a class="btn alt sm" href="https://www.bcb.gov.br/meubc/rankingreclamacoes" target="_blank" rel="noopener">Ranking de reclamações ↗</a> <a class="btn alt sm" href="https://www.consumidor.gov.br/" target="_blank" rel="noopener">consumidor.gov.br ↗</a></p></div>
+    <div class="card"><h3>3. Desconfie de promessas</h3><ul class="ck"><li>"Contemplação garantida" ou "em 30 dias" — ninguém pode garantir</li><li>Pedido de Pix para conta de pessoa física</li><li>Pagamento antes da transferência aprovada pela administradora</li></ul></div>
+    <div class="card"><h3>4. Confira o vendedor</h3><p>Quem vende pode ser um representante. Confirme diretamente com a administradora, por um contato que você mesmo encontrou, que aquele grupo, aquela cota e aquele vendedor existem.</p></div>
+  </div>
+  <p class="note">O próprio Banco Central lembra: a consulta mostra se a instituição é autorizada, não garante que ela seja a melhor escolha. Compare taxas, regulamento e reputação.</p>
+</div></section></section>
+
+<!-- ============ FAQ ============ -->
+<section class="pane" id="faq"><section class="s"><div class="wrap">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Consórcio é seguro?</summary><p>É uma das modalidades mais reguladas do país: a administradora precisa de autorização do Banco Central, o dinheiro do grupo é separado do dela e há fundo de reserva. Verifique sempre a autorização na <a href="#seguranca" data-go="seguranca">aba Segurança</a>.</p></details>
+  <details><summary>Vocês garantem que eu vou ser contemplado?</summary><p>Não. Ninguém pode garantir. Nós aumentamos suas chances com estratégia: escolher a cota, o percentual e o mês certos para o lance, com base no histórico do seu grupo.</p></details>
+  <details><summary>De onde vem o "até <span data-k="manchete">37%</span> menos"?</summary><p>Da comparação do total pago (em valores de hoje) entre um consórcio de imóvel com taxa média e um financiamento imobiliário com taxa média de mercado do Banco Central. As premissas completas estão na nota da página inicial e o número é recalculado sempre que as taxas do Bacen são atualizadas. Contra o SFH a economia é menor, e contra investir por conta própria o consórcio costuma perder — nós mostramos isso também.</p></details>
+  <details><summary>Consórcio ou financiamento: qual escolher?</summary><p>Se você precisa do bem hoje e não tem lance, o financiamento entrega na hora, mas cobra juros. Se pode esperar ou tem recurso para lance, o consórcio costuma sair bem mais barato. O simulador mostra os dois lados.</p></details>
+  <details><summary>Posso usar FGTS?</summary><p>Em consórcio de imóvel, sim, para lance ou complemento, desde que cumpridas as regras do FGTS e do grupo.</p></details>
+  <details><summary>Fui contemplado mas não quero usar a carta agora. E aí?</summary><p>Na maioria das administradoras o crédito fica aplicado rendendo enquanto você continua pagando. Depois de um prazo, há regras para receber em dinheiro. Leia o regulamento do seu grupo.</p></details>
+  <details><summary>Meus dados vão para algum servidor?</summary><p>Não. O simulador e o painel funcionam no seu navegador e salvam só no seu aparelho.</p></details>
+  <details><summary>A Lancerta vende consórcio?</summary><p>Não. Somos uma ferramenta independente de análise. Isso nos permite dizer quando o consórcio não é a melhor opção.</p></details>
+</div></section></section>
+
+<!-- ============ PRIVADO (última aba) ============ -->
+<section class="pane" id="privado"><section class="s"><div class="wrap">
+  <div id="lockbox" class="card lockbox">
+    <div class="num">🔒</div><h2 style="margin-top:10px">Área privada</h2>
+    <p>Conteúdo criptografado. Digite a senha para abrir neste aparelho.</p>
+    <form id="pForm" autocomplete="off"><label for="pPass">Senha</label><input id="pPass" type="password" autocomplete="current-password"><button class="btn" style="width:100%;margin-top:14px" type="submit">Abrir</button></form>
+    <div class="err" id="pErr"></div>
+  </div>
+  <div id="privOut"></div>
+</div></section></section>
+</main>
+
+<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="#simulador" data-go="simulador">Simular</a></div>
 <footer><div class="wrap">
-  <p class="disc">O Lancerta é uma ferramenta educativa de cálculo. Não é recomendação de investimento, consultoria (Res. CVM 19 e 20/2021) nem oferta de crédito ou de consórcio. Consórcios são regidos pela Lei 11.795/2008 e supervisionados pelo Banco Central; confira sempre o regulamento do seu grupo. Taxas de referência: médias do Banco Central (pessoa física, set/2026), editáveis.</p>
-  <p>© 2026 Lancerta (nome provisório) · Beta · <a href="app.html">Demo</a></p>
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p>© 2026 Lancerta · Beta · <a href="app.html">Painel avançado</a></p>
 </div></footer>
+<script src="core.js"></script>
+<script src="site.js"></script>
 </body></html>

@@ -1,13 +1,10 @@
 # Lancerta (nome provisório)
 
-Consórcio tratado como crédito: CET-equivalente de cada cota vs. taxas médias do Banco Central, simulador de lance (embutido + dinheiro), chance de contemplação pelo histórico do grupo, ranking de cotas e fluxo de caixa com plano de lances.
+Site comercial estático sobre consórcio: o que é, simulador consórcio x financiamento x investir, comparações com as taxas médias do Banco Central, como funciona o lance, preços, segurança e FAQ.
 
-- `index.html` — landing page comercial
-- `app.html` + `app.js` — app demo (perfis múltiplos no `localStorage`, nada é enviado a servidor)
-- `engine.js` — motor de cálculo (TIR, CET com IOF, distribuição triangular de lances, ranking, fluxo)
+- `index.html` + `site.js` + `core.js` + `site.css` — site público (abas; a última é a área privada)
+- `dados/taxas.json` — taxas do Banco Central (SGS) e médias de consórcio. **Para atualizar:** `python3 atualizar_taxas.py` e faça commit/push.
+- `dados/privado.enc.json` — conteúdo privado **criptografado** (AES-GCM 256, chave derivada por PBKDF2-SHA256, 600 mil iterações). A senha e o texto claro não ficam neste repositório.
+- `app.html` / `app.js` / `engine.js` — painel avançado (beta) com dados de exemplo fictícios, salvos só no navegador.
 
-Site estático, sem build. Todos os dados exibidos na demo são **fictícios**.
-
-Aviso: ferramenta educativa de cálculo; não é recomendação de investimento nem oferta de crédito ou de consórcio.
-
-A aba **Bem** simula a troca do bem de referência da cota (carta, saldo, parcela, CET e caixa), com a regra documentada (Lei 11.795/2008 e Resolução BCB 285/2023). Os números da demo são fictícios.
+Ferramenta educativa de cálculo; não é recomendação de investimento, não é instituição financeira e não garante contemplação.

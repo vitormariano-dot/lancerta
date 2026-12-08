@@ -1,0 +1,182 @@
+{
+ "atualizado": "2026-12-07",
+ "fonte": "Banco Central do Brasil, SGS (api.bcb.gov.br)",
+ "series": {
+  "sfh": {
+   "codigo": 20773,
+   "desc": "Financiamento imobiliário com taxas reguladas (SFH)",
+   "unidade": "a.a.",
+   "valor": 10.26,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20773/dados/ultimos/12?formato=json"
+  },
+  "sfi": {
+   "codigo": 20772,
+   "desc": "Financiamento imobiliário com taxas de mercado (SFI)",
+   "unidade": "a.a.",
+   "valor": 14.05,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20772/dados/ultimos/12?formato=json"
+  },
+  "imob_total": {
+   "codigo": 20774,
+   "desc": "Financiamento imobiliário, total",
+   "unidade": "a.a.",
+   "valor": 10.69,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20774/dados/ultimos/12?formato=json"
+  },
+  "veiculos": {
+   "codigo": 20749,
+   "desc": "Aquisição de veículos (CDC veículo)",
+   "unidade": "a.a.",
+   "valor": 26.32,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20749/dados/ultimos/12?formato=json"
+  },
+  "cdc_bens": {
+   "codigo": 20750,
+   "desc": "Aquisição de outros bens (CDC/crediário)",
+   "unidade": "a.a.",
+   "valor": 106.97,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20750/dados/ultimos/12?formato=json"
+  },
+  "pessoal": {
+   "codigo": 20742,
+   "desc": "Crédito pessoal não consignado",
+   "unidade": "a.a.",
+   "valor": 113.76,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados/ultimos/12?formato=json"
+  },
+  "cons_pub": {
+   "codigo": 20745,
+   "desc": "Consignado de servidor público",
+   "unidade": "a.a.",
+   "valor": 23.37,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20745/dados/ultimos/12?formato=json"
+  },
+  "cons_inss": {
+   "codigo": 20746,
+   "desc": "Consignado INSS",
+   "unidade": "a.a.",
+   "valor": 23.31,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20746/dados/ultimos/12?formato=json"
+  },
+  "cons_priv": {
+   "codigo": 20744,
+   "desc": "Consignado de trabalhador do setor privado",
+   "unidade": "a.a.",
+   "valor": 54.93,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20744/dados/ultimos/12?formato=json"
+  },
+  "cons_tot": {
+   "codigo": 20747,
+   "desc": "Consignado, total",
+   "unidade": "a.a.",
+   "valor": 28.28,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20747/dados/ultimos/12?formato=json"
+  },
+  "cheque": {
+   "codigo": 20741,
+   "desc": "Cheque especial",
+   "unidade": "a.a.",
+   "valor": 136.14,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados/ultimos/12?formato=json"
+  },
+  "rotativo": {
+   "codigo": 22022,
+   "desc": "Rotativo do cartão de crédito",
+   "unidade": "a.a.",
+   "valor": 445.99,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados/ultimos/12?formato=json"
+  },
+  "selic": {
+   "codigo": 432,
+   "desc": "Meta Selic",
+   "unidade": "a.a.",
+   "valor": 13.75,
+   "data": "2026-12",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/12?formato=json"
+  },
+  "cdi": {
+   "codigo": 4389,
+   "desc": "CDI anualizado",
+   "unidade": "a.a.",
+   "valor": 13.65,
+   "data": "2026-12",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/12?formato=json"
+  },
+  "ipca12": {
+   "codigo": 13522,
+   "desc": "IPCA acumulado em 12 meses",
+   "unidade": "%",
+   "valor": 4.63,
+   "data": "2026-10",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/12?formato=json"
+  },
+  "tr": {
+   "codigo": 7811,
+   "desc": "TR mensal",
+   "unidade": "a.m.",
+   "valor": 0.1705,
+   "data": "2026-12",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7811/dados/ultimos/12?formato=json"
+  }
+ },
+ "extras": {
+  "home_equity": {
+   "valor": 1.55,
+   "unidade": "a.m.",
+   "data": "2026-10",
+   "desc": "Crédito com garantia de imóvel (home equity), taxa \"a partir de\" do Itaú; Santander 1,12% e Bradesco 1,59% a.m.",
+   "fonte": "https://www.itau.com.br/emprestimos-financiamentos/credito-garantia-imovel"
+  },
+  "consorcio": {
+   "data": "2026-06",
+   "fonte": "https://dadosabertos.bcb.gov.br/dataset/dados-agregados-do-segmento-de-consorcios",
+   "fonte_leitura": "https://consorciodescomplicado.com.br/indicadores-do-consorcio/",
+   "cotas_ativas_mi": 13.38,
+   "inadimplencia": 2.12,
+   "segmentos": {
+    "imovel": {
+     "nome": "Imóvel",
+     "taxaAdm": 21.19,
+     "cartaMedia": 193000,
+     "prazo": 217
+    },
+    "auto": {
+     "nome": "Carro",
+     "taxaAdm": 15.16,
+     "cartaMedia": 76000,
+     "prazo": 90
+    },
+    "moto": {
+     "nome": "Moto",
+     "taxaAdm": 21.07,
+     "cartaMedia": 20700,
+     "prazo": 64
+    },
+    "pesados": {
+     "nome": "Caminhão e pesados",
+     "taxaAdm": 12.4,
+     "cartaMedia": 363000,
+     "prazo": 106
+    },
+    "servicos": {
+     "nome": "Serviços",
+     "taxaAdm": 14.08,
+     "cartaMedia": 15900,
+     "prazo": 40
+    }
+   }
+  }
+ }
+}

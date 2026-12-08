@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-07",
+ "fonte": "Pesquisa Lancerta com dados do BCB (grupos set/2026; SGS out/2026; Panorama jun/2026)",
+ "imovel": {
+  "valor": 300000.0,
+  "prazo": 200,
+  "cons_total": 367590.0,
+  "cons_taxa": "adm 20.53% + FR 2% (total do plano)",
+  "fin_total": 632126.23,
+  "fin_real": 471873.79,
+  "fin_taxa": "14.05% a.a. (1.102% a.m.)",
+  "fin_fonte": "SGS 20772, out/2026",
+  "econ_nominal": 41.8,
+  "econ_real": 22.1,
+  "econ_total_nominal": 33.9,
+  "econ_total_real": 10.8,
+  "econ_price_nominal": 50.6,
+  "claim": 40
+ },
+ "carro": {
+  "valor": 100000.0,
+  "prazo": 84,
+  "cons_total": 117390.0,
+  "cons_taxa": "adm 15.39% + FR 2% (total do plano)",
+  "fin_total": 171195.94,
+  "fin_real": 152918.47,
+  "fin_taxa": "26.32% a.a. (1.966% a.m.)",
+  "fin_prazo": 60,
+  "fin_fonte": "SGS 20749, out/2026",
+  "econ_nominal": 31.4,
+  "econ_real": 23.2,
+  "claim": 30
+ },
+ "mercado": {
+  "administradoras": 130,
+  "cotas_ativas": 13862279,
+  "cotas_data": "set/2026",
+  "pct_contemplacoes_lance": 80,
+  "exclusao_pct": 48.8,
+  "exclusao_imoveis_pct": 54.3,
+  "tx_imoveis_min": {
+   "adm": "Sicoob",
+   "tx": 9.2
+  },
+  "tx_imoveis_max": {
+   "adm": "Rodobens",
+   "tx": 25.3
+  }
+ }
+}

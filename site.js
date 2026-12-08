@@ -22,25 +22,34 @@
   window.addEventListener('popstate', () => go(location.hash.slice(1)));
   go(location.hash.slice(1) || 'inicio');
 
-  fetch('dados/taxas.json', { cache: 'no-cache' }).then(r => r.json()).then(init).catch(e => console.warn('taxas', e));
+  const getJ = u => fetch(u, { cache: 'no-cache' }).then(r => r.json());
+  Promise.all([getJ('dados/taxas.json'), getJ('dados/pesquisa.json'), getJ('dados/administradoras.json')]).then(([T, P, A]) => { init(T, P); admLista(A); }).catch(e => console.warn('dados', e));
 
-  function init(T) {
-    const S = T.series, X = T.extras.consorcio, casos = C.casos(T), m = C.manchete(T);
-    const im = casos.find(c => c.segId === 'imovel'), au = casos.find(c => c.segId === 'auto');
-    const sfi = im.alts.find(a => a.id === 'sfi'), sfh = im.alts.find(a => a.id === 'sfh'), veic = au.alts.find(a => a.id === 'veic');
-    const econIm = sfi.r.total - im.cons.total, econAu = veic.r.total - au.cons.total;
+  function init(T, P) {
+    const S = T.series, X = T.extras.consorcio, casos = C.casos(T), I = P.imovel, Ca = P.carro, M = P.mercado;
+    const econIm = I.fin_total - I.cons_total, econCa = Ca.fin_total - Ca.cons_total;
+    const txt = t => t.replace(/(\d+)\.(\d+)%/g, '$1,$2%').replace(/ \(.*\)/, '');
     const K = {
-      manchete: pc(m.econ * 100), manchete_alvo: m.alt.id === 'veic' ? 'de veículo' : (m.alt.id === 'sfh' ? 'imobiliário (SFH)' : 'imobiliário a taxa de mercado'),
-      cotas: X.cotas_ativas_mi.toLocaleString('pt-BR'), inad: pc(X.inadimplencia, 2),
-      im_valor: brl(im.valor), im_fin: brl(sfi.r.total), im_cons: brl(im.cons.total), im_vezes: (sfi.r.total / im.valor).toLocaleString('pt-BR', { maximumFractionDigits: 1 }),
-      im_adm: pc(im.taxaAdm, 2), im_econ_rs: brl(econIm), im_econ_sfh: pc(sfh.econ * 100), sfi: pc(S.sfi.valor, 2), sfh: pc(S.sfh.valor, 2),
-      cons_data: ym(X.data), sfi_cod: S.sfi.codigo, sfi_data: ym(S.sfi.data), ipca: pc(S.ipca12.valor, 2), cdi: pc(S.cdi.valor, 2),
-      atualizado: new Date(T.atualizado + 'T12:00').toLocaleDateString('pt-BR'),
-      pct_plano: pc(399 / econIm * 100, 1), pct_plano_auto: pc(399 / econAu * 100, 1),
+      claim_im: pc(I.claim), claim_ca: pc(Ca.claim), cotas: (M.cotas_ativas / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 2 }), nadm: String(M.administradoras),
+      inad: pc(X.inadimplencia, 2), im_valor: brl(I.valor), im_prazo: String(I.prazo), im_fin: brl(I.fin_total), im_fin_taxa: txt(I.fin_taxa), im_vezes: (I.fin_total / I.valor).toLocaleString('pt-BR', { maximumFractionDigits: 1 }),
+      im_cons: brl(I.cons_total), im_adm: txt(I.cons_taxa.split('+')[0].replace('adm ', '')).trim(), im_econ_rs: brl(econIm), im_econ: pc(I.econ_nominal, 1), im_real: pc(I.econ_real),
+      ca_valor: brl(Ca.valor), ca_cons: brl(Ca.cons_total), ca_fin: brl(Ca.fin_total), ca_econ: pc(Ca.econ_nominal, 1), ca_real: pc(Ca.econ_real),
+      pct_lance: pc(M.pct_contemplacoes_lance), exclusao: pc(M.exclusao_pct, 1), tx_min: pc(M.tx_imoveis_min.tx, 1) + ' — ' + M.tx_imoveis_min.adm, tx_max: pc(M.tx_imoveis_max.tx, 1) + ' — ' + M.tx_imoveis_max.adm,
+      tx_dif: 'R$ ' + Math.round((M.tx_imoveis_max.tx - M.tx_imoveis_min.tx) / 100 * I.valor / 1000) + ' mil',
+      ipca: pc(S.ipca12.valor, 2), cdi: pc(S.cdi.valor, 2), atualizado: new Date(T.atualizado + 'T12:00').toLocaleDateString('pt-BR'),
+      pct_plano: pc(399 / econIm * 100, 1), pct_plano_auto: pc(399 / econCa * 100, 1),
       adm_tab: Object.values(X.segmentos).map(s => s.nome + ' ' + pc(s.taxaAdm, 2)).join(' · ')
     };
     $$('[data-k]').forEach(el => { if (K[el.dataset.k] != null) el.textContent = K[el.dataset.k]; });
     comparar(T, casos); tabela(T); simulador(T); lance();
+  }
+  function admLista(A) {
+    const norm = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const draw = q => {
+      const n = norm(q || ''), L = A.lista.filter(a => !n || norm(a.n).includes(n) || a.c.includes(n.replace(/\D/g, '') || '@'));
+      $('#admTab').innerHTML = L.map(a => `<tr><td>${esc(a.n)}</td><td>${esc(a.c)}</td><td>${esc(a.uf)}</td><td>${a.cotas.toLocaleString('pt-BR')}</td><td>${a.tx != null ? pc(a.tx, 2) : '—'}</td><td>${a.s ? `<a href="https://${esc(a.s.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener nofollow">${esc(a.s)}</a>` : '—'}</td></tr>`).join('') || '<tr><td colspan="6"><b class="red">Não encontrada na lista do Banco Central.</b> Se ela diz que é administradora de consórcio, não feche negócio.</td></tr>';
+    };
+    $('#admBusca').addEventListener('input', e => draw(e.target.value)); draw('');
   }
 
   // ---------- comparações ----------

@@ -5,7 +5,7 @@ Uso: python3 gerar_paginas.py   (rodar dentro da pasta do site; SITE_URL=https:/
 import os, re, json, html
 H = os.path.dirname(os.path.abspath(__file__))
 SITE = os.environ.get('SITE_URL', 'https://lancerta.onrender.com').rstrip('/')
-HOJE = '2026-12-13'
+HOJE = '2026-12-14'
 
 # id: (slug, título, descrição, dados extras a carregar, texto/link do CTA fixo no celular)
 R = {
@@ -43,6 +43,16 @@ R = {
    'De onde vêm os números do site, as datas dos dados do Banco Central, como calculamos cada métrica, as premissas das simulações e o que ainda não se sabe.', '', ('Ver o ranking', 'ranking')),
  'noticias': ('noticias', 'Notícias de consórcio, crédito e juros e legislação em andamento | Lancerta',
    'Notícias recentes sobre consórcio, crédito, juros, Selic e consignado, com link para a fonte, e projetos de lei, normas do Banco Central e anúncios do governo que podem alterar as regras.', 'noticias', ('Ver o ranking', 'ranking')),
+ 'cartas': ('cartas-contempladas', 'Carta contemplada: como funciona, ágio, saldo devedor e golpes | Lancerta',
+   'Como funciona o mercado de cartas de consórcio contempladas: passo a passo, a conta do ágio e do saldo devedor, como verificar a carta na administradora, sinais de golpe e lista de interesse. A Lancerta não recebe pagamentos.', '', ('Ver o guia de erros', 'guia')),
+ 'quitada': ('carta-quitada', 'Carta de consórcio quitada ou crédito não usado: prazos e como receber | Lancerta',
+   'O que a Lei 11.795/2008 e a Resolução BCB 285/2023 dizem sobre receber em dinheiro o crédito não usado, rendimento, recursos não procurados, prazos de 180 dias e 5 anos e como pedir à administradora.', '', ('Ver a legislação', 'legislacao')),
+ 'legislacao': ('legislacao', 'Legislação do consórcio: leis, normas do Banco Central e STJ | Lancerta',
+   'Biblioteca de legislação do consórcio com links oficiais: Lei 11.795/2008, Resoluções BCB 285 e 234, normas revogadas, Tema 312 e Súmula 538 do STJ e o que cada uma muda para o consorciado.', 'biblioteca', ('Ver notícias e projetos', 'noticias')),
+ 'promocoes': ('promocoes', 'Promoções de administradoras de consórcio, com fonte e validade | Lancerta',
+   'Promoções de consórcio mostradas de forma neutra, com administradora, validade, fonte e data de verificação, e formulário para administradoras enviarem campanhas para revisão. Sem alterar o ranking.', 'promocoes', ('Ver o ranking', 'ranking')),
+ 'guia': ('guia-nao-perca-dinheiro', 'Guia: 12 erros que fazem perder dinheiro em consórcio e como evitar | Lancerta',
+   'Os erros mais caros em consórcio, da parcela baixa ao lance no escuro, à carta contemplada sem verificar e ao crédito parado, e como evitar cada um com as ferramentas da Lancerta.', '', ('Calcular lance ótimo', 'lanceotimo')),
  'privado': ('area-privada', 'Área privada | Lancerta', 'Área privada protegida por senha.', '', None),
 }
 def url(i): s = R[i][0]; return '/' + (s + '/' if s else '')
@@ -77,7 +87,7 @@ def head(i):
     slug, title, desc, extra, cta = R[i]
     u = SITE + url(i)
     noidx = i == 'privado'
-    carregar = ['/dados/taxas.json', '/dados/pesquisa.json'] + (['/dados/noticias.json'] if i == 'inicio' else []) + (['/dados/graficos.json'] if 'graficos' in extra else []) + (['/dados/administradoras.json'] if 'adm' in extra else []) + (['/dados/ranking.json', '/dados/nota.json', '/dados/historico.json'] if 'ranking' in extra else []) + (['/dados/credito.json'] if 'credito' in extra else []) + (['/dados/assembleias.json'] if 'assembleias' in extra else []) + (['/dados/noticias.json'] if 'noticias' in extra else [])
+    carregar = ['/dados/taxas.json', '/dados/pesquisa.json'] + (['/dados/noticias.json'] if i == 'inicio' else []) + (['/dados/graficos.json'] if 'graficos' in extra else []) + (['/dados/administradoras.json'] if 'adm' in extra else []) + (['/dados/ranking.json', '/dados/nota.json', '/dados/historico.json'] if 'ranking' in extra else []) + (['/dados/credito.json'] if 'credito' in extra else []) + (['/dados/assembleias.json'] if 'assembleias' in extra else []) + (['/dados/noticias.json'] if 'noticias' in extra else []) + (['/dados/biblioteca.json'] if 'biblioteca' in extra else []) + (['/dados/promocoes.json'] if 'promocoes' in extra else [])
     if i == 'privado': carregar = ['/dados/privado.enc.json']
     ld = []
     if i == 'inicio':
@@ -95,7 +105,7 @@ def head(i):
         f'<meta property="og:title" content="{t}">', f'<meta property="og:description" content="{d}">', f'<meta property="og:url" content="{u}">',
         f'<meta property="og:image" content="{SITE}/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">',
         '<meta name="twitter:card" content="summary_large_image">', f'<meta name="twitter:title" content="{t}">', f'<meta name="twitter:description" content="{d}">', f'<meta name="twitter:image" content="{SITE}/og.svg">']
-    if i in ('assembleias', 'parceiros'): lines.append('<meta name="lancerta-api" content="%s">' % os.environ.get('LANCERTA_API', ''))
+    if i in ('assembleias', 'parceiros', 'cartas', 'quitada', 'legislacao', 'promocoes'): lines.append('<meta name="lancerta-api" content="%s">' % os.environ.get('LANCERTA_API', ''))
     lines += [f'<link rel="preload" href="{c}" as="fetch" crossorigin>' for c in carregar]
     lines += ['<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '</script>' for x in ld]
     return '\n'.join(lines), extra
@@ -107,8 +117,11 @@ def build(i):
     body_pane = panes[i].replace('<section class="pane" id="%s">' % i, '<section class="pane on" id="%s">' % i, 1)
     sticky = '' if cta is None else f'<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="{url(cta[1])}" data-go="{cta[1]}">{cta[0]}</a></div>'
     scripts = ('<script>window.ROUTES=%s</script>\n<script defer src="/core.js"></script>\n<script defer src="/charts.js"></script>\n<script defer src="/site.js"></script>' % json.dumps(ROUTES, separators=(',', ':')))
-    if i in ('assembleias', 'parceiros'): scripts += '\n<script defer src="/contribuir.js"></script>'
+    if i in ('assembleias', 'parceiros', 'cartas', 'quitada', 'legislacao', 'promocoes'): scripts += '\n<script defer src="/contribuir.js"></script>'
     if i == 'assembleias': scripts += '\n<script defer src="/assembleias.js"></script>'
+    if i == 'cartas': scripts += '\n<script defer src="/cartas.js"></script>'
+    if i == 'legislacao': scripts += '\n<script defer src="/legislacao.js"></script>'
+    if i == 'promocoes': scripts += '\n<script defer src="/promocoes.js"></script>'
     if i == 'economia': scripts += '\n<script defer src="/economia.js"></script>'
     if i == 'ranking': scripts += '\n<script defer src="/nota.js"></script>'
     if i in ('ranking', 'economia'): scripts += '\n<script defer src="/historico.js"></script>'

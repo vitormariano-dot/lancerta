@@ -17,10 +17,9 @@ const txt = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u001f<>]/g, '
 function valida(rota, b) {
   if (b.site) return null;   // honeypot preenchido = robô
   if (rota === 'assembleias') {
-    const d = { administradora: txt(b.administradora, 60), grupo: txt(b.grupo, 12), data_assembleia: txt(b.data_assembleia, 10), tipo_lance: b.tipo_lance === 'sorteio' ? 'sorteio' : 'lance', percentual_vencedor: b.percentual_vencedor === '' ? '' : Number(b.percentual_vencedor), fonte_url: txt(b.fonte_url, 300), qtd_contemplados: 1 };
+    const d = { administradora: txt(b.administradora, 60), grupo: txt(b.grupo, 12), data_assembleia: txt(b.data_assembleia, 10), tipo_lance: b.tipo_lance === 'sorteio' ? 'sorteio' : 'lance', percentual_vencedor: b.percentual_vencedor === '' ? '' : Number(b.percentual_vencedor), };
     if (!d.administradora || !/^\d{1,8}$/.test(d.grupo) || !/^\d{4}-\d{2}-\d{2}$/.test(d.data_assembleia) || d.data_assembleia > new Date().toISOString().slice(0, 10)) return null;
     if (d.tipo_lance === 'lance' && !(d.percentual_vencedor > 0 && d.percentual_vencedor <= 100)) return null;
-    if (d.fonte_url && !/^https?:\/\//.test(d.fonte_url)) return null;
     if (CPF.test(JSON.stringify(d))) return null;
     return d;
   }
@@ -29,22 +28,29 @@ function valida(rota, b) {
 }
 function corpo(req) { return new Promise((ok, no) => { let s = ''; req.on('data', c => { s += c; if (s.length > 4096) { no(new Error('grande')); req.destroy(); } }); req.on('end', () => { try { ok(JSON.parse(s || '{}')); } catch (e) { no(e); } }); }); }
 const admin = req => TOKEN && req.headers.authorization === 'Bearer ' + TOKEN;
+// limite global: no máximo 300 envios por hora no serviço inteiro (protege o disco efêmero)
+let glob = []; function limitarGlobal() { const t = Date.now(); glob = glob.filter(x => t - x < 3600e3); if (glob.length >= 300) return false; glob.push(t); return true; }
+// limite de registros guardados
+const MAX = 5000;
 
 http.createServer(async (req, res) => {
-  const u = new URL(req.url, 'http://x'), send = (c, o) => { res.writeHead(c, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': ORIGIN || '*', 'Access-Control-Allow-Headers': 'Content-Type, Authorization', 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS' }); res.end(JSON.stringify(o)); };
+  const u = new URL(req.url, 'http://x'), send = (c, o) => { res.writeHead(c, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': ORIGIN || 'https://lancerta.onrender.com', 'Vary': 'Origin', 'Access-Control-Allow-Headers': 'Content-Type, Authorization', 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS' }); res.end(JSON.stringify(o)); };
   if (req.method === 'OPTIONS') return send(204, {});
   try {
     if (u.pathname === '/health') return send(200, { ok: true });
     const m = u.pathname.match(/^\/api\/(assembleias|parceiros)$/);
     if (m && req.method === 'POST') {
-      if (!limitar(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '')) return send(429, { erro: 'muitas tentativas' });
+      if (ORIGIN && req.headers.origin && req.headers.origin !== ORIGIN) return send(403, { erro: 'origem não permitida' });
+      if (!limitarGlobal() || !limitar(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '')) return send(429, { erro: 'muitas tentativas' });
       const d = valida(m[1], await corpo(req)); if (!d) return send(400, { erro: 'dados inválidos' });
+      if (DB.length >= MAX) return send(503, { erro: 'limite de envios atingido' });
       DB.push({ id: crypto.randomBytes(6).toString('hex'), tipo: m[1], estado: 'pendente', em: new Date().toISOString(), dados: d }); salvar();
       return send(201, { ok: true });
     }
     if (u.pathname.startsWith('/admin/')) {
       if (!admin(req)) return send(401, { erro: 'não autorizado' });
       if (u.pathname === '/admin/pendentes') return send(200, DB.filter(x => x.estado === 'pendente'));
+      if (u.pathname === '/admin/exportar-tudo') return send(200, DB);
       if (u.pathname === '/admin/exportar') return send(200, DB.filter(x => x.tipo === 'assembleias' && x.estado === 'aprovado').map(x => Object.assign({}, x.dados, { coletado_em: x.em })));
       const a = u.pathname.match(/^\/admin\/(aprovar|rejeitar|apagar)\/(\w+)$/);
       if (a && req.method === 'POST') { const i = DB.findIndex(x => x.id === a[2]); if (i < 0) return send(404, {}); if (a[1] === 'apagar') DB.splice(i, 1); else DB[i].estado = a[1] === 'aprovar' ? 'aprovado' : 'rejeitado'; salvar(); return send(200, { ok: true }); }

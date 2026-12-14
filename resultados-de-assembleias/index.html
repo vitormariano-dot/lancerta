@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Resultados de assembleias de consórcio por grupo: lances vencedores | Lancerta</title>
+<meta name="description" content="Lances vencedores e contemplados por sorteio em assembleias de consórcio, por administradora e grupo, com a fonte pública de cada resultado e a cobertura real (quais administradoras entram e quais não). Envie o resultado do seu grupo.">
+<link rel="canonical" href="https://lancerta.onrender.com/resultados-de-assembleias/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060914"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lancerta"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Resultados de assembleias de consórcio por grupo: lances vencedores | Lancerta">
+<meta property="og:description" content="Lances vencedores e contemplados por sorteio em assembleias de consórcio, por administradora e grupo, com a fonte pública de cada resultado e a cobertura real (quais administradoras entram e quais não). Envie o resultado do seu grupo.">
+<meta property="og:url" content="https://lancerta.onrender.com/resultados-de-assembleias/">
+<meta property="og:image" content="https://lancerta.onrender.com/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Resultados de assembleias de consórcio por grupo: lances vencedores | Lancerta">
+<meta name="twitter:description" content="Lances vencedores e contemplados por sorteio em assembleias de consórcio, por administradora e grupo, com a fonte pública de cada resultado e a cobertura real (quais administradoras entram e quais não). Envie o resultado do seu grupo.">
+<meta name="twitter:image" content="https://lancerta.onrender.com/og.svg">
+<meta name="lancerta-api" content="">
+<link rel="preload" href="/dados/taxas.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/pesquisa.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/assembleias.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lancerta.onrender.com/"},{"@type":"ListItem","position":2,"name":"Resultados de assembleias de consórcio por grupo: lances vencedores","item":"https://lancerta.onrender.com/resultados-de-assembleias/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-pane="assembleias" data-load="">
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="/" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="/simulador/" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <a data-go="inicio" href="/">Início</a>
+    <a data-go="oque" href="/o-que-e-consorcio/"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></a>
+    <a data-go="simulador" href="/simulador/">Simulador</a>
+    <a data-go="comparar" href="/comparar/">Comparar</a>
+    <a data-go="ranking" href="/ranking-administradoras/">Ranking</a>
+    <a data-go="assembleias" href="/resultados-de-assembleias/" class="on" aria-current="page"><span class="dk">Assembleias</span><span class="mb">Assembleias</span></a>
+        <a data-go="comprar" href="/como-escolher/"><span class="dk">Vou comprar</span><span class="mb">Comprar</span></a>
+    <a data-go="lance" href="/como-funciona-o-lance/"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></a>
+    <a data-go="lanceotimo" href="/lance-otimo/">Lance ótimo</a>
+        <a data-go="economia" href="/analise-economica/"><span class="dk">Análise econômica</span><span class="mb">Economia</span></a>
+    <a data-go="precos" href="/precos/">Preços</a>
+    <a data-go="seguranca" href="/seguranca/">Segurança</a>
+    <a data-go="faq" href="/duvidas/">Dúvidas</a>
+    <a data-go="privado" href="/area-privada/" class="lock">🔒 Área privada</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="pane on" id="assembleias"><section class="s"><div class="wrap">
+  <h2>Resultados de <span class="hl">assembleias</span>: o que venceu em cada grupo</h2>
+  <p class="sub">Lances vencedores e contemplados por sorteio, coletados das páginas públicas das próprias administradoras. Use como <b>referência para calibrar o seu lance</b>: o resultado de uma assembleia não prevê a seguinte, e contemplação nunca é garantida.</p>
+  <div class="grid g3" id="asKpis"></div>
+  <div class="card" style="margin-top:16px;border-color:#5a4a2a"><h3>Cobertura: o que temos e o que ainda não temos</h3><div id="asCob"><p class="csub">Carregando…</p></div></div>
+  <div class="card" style="margin-top:16px"><div class="row"><div><label for="asAdm">Administradora</label><select id="asAdm"><option value="">Todas</option></select></div><div><label for="asBusca">Grupo</label><input id="asBusca" type="text" inputmode="numeric" placeholder="Ex.: 131"></div></div>
+    <div class="tw wide"><table id="asTab"></table></div>
+    <p class="note" id="asNota"></p></div>
+  <div class="card" id="enviar" style="margin-top:16px"><h3>Mande o resultado do seu grupo (principal caminho para as grandes administradoras)</h3>
+    <p>As grandes administradoras não publicam o lance vencedor de forma aberta, então a base delas depende de quem participa dos grupos. Participa de um grupo que ainda não aparece aqui? Envie o resultado da última assembleia. <b>Não pedimos CPF, nome, número de contrato ou de cota.</b> Só administradora, grupo, data e o lance vencedor.</p>
+    <form id="asForm" class="row" style="align-items:end" novalidate>
+      <div><label for="fAdm">Administradora</label><input id="fAdm" required maxlength="60"></div>
+      <div><label for="fGrupo">Grupo</label><input id="fGrupo" required maxlength="12" inputmode="numeric"></div>
+      <div><label for="fData">Data da assembleia</label><input id="fData" type="date" required></div>
+      <div><label for="fTipo">Tipo</label><select id="fTipo"><option value="lance">Lance</option><option value="sorteio">Sorteio</option></select></div>
+      <div><label for="fPct">Lance vencedor (% da carta)</label><input id="fPct" type="number" inputmode="decimal" min="0.1" max="100" step="0.01"></div>
+      <div><label for="fFonte">Link do resultado (opcional)</label><input id="fFonte" type="url" maxlength="300" placeholder="https://"></div>
+      <input id="fSite" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <label class="consent" style="grid-column:1/-1"><input id="fOk" type="checkbox"> Concordo que o resultado informado (sem dados pessoais) seja publicado após revisão. Posso pedir a remoção a qualquer momento.</label>
+      <div style="grid-column:1/-1"><button class="btn" type="submit">Enviar para revisão</button> <span id="fMsg" class="note" role="status"></span></div>
+    </form>
+    <p class="note">Todo envio passa por revisão antes de aparecer. Resultados com dados pessoais, fora da faixa ou duplicados são descartados. O envio só funciona quando o serviço de recebimento estiver no ar (veja a página Metodologia).</p></div>
+  <p class="note">Fontes: páginas públicas de resultado de cada administradora, coletadas respeitando o robots.txt e com pausa entre requisições. Cada linha tem o link da fonte. Confira sempre no app da sua administradora.</p>
+</div></section></section>
+</main>
+
+<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="/lance-otimo/" data-go="lanceotimo">Calcular lance ótimo</a></div>
+<footer><div class="wrap">
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p class="fnav"><a href="/metodologia/" data-go="metodologia">Metodologia e fontes</a> · <a href="/seguranca/" data-go="seguranca">Segurança</a> · <a href="/duvidas/" data-go="faq">Dúvidas</a> · <a href="/precos/" data-go="precos">Preços</a> · <a href="/caso-real/" data-go="caso">Caso real</a> · <a href="/parceiros/" data-go="parceiros">Para corretores</a> · <a href="/app.html">Painel avançado</a></p>
+  <p>© 2026 Lancerta · Beta</p>
+</div></footer>
+<script>window.ROUTES={"inicio":"/","oque":"/o-que-e-consorcio/","simulador":"/simulador/","comparar":"/comparar/","ranking":"/ranking-administradoras/","comprar":"/como-escolher/","lance":"/como-funciona-o-lance/","lanceotimo":"/lance-otimo/","economia":"/analise-economica/","assembleias":"/resultados-de-assembleias/","parceiros":"/parceiros/","caso":"/caso-real/","precos":"/precos/","seguranca":"/seguranca/","faq":"/duvidas/","metodologia":"/metodologia/","privado":"/area-privada/"}</script>
+<script defer src="/core.js"></script>
+<script defer src="/charts.js"></script>
+<script defer src="/site.js"></script>
+<script defer src="/contribuir.js"></script>
+<script defer src="/assembleias.js"></script>
+</body></html>

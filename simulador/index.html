@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Simulador de consórcio x financiamento x investir | Lancerta</title>
+<meta name="description" content="Simule imóvel, carro, moto, pesados ou serviços e veja quanto você paga no consórcio, no financiamento e juntando no CDI, com taxas médias do Banco Central.">
+<link rel="canonical" href="https://lancerta.onrender.com/simulador/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060914"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lancerta"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Simulador de consórcio x financiamento x investir | Lancerta">
+<meta property="og:description" content="Simule imóvel, carro, moto, pesados ou serviços e veja quanto você paga no consórcio, no financiamento e juntando no CDI, com taxas médias do Banco Central.">
+<meta property="og:url" content="https://lancerta.onrender.com/simulador/">
+<meta property="og:image" content="https://lancerta.onrender.com/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Simulador de consórcio x financiamento x investir | Lancerta">
+<meta name="twitter:description" content="Simule imóvel, carro, moto, pesados ou serviços e veja quanto você paga no consórcio, no financiamento e juntando no CDI, com taxas médias do Banco Central.">
+<meta name="twitter:image" content="https://lancerta.onrender.com/og.svg">
+<link rel="preload" href="/dados/taxas.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/pesquisa.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lancerta.onrender.com/"},{"@type":"ListItem","position":2,"name":"Simulador de consórcio x financiamento x investir","item":"https://lancerta.onrender.com/simulador/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-pane="simulador" data-load="">
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="/" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="/simulador/" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <a data-go="inicio" href="/">Início</a>
+    <a data-go="oque" href="/o-que-e-consorcio/"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></a>
+    <a data-go="simulador" href="/simulador/" class="on" aria-current="page">Simulador</a>
+    <a data-go="comparar" href="/comparar/">Comparar</a>
+    <a data-go="ranking" href="/ranking-administradoras/">Ranking</a>
+    <a data-go="assembleias" href="/resultados-de-assembleias/"><span class="dk">Assembleias</span><span class="mb">Assembleias</span></a>
+        <a data-go="comprar" href="/como-escolher/"><span class="dk">Vou comprar</span><span class="mb">Comprar</span></a>
+    <a data-go="lance" href="/como-funciona-o-lance/"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></a>
+    <a data-go="lanceotimo" href="/lance-otimo/">Lance ótimo</a>
+        <a data-go="economia" href="/analise-economica/"><span class="dk">Análise econômica</span><span class="mb">Economia</span></a>
+    <a data-go="precos" href="/precos/">Preços</a>
+    <a data-go="seguranca" href="/seguranca/">Segurança</a>
+    <a data-go="faq" href="/duvidas/">Dúvidas</a>
+    <a data-go="privado" href="/area-privada/" class="lock">🔒 Área privada</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="pane on" id="simulador"><section class="s"><div class="wrap">
+  <h2>Simulador: consórcio x financiamento x investir</h2>
+  <p class="sub">Escolha o que você quer, ajuste o valor e veja quanto você pagaria em cada caminho — com as taxas médias atuais do Banco Central.</p>
+  <div class="grid g2">
+    <div class="card">
+      <label>O que você quer conquistar?</label>
+      <div class="seg" id="sSeg"></div>
+      <label for="sValor">Valor do bem (R$)</label><input id="sValor" type="number" inputmode="numeric" min="5000" step="1000">
+      <div class="row"><div><label for="sPrazo">Prazo do consórcio (meses)</label><input id="sPrazo" type="number" inputmode="numeric" min="12" max="240"></div>
+      <div><label for="sAdm">Taxa de administração (%)</label><input id="sAdm" type="number" step="0.1" min="0" max="40"></div></div>
+      <div class="row"><div><label for="sAlt">Comparar com</label><select id="sAlt"></select></div>
+      <div><label for="sEnt">Entrada no financiamento (%)</label><input id="sEnt" type="number" min="0" max="80" step="5"></div></div>
+      <div class="row"><div><label for="sTaxa">Juros do financiamento (% a.a.)</label><input id="sTaxa" type="number" step="0.01"></div>
+      <div><label for="sPrazoF">Prazo do financiamento (meses)</label><input id="sPrazoF" type="number" min="6" max="420"></div></div>
+      <p class="note" id="sFonte"></p>
+    </div>
+    <div class="card res" id="sRes"></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Quanto você já pagou, mês a mês</h3><p class="csub">Soma acumulada do que sai do seu bolso, com os números que você colocou acima. Financiamento e consórcio em valores nominais do contrato; a entrada do financiamento entra no mês 0.</p><div id="chSimAcum" class="chart"></div></div>
+  <p class="note">Valores em reais de hoje (descontada a inflação pelo IPCA). Consórcio: parcela = (carta + taxa de administração + 2% de fundo de reserva) ÷ prazo, corrigida pela inflação. Financiamento: tabela Price com a taxa informada; IOF incluído em veículos e empréstimos; seguros e tarifas não incluídos. Investir: guardar a mesma parcela do consórcio no CDI (<span data-k="cdi">13,65%</span> a.a.) com 15% de IR. Simulação educativa, não é oferta nem recomendação.</p>
+  <p class="sub" style="margin-top:16px">Já tem cotas e quer planejar lances? <a href="/app.html">Abrir o painel avançado (beta)</a>.</p>
+</div></section></section>
+</main>
+
+
+<footer><div class="wrap">
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p class="fnav"><a href="/metodologia/" data-go="metodologia">Metodologia e fontes</a> · <a href="/seguranca/" data-go="seguranca">Segurança</a> · <a href="/duvidas/" data-go="faq">Dúvidas</a> · <a href="/precos/" data-go="precos">Preços</a> · <a href="/caso-real/" data-go="caso">Caso real</a> · <a href="/parceiros/" data-go="parceiros">Para corretores</a> · <a href="/app.html">Painel avançado</a></p>
+  <p>© 2026 Lancerta · Beta</p>
+</div></footer>
+<script>window.ROUTES={"inicio":"/","oque":"/o-que-e-consorcio/","simulador":"/simulador/","comparar":"/comparar/","ranking":"/ranking-administradoras/","comprar":"/como-escolher/","lance":"/como-funciona-o-lance/","lanceotimo":"/lance-otimo/","economia":"/analise-economica/","assembleias":"/resultados-de-assembleias/","parceiros":"/parceiros/","caso":"/caso-real/","precos":"/precos/","seguranca":"/seguranca/","faq":"/duvidas/","metodologia":"/metodologia/","privado":"/area-privada/"}</script>
+<script defer src="/core.js"></script>
+<script defer src="/charts.js"></script>
+<script defer src="/site.js"></script>
+</body></html>

@@ -41,6 +41,8 @@ R = {
    'Respostas sobre segurança do consórcio, contemplação, FGTS, carta contemplada, de onde vêm os números do site e como escolher a administradora.', '', ('Simular', 'simulador')),
  'metodologia': ('metodologia', 'Metodologia e fontes dos dados da Lancerta',
    'De onde vêm os números do site, as datas dos dados do Banco Central, como calculamos cada métrica, as premissas das simulações e o que ainda não se sabe.', '', ('Ver o ranking', 'ranking')),
+ 'noticias': ('noticias', 'Notícias de consórcio, crédito e juros e legislação em andamento | Lancerta',
+   'Notícias recentes sobre consórcio, crédito, juros, Selic e consignado, com link para a fonte, e projetos de lei, normas do Banco Central e anúncios do governo que podem alterar as regras.', 'noticias', ('Ver o ranking', 'ranking')),
  'privado': ('area-privada', 'Área privada | Lancerta', 'Área privada protegida por senha.', '', None),
 }
 def url(i): s = R[i][0]; return '/' + (s + '/' if s else '')
@@ -75,7 +77,7 @@ def head(i):
     slug, title, desc, extra, cta = R[i]
     u = SITE + url(i)
     noidx = i == 'privado'
-    carregar = ['/dados/taxas.json', '/dados/pesquisa.json'] + (['/dados/graficos.json'] if 'graficos' in extra else []) + (['/dados/administradoras.json'] if 'adm' in extra else []) + (['/dados/ranking.json', '/dados/nota.json', '/dados/historico.json'] if 'ranking' in extra else []) + (['/dados/credito.json'] if 'credito' in extra else []) + (['/dados/assembleias.json'] if 'assembleias' in extra else [])
+    carregar = ['/dados/taxas.json', '/dados/pesquisa.json'] + (['/dados/noticias.json'] if i == 'inicio' else []) + (['/dados/graficos.json'] if 'graficos' in extra else []) + (['/dados/administradoras.json'] if 'adm' in extra else []) + (['/dados/ranking.json', '/dados/nota.json', '/dados/historico.json'] if 'ranking' in extra else []) + (['/dados/credito.json'] if 'credito' in extra else []) + (['/dados/assembleias.json'] if 'assembleias' in extra else []) + (['/dados/noticias.json'] if 'noticias' in extra else [])
     if i == 'privado': carregar = ['/dados/privado.enc.json']
     ld = []
     if i == 'inicio':
@@ -111,6 +113,7 @@ def build(i):
     if i == 'ranking': scripts += '\n<script defer src="/nota.js"></script>'
     if i in ('ranking', 'economia'): scripts += '\n<script defer src="/historico.js"></script>'
     if i == 'ranking': scripts += '\n<script defer src="/ranking.js"></script>'
+    if i in ('inicio', 'noticias'): scripts += '\n<script defer src="/noticias.js"></script>'
     doc = head_tpl + hd + pre_main.replace('<body>', '<body data-pane="%s" data-load="%s">' % (i, carrega.strip())) + '<main>\n' + body_pane + '\n</main>' + tail.replace('<!--STICKY-->', sticky).replace('<!--SCRIPTS-->', scripts)
     doc = tab_on(fix_links(doc, i), i)
     out = os.path.join(H, slug, 'index.html') if slug else os.path.join(H, 'index.html')

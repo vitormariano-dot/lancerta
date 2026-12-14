@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Metodologia e fontes dos dados da Lancerta</title>
+<meta name="description" content="De onde vêm os números do site, as datas dos dados do Banco Central, como calculamos cada métrica, as premissas das simulações e o que ainda não se sabe.">
+<link rel="canonical" href="https://lancerta.onrender.com/metodologia/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060914"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lancerta"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Metodologia e fontes dos dados da Lancerta">
+<meta property="og:description" content="De onde vêm os números do site, as datas dos dados do Banco Central, como calculamos cada métrica, as premissas das simulações e o que ainda não se sabe.">
+<meta property="og:url" content="https://lancerta.onrender.com/metodologia/">
+<meta property="og:image" content="https://lancerta.onrender.com/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Metodologia e fontes dos dados da Lancerta">
+<meta name="twitter:description" content="De onde vêm os números do site, as datas dos dados do Banco Central, como calculamos cada métrica, as premissas das simulações e o que ainda não se sabe.">
+<meta name="twitter:image" content="https://lancerta.onrender.com/og.svg">
+<link rel="preload" href="/dados/taxas.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/pesquisa.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lancerta.onrender.com/"},{"@type":"ListItem","position":2,"name":"Metodologia e fontes dos dados da Lancerta","item":"https://lancerta.onrender.com/metodologia/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-pane="metodologia" data-load="">
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="/" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="/simulador/" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <a data-go="inicio" href="/">Início</a>
+    <a data-go="oque" href="/o-que-e-consorcio/"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></a>
+    <a data-go="simulador" href="/simulador/">Simulador</a>
+    <a data-go="comparar" href="/comparar/">Comparar</a>
+    <a data-go="ranking" href="/ranking-administradoras/">Ranking</a>
+    <a data-go="assembleias" href="/resultados-de-assembleias/"><span class="dk">Assembleias</span><span class="mb">Assembleias</span></a>
+        <a data-go="comprar" href="/como-escolher/"><span class="dk">Vou comprar</span><span class="mb">Comprar</span></a>
+    <a data-go="lance" href="/como-funciona-o-lance/"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></a>
+    <a data-go="lanceotimo" href="/lance-otimo/">Lance ótimo</a>
+        <a data-go="economia" href="/analise-economica/"><span class="dk">Análise econômica</span><span class="mb">Economia</span></a>
+    <a data-go="precos" href="/precos/">Preços</a>
+    <a data-go="seguranca" href="/seguranca/">Segurança</a>
+    <a data-go="faq" href="/duvidas/">Dúvidas</a>
+    <a data-go="privado" href="/area-privada/" class="lock">🔒 Área privada</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="pane on" id="metodologia"><section class="s"><div class="wrap">
+  <h2>Metodologia e fontes</h2>
+  <p class="sub">De onde vêm os números do site, de que data eles são e o que ainda não se sabe. Se um número não tem fonte aqui, ele não deveria estar no site.</p>
+  <div class="tw"><table class="mt"><thead><tr><th>Fonte</th><th>O que usamos</th><th>Data dos dados</th></tr></thead><tbody>
+    <tr><td><b>Banco Central — Consórcios, dados consolidados</b> (segmentos e grupos)</td><td>Cotas ativas, taxa de administração média, prazo, contempladas em 12 meses, excluídas e em atraso, por administradora e segmento</td><td>set/2026, publicado em 17/11/2026 (Honda e Racon: ago/2026)</td></tr>
+    <tr><td><b>Banco Central — Panorama de Consórcios</b></td><td>Contemplações por lance e por sorteio, índice de exclusão, cotas ativas por segmento, taxa média dos grupos novos</td><td>jun/2026</td></tr>
+    <tr><td><b>Banco Central — Ranking de reclamações</b> de administradoras de consórcio</td><td>Índice de reclamações procedentes por milhão de consorciados</td><td>1º semestre/2026 e 2º semestre/2025</td></tr>
+    <tr><td><b>Banco Central — SGS</b> (taxas médias de juros, pessoa física)</td><td>SFH, SFI, veículos, CDC, pessoal, consignado, Selic, CDI, IPCA e TR</td><td>mês indicado na tabela da aba <a href="/comparar/" data-go="comparar">Comparar</a>; atualizado em <span data-k="atualizado">07/12/2026</span></td></tr>
+    <tr><td><b>Banco Central — relação de instituições em funcionamento</b></td><td>Lista das 130 administradoras autorizadas, com CNPJ, UF e site</td><td>consultada em 07/12/2026; cotas ativas de set/2026</td></tr>
+    <tr><td><b>Regras de lance, embutido e FGTS</b> por administradora</td><td>Sites, blogs e materiais das administradoras (etiqueta <span class="tag oficial">oficial</span>), reportagens (<span class="tag imprensa">imprensa</span>) e representantes, concessionárias ou assessorias (<span class="tag corretora">corretora</span>)</td><td>pesquisa de 13/12/2026; cada linha traz a fonte e o ano</td></tr>
+    <tr><td><b>Legislação</b></td><td>Lei 11.795/2008 (Lei dos Consórcios), Res. BCB 285/2023 (fundo de reserva opcional, em vigor desde 01/07/2024), Lei 8.036/1990 (FGTS) e Código de Defesa do Consumidor</td><td>vigentes em dez/2026</td></tr>
+  </tbody></table></div>
+
+  <div class="grid g2" style="margin-top:22px">
+    <div class="card"><h3>Como calculamos</h3><ul class="ck">
+      <li><b>Consórcio:</b> total = carta × (1 + taxa de administração + 2% de fundo de reserva). Os 2% são <b>premissa nossa</b>, porque o fundo de reserva não é divulgado.</li>
+      <li><b>Financiamento:</b> tabelas SAC e Price com a taxa média do Banco Central; IOF em veículos e empréstimos; sem seguros e tarifas. "Valores de hoje" descontam o IPCA em 12 meses.</li>
+      <li><b>"Até 40%" e "até 30%":</b> imóvel de R$ 300 mil em 200 meses e carro de R$ 100 mil, em valores nominais, sem lance e sem seguros. Premissas completas na página inicial.</li>
+      <li><b>Investir no CDI:</b> a mesma parcela do consórcio, rendendo o CDI líquido de 15% de IR, em termos reais.</li>
+      <li><b>Lance ótimo:</b> lance sugerido = maior lance vencedor informado + margem. O CET é a taxa mensal que iguala crédito recebido e parcelas futuras. Detalhes na própria calculadora.</li>
+      <li><b>Análise econômica (CET do crédito):</b> taxa que iguala a carta recebida (menos embutido e lance do bolso) às parcelas futuras; as parcelas pagas antes entram como dinheiro aplicado no CDI líquido. Taxas de mercado: BCB por instituição (mínimo, mediana, máximo; taxas 0,0 reportadas são ignoradas). Correção anual e mês de contemplação são hipóteses do usuário.</li>
+      <li><b>Contemplação mensal:</b> contempladas em 12 meses ÷ 12 ÷ média das cotas não contempladas.</li></ul></div>
+    <div class="card"><h3>O que não sabemos (e dizemos)</h3><ul class="ck x">
+      <li>Os <b>lances vencedores de cada grupo</b> não são públicos. O que a calculadora usa é o que você informa.</li>
+      <li>O Banco Central <b>não separa sorteio e lance por administradora</b>: só o total do mercado (cerca de 80% por lance).</li>
+      <li>O <b>fundo de reserva</b> e o <b>seguro</b> variam por contrato e não há dado consolidado.</li>
+      <li>As <b>regras de lance</b> valem grupo a grupo. O que está no ranking é a regra geral encontrada na fonte indicada.</li>
+      <li>Os dados têm datas diferentes (set/2026, jun/2026, 1º sem/2026). Cada tela diz qual usa.</li>
+      <li>Nada aqui garante contemplação nem resultado.</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Independência</h3><p>A Lancerta não é administradora de consórcio, não vende cotas e não é instituição financeira. Nenhuma parceria altera as comparações. Os números do site são gerados por scripts versionados do projeto, a partir dos arquivos do Banco Central, e ficam nos arquivos de dados do próprio site.</p></div>
+  <div class="card" id="nota" style="margin-top:16px"><h3>Nota Lancerta (0 a 100), versão 1.0</h3>
+    <p>Cobre as 130 administradoras do cadastro do BCB em 13/12/2026; 121 têm dados completos e são ranqueadas. Cada dimensão vira um percentil entre as ranqueadas (100 = melhor) e a nota é a soma ponderada. Custo e velocidade são medidos <b>em relação à média do mesmo segmento</b>, ponderados pelo mix de cotas de cada empresa (uma administradora de motos não é comparada com uma de imóveis).</p>
+    <div class="tw"><table><thead><tr><th>Dimensão</th><th>Peso</th><th>O que entra</th></tr></thead><tbody>
+    <tr><th>Custo</th><td>20%</td><td>Taxa de administração ÷ prazo do grupo, ponderada pelas cotas e dividida pela média do segmento (BCB). Não inclui fundo de reserva nem seguro.</td></tr>
+    <tr><th>Velocidade de contemplação</th><td>15%</td><td>Contempladas em 12 meses ÷ não contempladas, ao mês, relativa ao segmento (BCB). Depende da idade dos grupos; o BCB não separa lance e sorteio por administradora.</td></tr>
+    <tr><th>Solidez</th><td>20%</td><td>Cotas em atraso (40%), índice de exclusão (35%) e escala em log das cotas ativas (25%).</td></tr>
+    <tr><th>Reclamações</th><td>25%</td><td>BCB (procedentes por milhão de clientes em 4 semestres, com ajuste para amostra pequena), Consumidor.gov.br (só com 30 ou mais reclamações) e Reclame Aqui (% resolvidas); pesos redistribuídos entre as fontes disponíveis.</td></tr>
+    <tr><th>Sanções</th><td>10%</td><td>Penalidades em processos sancionadores do BCB desde 2013, pelo CNPJ da própria administradora.</td></tr>
+    <tr><th>Transparência</th><td>10%</td><td>Site cadastrado e no ar, link de assembleia, adesão ao Consumidor.gov.br e resultado de assembleia aberto.</td></tr></tbody></table></div>
+    <p><b>Selos:</b> A (volume alto de clientes, mais de uma fonte externa e 20 mil cotas ou mais), B (dado de reclamação no BCB e 5 mil cotas ou mais), C (demais casos). <b>Dado ausente</b> vale 30 pontos e fica marcado. <b>Processos judiciais não entram</b>: não há fonte pública por CNPJ. <b>Associações e fundações com grupos fechados</b> (FHE, Clube Naval, Unafisco, ABM e outras) são marcadas como "só associados".</p>
+    <p class="note">Limites: dados de set/2026 (defasagem de cerca de 2 meses); penalidades contra o banco controlador, com outro CNPJ, não são atribuídas à administradora; o Reclame Aqui das posições 21 a 49 vem de trechos indexados, não da página ao vivo; a transparência mede sinais na web, não a qualidade do atendimento. <b>Changelog:</b> v1.0 (13/12/2026), primeira versão. Próximos passos: lances enviados pelos usuários, tempo até a contemplação informado, alerta mensal de piora e processos judiciais, com consulta pública antes de mudar pesos. <a href="/ranking-administradoras/" data-go="ranking">Ver o ranking</a>.</p></div>
+</div></section></section>
+</main>
+
+<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="/ranking-administradoras/" data-go="ranking">Ver o ranking</a></div>
+<footer><div class="wrap">
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p class="fnav"><a href="/metodologia/" data-go="metodologia">Metodologia e fontes</a> · <a href="/seguranca/" data-go="seguranca">Segurança</a> · <a href="/duvidas/" data-go="faq">Dúvidas</a> · <a href="/precos/" data-go="precos">Preços</a> · <a href="/caso-real/" data-go="caso">Caso real</a> · <a href="/parceiros/" data-go="parceiros">Para corretores</a> · <a href="/app.html">Painel avançado</a></p>
+  <p>© 2026 Lancerta · Beta</p>
+</div></footer>
+<script>window.ROUTES={"inicio":"/","oque":"/o-que-e-consorcio/","simulador":"/simulador/","comparar":"/comparar/","ranking":"/ranking-administradoras/","comprar":"/como-escolher/","lance":"/como-funciona-o-lance/","lanceotimo":"/lance-otimo/","economia":"/analise-economica/","assembleias":"/resultados-de-assembleias/","parceiros":"/parceiros/","caso":"/caso-real/","precos":"/precos/","seguranca":"/seguranca/","faq":"/duvidas/","metodologia":"/metodologia/","privado":"/area-privada/"}</script>
+<script defer src="/core.js"></script>
+<script defer src="/charts.js"></script>
+<script defer src="/site.js"></script>
+</body></html>

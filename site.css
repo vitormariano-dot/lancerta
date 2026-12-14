@@ -115,3 +115,12 @@ code{background:#141e3b;border:1px solid #2a3a6a;border-radius:6px;padding:1px 6
 .mcta{font-weight:750;text-decoration:none;margin-top:auto;padding-top:6px}
 .mf{color:var(--mut);font-size:11.5px;opacity:.85}
 @media(max-width:600px){.mnum{font-size:30px}.mspk{width:100px}}
+/* notícias e legislação */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chips button{background:#0c1328;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 14px;font-weight:650;font-size:14px;cursor:pointer}
+.chips button.on{color:var(--txt);background:#141e3b;border-color:#2a3a6a}
+.ncard{display:flex;flex-direction:column;gap:8px}
+.ncard h3{font-size:16.5px;margin:0;line-height:1.35}.ncard h3 a{color:var(--txt);text-decoration:none}.ncard h3 a:hover{color:var(--g)}
+.nmeta{font-size:12.5px;color:var(--mut)}.ncard p{font-size:14px;color:var(--mut);margin:0}
+.ntag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;border:1px solid var(--line);color:var(--y);margin-right:6px}
+#legTab td{vertical-align:top;font-size:13.5px}#legTab td.imp{color:var(--mut);font-size:12.5px}

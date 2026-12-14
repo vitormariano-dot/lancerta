@@ -23,9 +23,9 @@
   go(location.hash.slice(1) || 'inicio');
 
   const getJ = u => fetch(u, { cache: 'no-cache' }).then(r => r.json());
-  Promise.all([getJ('dados/taxas.json'), getJ('dados/pesquisa.json'), getJ('dados/administradoras.json')]).then(([T, P, A]) => { init(T, P); admLista(A); }).catch(e => console.warn('dados', e));
+  Promise.all([getJ('dados/taxas.json'), getJ('dados/pesquisa.json'), getJ('dados/administradoras.json'), getJ('dados/graficos.json').catch(() => null)]).then(([T, P, A, G]) => { init(T, P, G); admLista(A); }).catch(e => console.warn('dados', e));
 
-  function init(T, P) {
+  function init(T, P, G) {
     const S = T.series, X = T.extras.consorcio, casos = C.casos(T), I = P.imovel, Ca = P.carro, M = P.mercado;
     const econIm = I.fin_total - I.cons_total, econCa = Ca.fin_total - Ca.cons_total;
     const txt = t => t.replace(/(\d+)\.(\d+)%/g, '$1,$2%').replace(/ \(.*\)/, '');
@@ -41,7 +41,7 @@
       adm_tab: Object.values(X.segmentos).map(s => s.nome + ' ' + pc(s.taxaAdm, 2)).join(' · ')
     };
     $$('[data-k]').forEach(el => { if (K[el.dataset.k] != null) el.textContent = K[el.dataset.k]; });
-    comparar(T, casos); tabela(T); simulador(T); lance();
+    comparar(T, casos); tabela(T); simulador(T); lance(); lanceOtimo(); if (G) { graficos(G); window.addEventListener('lancerta:redraw', () => { graficos(G); window.dispatchEvent(new Event('lancerta:redraw2')); }); }
   }
   function admLista(A) {
     const norm = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -54,18 +54,31 @@
 
   // ---------- comparações ----------
   function comparar(T, casos) {
+    const K = window.Charts;
+    const linhas = c => [{ nome: 'Consórcio', nota: `taxa adm. ${pc(c.taxaAdm, 2)} + 2% fundo, ${c.prazo} meses`, total: c.cons.total, parcela: c.cons.parcela, cons: true }]
+      .concat(c.alts.map(a => ({ nome: a.nome, nota: a.nota, total: a.r.total, parcela: a.r.parcela, econ: a.econ })))
+      .concat([{ nome: 'Juntar investindo no CDI', nota: `mesma parcela do consórcio, ${c.inv.meses} meses até juntar`, total: c.inv.total, parcela: c.inv.parcela, inv: true }]);
+    const cor = r => r.cons ? 'var(--g)' : r.inv ? 'var(--v)' : 'var(--r)';
     $('#cmpOut').innerHTML = casos.map(c => {
-      const rows = [{ nome: 'Consórcio', nota: `taxa adm. ${pc(c.taxaAdm, 2)} + 2% fundo, ${c.prazo} meses`, total: c.cons.total, parcela: c.cons.parcela, cons: true }]
-        .concat(c.alts.map(a => ({ nome: a.nome, nota: a.nota, total: a.r.total, parcela: a.r.parcela, econ: a.econ })))
-        .concat([{ nome: 'Juntar investindo no CDI', nota: `mesma parcela do consórcio, ${c.inv.meses} meses até juntar`, total: c.inv.total, parcela: c.inv.parcela, inv: true }]);
-      const mx = Math.max(...rows.map(r => r.total));
-      return `<div class="card"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><h3>${esc(c.nome)}: ${brl(c.valor)}</h3><span class="pill y">valor médio das cartas no Brasil</span></div>
-      <div class="tw" style="margin-top:12px"><table><thead><tr><th>Caminho</th><th>Total pago (hoje)</th><th>Parcela</th><th>Consórcio sai</th></tr></thead><tbody>
-      ${rows.map(r => `<tr><td><b>${esc(r.nome)}</b><br><span style="color:var(--mut);font-size:12.5px">${esc(r.nota)}</span><div class="meter" style="margin-top:6px"><i style="width:${(r.total / mx * 100).toFixed(1)}%;background:${r.cons ? 'var(--g)' : r.inv ? 'var(--v)' : 'var(--r)'}"></i></div></td>
-        <td><b>${brl(r.total)}</b></td><td>${brl(r.parcela)}</td><td>${r.cons ? '—' : r.inv ? `<span class="pill r">${pc((r.total / c.cons.total - 1) * 100)} mais caro que investir</span>` : (r.econ > 0 ? `<span class="pill g">${pc(r.econ * 100)} mais barato</span>` : `<span class="pill r">${pc(-r.econ * 100)} mais caro</span>`)}</td></tr>`).join('')}
-      </tbody></table></div>
+      const rows = linhas(c), mx = Math.max(...rows.map(r => r.total));
+      return `<div class="card cmp-card"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center"><h3>${esc(c.nome)}: ${brl(c.valor)}</h3><span class="pill y">carta média no Brasil</span></div>
+      <div class="linha cons" style="margin-top:10px"><div style="flex:1"><b class="grn">Consórcio</b><br><span style="color:var(--mut);font-size:12.5px">${esc(rows[0].nota)}</span><div class="meter"><i style="width:${(rows[0].total / mx * 100).toFixed(1)}%;background:var(--g)"></i></div></div><div style="text-align:right"><b>${brl(rows[0].total)}</b><br><span style="color:var(--mut);font-size:12.5px">${brl(rows[0].parcela)}/mês</span></div></div>
+      ${rows.slice(1).map(r => `<div class="linha"><div style="flex:1"><b>${esc(r.nome)}</b><br><span style="color:var(--mut);font-size:12.5px">${esc(r.nota)}</span><div class="meter"><i style="width:${(r.total / mx * 100).toFixed(1)}%;background:${cor(r)}"></i></div></div>
+        <div style="text-align:right"><b>${brl(r.total)}</b><br>${r.inv ? `<span class="pill r">${pc((r.total / c.cons.total - 1) * 100)} mais caro que investir</span>` : (r.econ > 0 ? `<span class="pill g">consórcio ${pc(r.econ * 100)} mais barato</span>` : `<span class="pill r">consórcio ${pc(-r.econ * 100)} mais caro</span>`)}</div></div>`).join('')}
       <p class="note">Investir sai mais barato porque o seu dinheiro rende juros a seu favor — mas você só compra depois de ${c.inv.meses} meses (~${(c.inv.meses / 12).toLocaleString('pt-BR', { maximumFractionDigits: 1 })} anos). No consórcio você pode ser contemplado já no primeiro mês, por sorteio ou lance.</p></div>`;
     }).join('');
+    if ($('#cmpSeg') && K) {
+      const draw = i => {
+        $$('#cmpSeg button').forEach((b, k) => b.classList.toggle('on', k === i));
+        const c = casos[i];
+        K.hbars($('#cmpChart'), linhas(c).map(r => ({ name: r.nome, sub: r.nota, value: r.total, color: r.cons ? K.COL.g : r.inv ? K.COL.v : K.COL.r })), { labelW: 230, title: 'total pago em ' + c.nome });
+      };
+      $('#cmpSeg').innerHTML = casos.map((c, i) => `<button type="button" data-i="${i}">${esc(c.nome)}</button>`).join('');
+      let cur = 0;
+      $('#cmpSeg').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) { cur = +b.dataset.i; draw(cur); } });
+      window.addEventListener('lancerta:redraw', () => draw(cur)); window.addEventListener('lancerta:redraw2', () => draw(cur));
+      draw(0);
+    }
   }
   function tabela(T) {
     const S = T.series, he = T.extras.home_equity;
@@ -108,12 +121,101 @@
           : `<div class="card" style="border-color:var(--r)"><b class="red">Neste caso o consórcio sai mais caro (${brl(-econ)}).</b><p>Prefira ${esc(a[1])} ou reduza a taxa de administração/prazo do consórcio.</p></div>`}
         <p class="note">Investindo por conta própria você gastaria ${brl(inv.total)}, mas só compraria daqui a ${inv.meses} meses. No consórcio você concorre todo mês por sorteio e pode antecipar com lance.</p>
         <p style="margin-top:14px"><a class="btn" href="#lance" data-go="lance">Como aumentar minhas chances →</a></p>`;
+      try { acumSim(T, v, cons, fin, tx, nf, ent, a[1], a[5]); } catch (x) { console.warn('graf', x); }
       $('#sFonte').textContent = `Taxa média do Banco Central para ${a[1].toLowerCase()} e taxa de administração média dos consórcios de ${seg[st.seg].nome.toLowerCase()}. Edite com os números da sua proposta.`;
     }
     $('#sSeg').addEventListener('click', e => { const b = e.target.closest('[data-s]'); if (b) setSeg(b.dataset.s); });
     $('#sAlt').onchange = e => setAlt(+e.target.value);
-    ['#sValor', '#sPrazo', '#sAdm', '#sTaxa', '#sPrazoF', '#sEnt'].forEach(id => $(id).addEventListener('input', calc));
+    ['#sValor', '#sPrazo', '#sAdm', '#sTaxa', '#sPrazoF', '#sEnt'].forEach(id => $(id).addEventListener('input', calc)); window.addEventListener('lancerta:redraw', calc); window.addEventListener('lancerta:redraw2', calc);
     setSeg('imovel');
+  }
+
+  function acumSim(T, v, cons, fin, tx, nf, ent, nomeAlt, iof) {
+    const el = $('#chSimAcum'); if (!el || !window.Charts) return;
+    const K = window.Charts, i = C.am(tx), finv = (v - ent * v / 100) * (1 + (iof ? C.IOF : 0)), p = C.pmt(finv, i, nf);
+    const acc = (arr, ini) => { let a = ini || 0; return arr.map(x => a += x); };
+    const serieF = acc(Array(nf).fill(p), fin.entrada), serieC = acc(Array(cons.prazo).fill(cons.parcela));
+    K.lines(el, [{ name: 'Consórcio', color: K.COL.g, values: serieC }, { name: nomeAlt, color: K.COL.r, values: serieF }], { title: 'acumulado pago mês a mês' });
+  }
+
+  // ---------- gráficos com dados da pesquisa (BCB) ----------
+  function graficos(G) {
+    const K = window.Charts; if (!K) return;
+    const curto = m => m === 'Consórcio' ? 'Consórcio' : m.replace('Financiamento ', 'Financ. ');
+    const nome = s => s.modalidade === 'Consórcio' ? 'Consórcio (taxa média)' : s.modalidade.replace('Financiamento', 'Financiamento') + (s.cenario.startsWith('Taxa média total') ? ' (SFH+SFI)' : s.cenario.startsWith('Banco do Brasil') ? ' (melhor taxa: BB)' : ' (taxa média)');
+    const cores = s => s.modalidade === 'Consórcio' ? K.COL.g : s.cenario.startsWith('Taxa média total') || s.cenario.startsWith('Banco do Brasil') ? K.COL.y : 'Price' in { Price: 1 } && s.modalidade.includes('Price') && s.cenario.startsWith('Taxa média de mercado') ? K.COL.r : K.COL.r;
+    const barras = (el, grupo, bem) => { if (!$(el)) return; K.hbars($(el), grupo.series.map(s => ({ name: nome(s), sub: `${s.prazo} meses · ${s.taxa.replace(/ \(.*\)/, '')}`, value: s.total, color: s.modalidade === 'Consórcio' ? K.COL.g : (s.cenario.startsWith('Taxa média total') || s.cenario.startsWith('Banco do Brasil')) ? K.COL.y : K.COL.r })), { labelW: 250 }); };
+    barras('#chTotalIm', G.imovel); barras('#chTotalCa', G.carro);
+    if ($('#chAcumIm')) K.lines($('#chAcumIm'), G.imovel.series.map(s => ({ name: nome(s), color: s.modalidade === 'Consórcio' ? K.COL.g : (s.cenario.startsWith('Taxa média total') ? K.COL.y : s.modalidade.includes('Price') ? K.COL.v : K.COL.r), dash: s.cenario.startsWith('Taxa média total'), values: s.acumulado })), { ref: { value: G.imovel.valor, label: 'valor do imóvel: ' + brl(G.imovel.valor) } });
+    const nomes = { 'ADM CONS NAC HONDA LTDA': 'Honda', 'BB CONSÓRCIOS': 'BB Consórcios', 'BRADESCO CONS. LTDA.': 'Bradesco', 'ADEMICON ADM CONS S.A.': 'Ademicon', 'ITAÚ ADM DE CONSÓRCIOS LTDA': 'Itaú', 'PORTO SEGURO ADM. CONS. LTDA': 'Porto Seguro', 'SICOOB ADM CONS LTDA.': 'Sicoob', 'ADM CONS SICREDI LTDA': 'Sicredi', 'HS ADM CONS S.A.': 'HS Consórcios', 'EMBRACON ADM CONS S.A.': 'Embracon', 'SANTANDER BRASIL ADM CONS LTDA': 'Santander', 'XS5 ADM CONS S.A.': 'XS5 (Caixa)' };
+    if ($('#chShare')) { const M = G.market_share; K.hbars($('#chShare'), M.top.map(t => ({ name: nomes[t.nome] || t.nome, sub: t.cotas.toLocaleString('pt-BR') + ' cotas', value: t.share, color: K.COL.b })).concat([{ name: `Outras ${M.n_adm - M.top.length}`, sub: M.outros_cotas.toLocaleString('pt-BR') + ' cotas', value: M.outros_share, color: K.COL.m }]), { fmt: v => pc(v, 1), labelW: 170 }); }
+    if ($('#chSeg')) K.hbars($('#chSeg'), G.segmentos.map(s => ({ name: s.nome.replace('Veículos automotores (leves)', 'Carros').replace('Veículos pesados/máquinas', 'Pesados e máquinas'), sub: s.cotas.toLocaleString('pt-BR') + ' cotas', value: s.share, color: K.COL.v })), { fmt: v => pc(v, 1), labelW: 190 });
+    if ($('#chLanceSorteio')) K.stacked($('#chLanceSorteio'), G.lance_sorteio.map(r => ({ name: r.nome === 'Total' ? 'Todos os bens' : r.nome, pct: r.pct_lance })));
+  }
+
+  // ---------- lance ótimo ----------
+  function irr(F) { // menor taxa mensal (>= -5%) que zera o valor presente; varre para evitar raízes espúrias
+    const npv = r => F.reduce((a, f, t) => a + f / Math.pow(1 + r, t), 0);
+    let pr = -0.05, pv = npv(pr);
+    for (let r = -0.0495; r <= 0.5; r += 0.0005) {
+      const v = npv(r);
+      if (pv === 0) return pr;
+      if ((pv < 0) !== (v < 0)) { let lo = pr, hi = r; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if ((npv(lo) < 0) !== (npv(m) < 0)) hi = m; else lo = m; } return (lo + hi) / 2; }
+      pr = r; pv = v;
+    }
+    return null;
+  }
+  function lanceOtimo() {
+    if (!$('#oRes')) return;
+    const ids = ['#oCarta', '#oSaldo', '#oVenc', '#oMargem', '#oCaixa', '#oEmb', '#oCotas', '#oParc', '#oRest', '#oEspera'];
+    function calc() {
+      const carta = +$('#oCarta').value || 0, saldo = +$('#oSaldo').value || 0, margem = Math.max(0, +$('#oMargem').value || 0);
+      const caixa = Math.max(0, +$('#oCaixa').value || 0), embMax = Math.min(100, Math.max(0, +$('#oEmb').value || 0)), ncotas = Math.max(1, Math.round(+$('#oCotas').value || 1));
+      const venc = ($('#oVenc').value.match(/\d+(?:[.,]\d+)?/g) || []).map(x => +x.replace(',', '.')).filter(x => x > 0 && x <= 100);
+      if (!carta || !venc.length) { $('#oRes').innerHTML = '<h3>Resultado</h3><p>Informe o valor da carta e pelo menos um lance vencedor recente do grupo.</p>'; return; }
+      const maior = Math.max(...venc), menor = Math.min(...venc), medio = venc.reduce((a, b) => a + b, 0) / venc.length;
+      const sug = Math.min(100, maior + margem), lanceR = sug / 100 * carta;
+      const embMaxR = embMax / 100 * carta, embPossivel = caixa + embMaxR;           // maior lance possível com caixa + embutido
+      const cabe = lanceR <= embPossivel + 0.5;
+      const usado = Math.min(sug, cabe ? sug : embPossivel / carta * 100);          // lance efetivamente possível
+      const usadoR = usado / 100 * carta;
+      const alvoEmb = Math.min(lanceR, embMaxR), alvoBolso = Math.max(0, lanceR - alvoEmb);
+      const embR = alvoEmb, bolso = alvoBolso;
+      const credLiq = carta - embR;
+      // CET contemplado agora com o lance possível
+      const parc = +$('#oParc').value || 0, rest = Math.max(1, Math.round(+$('#oRest').value || 1)), espera = Math.min(rest - 1, Math.max(1, Math.round(+$('#oEspera').value || 1)));
+      let cetAgora = null, cetEspera = null;
+      if (parc > 0 && saldo > 0) {
+        const fluxo = (credito, abate, inicio) => { const F = Array(inicio).fill(0); F[inicio] = credito; let dev = Math.max(0, saldo - abate - inicio * parc);
+          for (let k = 1; k <= rest - inicio && dev > 0.5; k++) { const pg = Math.min(parc, dev); F.push(-pg); dev -= pg; } return F; };
+        // agora: recebe crédito líquido menos o dinheiro do lance; o lance abate o saldo
+        const Fa = fluxo(credLiq - bolso, usadoR, 0); cetAgora = irr(Fa);
+        // esperar: paga 'espera' parcelas sem ser contemplado; contemplado sem lance recebe a carta cheia
+        const Fe = fluxo(carta, 0, espera);
+        // parcelas pagas antes da contemplação entram como saída
+        for (let k = 0; k < espera; k++) Fe[k] = -parc;
+        cetEspera = irr(Fe);
+      }
+      const parcelas_pagas_ate_quitar = k => k;
+      const avisoCotas = ncotas >= 3 ? `Você tem <b>${ncotas} cotas</b>: concentre o dinheiro em <b>1 ou 2 cotas</b> e deixe as outras só com lance mínimo embutido. Espalhar lances médios costuma fazer todas perderem.`
+        : ncotas === 2 ? 'Você tem <b>2 cotas</b>: se o dinheiro não bastar para um lance forte nas duas, concentre em uma e deixe a outra só com lance mínimo embutido. Se der para as duas, oferte em assembleias diferentes.'
+        : 'Com <b>1 cota</b>, foque nela: calibre o lance pelo histórico do grupo e escolha um mês de menor disputa.';
+      const fmtCet = r => r == null ? '—' : pc(r * 100, 2) + ' a.m.';
+      $('#oRes').innerHTML = `<h3>Resultado</h3>
+        <div class="kv"><div><b class="grn">${pc(sug, 1)}</b><span>lance sugerido (maior vencedor ${pc(maior, 1)} + ${pc(margem, 1).replace('%', '')} pontos)</span></div>
+        <div><b>${brl(lanceR)}</b><span>lance sugerido em reais</span></div>
+        <div><b>${pc(medio, 1)}</b><span>média dos vencedores informados (${pc(menor, 1)} a ${pc(maior, 1)})</span></div></div>
+        <h3 style="margin-top:14px">De onde sai o lance</h3>
+        <div class="kv"><div><b class="y">${brl(bolso)}</b><span>do seu bolso (para o lance sugerido)</span></div><div><b class="v" style="color:var(--v)">${brl(embR)}</b><span>embutido (parte da própria carta)</span></div><div><b>${brl(credLiq)}</b><span>crédito que você recebe</span></div></div>
+        ${cabe ? `<p class="grn"><b>Cabe no seu dinheiro:</b> com ${brl(caixa)} disponíveis + até ${brl(embMaxR)} de embutido, você consegue ofertar o lance sugerido. Sobram ${brl(Math.max(0, caixa - bolso))}.</p>`
+          : `<p class="red"><b>Não cabe no seu dinheiro:</b> faltam <b>${brl(lanceR - embPossivel)}</b> para o lance sugerido. Com ${brl(caixa)} + embutido de até ${brl(embMaxR)}, o máximo que você consegue ofertar é <b>${pc(embPossivel / carta * 100, 1)}</b>${embPossivel / carta * 100 > maior ? ' — ainda acima do maior vencedor recente.' : ' — abaixo do maior vencedor recente. Considere esperar um mês de menor disputa ou rever a cota escolhida.'}</p>`}
+        <h3 style="margin-top:14px">Custo do crédito (CET): ganhar agora x esperar</h3>
+        <div class="kv"><div><b>${fmtCet(cetAgora)}</b><span>contemplado agora com lance de ${pc(usado, 1)}${cabe ? '' : ' (o máximo possível com seu dinheiro)'}</span></div><div><b>${fmtCet(cetEspera)}</b><span>esperar ${espera} meses e ser contemplado sem lance</span></div></div>
+        ${cetAgora != null && cetEspera != null ? `<p>${cetAgora <= cetEspera ? 'Neste cenário, <b>ser contemplado agora</b> sai com custo mensal menor ou igual ao de esperar.' : 'Neste cenário, <b>esperar</b> sai com custo mensal menor — mas você fica sem o bem (ou sem o crédito) durante a espera, e o sorteio não depende de você.'} Ganhar antes também permite usar o crédito mais cedo.</p>` : '<p>Preencha a parcela mensal e o saldo devedor para ver o CET.</p>'}
+        <div class="card" style="margin-top:12px;background:#0a1124"><b>🎯 Estratégia:</b> ${avisoCotas}</div>
+        <p class="note">Referência, não garantia: ninguém pode garantir contemplação.</p>`;
+    }
+    ids.forEach(id => { const e = $(id); if (e) e.addEventListener('input', calc); }); calc();
   }
 
   // ---------- chance de lance ----------
@@ -129,6 +231,9 @@
     }
     ['#lCarta', '#lEmb', '#lDin', '#lMin', '#lMed', '#lMax'].forEach(id => $(id).addEventListener('input', calc)); calc();
   }
+
+  // redesenha os gráficos quando a largura muda (layout mobile x desktop) ou quando a aba aparece
+  let rsz; window.addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(() => window.dispatchEvent(new Event('lancerta:redraw')), 200); });
 
   // ---------- área privada (AES-GCM + PBKDF2, tudo no navegador) ----------
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));

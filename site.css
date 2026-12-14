@@ -52,3 +52,24 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);fon
 .lockbox{max-width:460px;margin:40px auto;text-align:center}.err{color:var(--r);font-weight:700;min-height:22px;margin-top:8px}
 .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:12px 0}.kv div{background:#0a1124;border:1px solid var(--line);border-radius:14px;padding:12px}.kv b{display:block;font-size:20px}.kv span{font-size:12.5px;color:var(--mut)}
 ul.ck.x li:before{content:"✗";color:var(--r)}
+/* gráficos, passos e ajustes mobile (13/12/2026) */
+.chart svg{width:100%;height:auto;display:block;margin-top:10px}
+.chart .grid{stroke:#1f2b4d;stroke-width:1}
+.chart .t-lbl{fill:#eef2ff;font-size:14px;font-weight:700}.chart .t-sub{fill:#9aa6cc;font-size:11.5px}
+.chart .t-val{fill:#eef2ff;font-size:14px;font-weight:800}.chart .t-ax{fill:#9aa6cc;font-size:12px}.chart .t-in{fill:#06101c;font-size:13px;font-weight:800}
+.csub{font-size:13.5px;color:var(--mut);margin:2px 0 0}
+.lg{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:8px;font-size:13px;color:#c9d2f2}.lg span{display:inline-flex;align-items:center;gap:6px}.lg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+a.passo{text-decoration:none;color:inherit;display:block;transition:border-color .15s}a.passo:hover{border-color:var(--g)}
+.mb{display:none}
+.selo{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:rgba(34,227,155,.14);color:var(--g)}
+.cmp-card .linha{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:center}
+.cmp-card .linha:last-child{border-bottom:0}
+.cmp-card .linha .meter{height:8px;margin-top:5px}
+.cmp-card .cons{background:rgba(34,227,155,.07);border-radius:12px;padding:4px 10px}
+@media(max-width:759px){
+ .dk{display:none}.mb{display:inline}
+ .tabs button{padding:7px 11px;font-size:13.5px}
+ .chart .t-lbl{font-size:15px}.chart .t-val{font-size:15px}
+ .row{grid-template-columns:1fr}
+ h1{font-size:38px}
+}

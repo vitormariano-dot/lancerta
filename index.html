@@ -15,13 +15,14 @@
   <div class="bar1"><a class="brand" href="#inicio" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="#simulador" data-go="simulador">Simular grátis</a></div>
   <nav class="tabs" id="tabs" aria-label="Seções">
     <button data-go="inicio">Início</button>
-    <button data-go="oque">O que é consórcio</button>
+    <button data-go="oque"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></button>
     <button data-go="simulador">Simulador</button>
     <button data-go="comparar">Comparar</button>
-    <button data-go="lance">Como funciona o lance</button>
+    <button data-go="lance"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></button>
     <button data-go="precos">Preços</button>
     <button data-go="seguranca">Segurança</button>
     <button data-go="faq">Dúvidas</button>
+    <button data-go="lanceotimo">Lance ótimo</button>
     <button data-go="privado" class="lock">🔒 Área privada</button>
   </nav>
 </div></header>
@@ -37,6 +38,16 @@
     <div class="trust"><span>✔ Lei 11.795/2008</span><span>✔ Fiscalizado pelo Banco Central</span><span>✔ <b data-k="cotas">13,86</b> milhões de cotas ativas</span><span>✔ <b data-k="nadm">130</b> administradoras autorizadas</span><span>✔ Taxas do Bacen atualizadas</span></div>
   </div></div>
 
+  <section class="s" style="padding-bottom:0"><div class="wrap">
+    <h2>Comece por aqui: <span class="hl">4 passos</span></h2>
+    <div class="grid g4 steps">
+      <a class="card passo" href="#oque" data-go="oque"><h3>Entenda o consórcio</h3><p>O que é, quanto custa e quando vale a pena.</p></a>
+      <a class="card passo" href="#simulador" data-go="simulador"><h3>Simule o seu caso</h3><p>Consórcio x financiamento x investir, com as taxas do Banco Central.</p></a>
+      <a class="card passo" href="#comparar" data-go="comparar"><h3>Compare tudo</h3><p>Gráficos lado a lado: imóvel, carro, moto, pesados e serviços.</p></a>
+      <a class="card passo" href="#lanceotimo" data-go="lanceotimo"><h3>Calcule o lance ótimo</h3><p>Quanto ofertar para aumentar suas chances sem gastar além do necessário.</p></a>
+    </div>
+  </div></section>
+
   <section class="s"><div class="wrap">
     <h2>Mesmo imóvel. <span class="hl">Muito menos dinheiro.</span></h2>
     <p class="sub">Imóvel de <b data-k="im_valor">R$ 300.000</b> em <b data-k="im_prazo">200</b> meses — tudo o que você paga até o fim:</p>
@@ -50,6 +61,11 @@
       <div class="card"><div class="num y" data-k="tx_dif">R$ 48 mil</div><p>de diferença só em taxa de administração numa carta de R$ 300 mil, entre a administradora mais barata (<span data-k="tx_min">9,2%</span>) e a mais cara (<span data-k="tx_max">25,3%</span>) de imóveis.</p></div>
       <div class="card"><div class="num red" data-k="exclusao">48,8%</div><p>das cotas acabam excluídas por desistência ou atraso. Planejar a parcela é tão importante quanto o lance.</p></div>
     </div>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card"><h3>Total pago até o fim</h3><p class="csub">Imóvel de R$ 300 mil em 200 meses · valores nominais</p><div id="chTotalIm" class="chart"></div></div>
+      <div class="card"><h3>Total pago até o fim</h3><p class="csub">Carro de R$ 100 mil · consórcio em 84 meses, financiamento em 60 meses · valores nominais</p><div id="chTotalCa" class="chart"></div></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>Quanto você já pagou, mês a mês (imóvel de R$ 300 mil)</h3><p class="csub">Soma acumulada das parcelas desde o início. No financiamento a parcela começa alta; no consórcio ela é menor e, no gráfico, constante (valores nominais, sem a correção anual pela inflação).</p><div id="chAcumIm" class="chart"></div></div>
     <p class="note">* Premissas: valores nominais, sem lance, sem seguros e sem tarifas. Imóvel de R$ 300 mil em 200 meses: consórcio com taxa de administração média do mercado (<span data-k="im_adm">20,53%</span>, Banco Central, grupos set/2026) + 2% de fundo de reserva = <span data-k="im_cons">R$ 367.590</span>, contra financiamento SAC à taxa média de mercado (<span data-k="im_fin_taxa">14,05% a.a.</span>, SGS 20772, out/2026) = <span data-k="im_fin">R$ 632.126</span> (<span data-k="im_econ">41,8%</span> menos, arredondado para 40%). Carro de R$ 100 mil: consórcio 84 meses com taxa média de 15,39% + 2% = <span data-k="ca_cons">R$ 117.390</span>, contra financiamento à taxa média de veículos (26,32% a.a., SGS 20749) em 60 meses = <span data-k="ca_fin">R$ 171.196</span> (<span data-k="ca_econ">31,4%</span> menos). Em reais de hoje (descontando o IPCA), a economia é de cerca de <span data-k="im_real">22%</span> no imóvel e <span data-k="ca_real">23%</span> no carro; contra as melhores taxas do mercado (SFH com taxa regulada, Caixa ou bancos com taxa menor) ela é menor. No consórcio o bem só chega na contemplação; no financiamento chega na hora. Contemplação não é garantida.</p>
   </div></section>
 
@@ -82,7 +98,13 @@
   <p class="sub">É uma forma de comprar um imóvel, carro, moto, caminhão ou pagar um serviço <b>em grupo e sem juros</b>. Existe desde os anos 1960 e é regido pela <a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11795.htm" target="_blank" rel="noopener">Lei 11.795/2008</a>.</p>
   <div class="grid g2">
     <div class="card"><h3>🇧🇷 Uma invenção brasileira</h3><p>O consórcio como conhecemos nasceu no Brasil e praticamente só existe aqui nesse formato: um sistema formal, com administradoras autorizadas e fiscalizadas pelo <b>Banco Central</b>, regras de assembleia, fundo de reserva e prestação de contas. Em outros países há versões informais (como as "tandas" ou os chit funds), mas sem a mesma regulação.</p></div>
-    <div class="card"><h3>🏛️ Altamente regulado</h3><p>O Banco Central autoriza cada administradora, define regras de funcionamento dos grupos e fiscaliza. O dinheiro do grupo fica separado do patrimônio da administradora. Hoje são <b data-k="cotas">13,38</b> milhões de cotas ativas e a inadimplência é de só <b data-k="inad">2,12%</b>.</p></div>
+    <div class="card"><h3>🏛️ Altamente regulado</h3><p>O Banco Central autoriza cada administradora, define regras de funcionamento dos grupos e fiscaliza. O dinheiro do grupo fica separado do patrimônio da administradora. Hoje são <b data-k="cotas">—</b> milhões de cotas ativas e a inadimplência é de só <b data-k="inad">2,12%</b>.</p></div>
+  </div>
+  <h2 style="margin-top:34px">Um mercado grande e dividido</h2>
+  <p class="sub">Participação de cada administradora nas cotas ativas (Banco Central, set/2026; Honda ago/2026). São <span data-k="nadm">130</span> administradoras autorizadas — por isso comparar taxas antes de assinar faz tanta diferença.</p>
+  <div class="grid g2">
+    <div class="card"><h3>As 10 maiores administradoras</h3><div id="chShare" class="chart"></div></div>
+    <div class="card"><h3>Cotas ativas por tipo de bem</h3><div id="chSeg" class="chart"></div></div>
   </div>
   <h2 style="margin-top:34px">Quanto custa de verdade</h2>
   <div class="tw"><table>
@@ -120,6 +142,7 @@
     </div>
     <div class="card res" id="sRes"></div>
   </div>
+  <div class="card" style="margin-top:16px"><h3>Quanto você já pagou, mês a mês</h3><p class="csub">Soma acumulada do que sai do seu bolso, com os números que você colocou acima. Financiamento e consórcio em valores nominais do contrato; a entrada do financiamento entra no mês 0.</p><div id="chSimAcum" class="chart"></div></div>
   <p class="note">Valores em reais de hoje (descontada a inflação pelo IPCA). Consórcio: parcela = (carta + taxa de administração + 2% de fundo de reserva) ÷ prazo, corrigida pela inflação. Financiamento: tabela Price com a taxa informada; IOF incluído em veículos e empréstimos; seguros e tarifas não incluídos. Investir: guardar a mesma parcela do consórcio no CDI (<span data-k="cdi">13,65%</span> a.a.) com 15% de IR. Simulação educativa, não é oferta nem recomendação.</p>
   <p class="sub" style="margin-top:16px">Já tem cotas e quer planejar lances? <a href="app.html">Abrir o painel avançado (beta)</a>.</p>
 </div></section></section>
@@ -129,7 +152,9 @@
   <h2>Tudo o que dá para comparar</h2>
   <p class="sub">Para cada tipo de bem, usamos a carta, a taxa e o prazo médios dos consórcios no Brasil e as taxas médias atuais do Banco Central para cada alternativa. Total pago em valores de hoje.</p>
   <p class="note" style="margin-bottom:18px">Aqui a comparação é a mais conservadora: tudo em reais de hoje (descontada a inflação), com a carta, a taxa e o prazo médios de cada segmento. Por isso os percentuais ficam abaixo do "até 40%" da página inicial, que usa valores nominais. A escolha da administradora também pesa: em imóveis, a taxa média vai de <span data-k="tx_min">9,2%</span> a <span data-k="tx_max">25,3%</span> — veja a lista na aba <a href="#seguranca" data-go="seguranca">Segurança</a>.</p>
-  <div id="cmpOut" class="grid"></div>
+  <div class="card" style="margin-bottom:18px"><h3>Comparação lado a lado</h3><p class="csub">Total pago em reais de hoje, pela carta média de cada tipo de bem. Verde = consórcio · vermelho = crédito com juros · roxo = juntar investindo no CDI.</p>
+    <div class="seg" id="cmpSeg" style="margin:12px 0"></div><div id="cmpChart" class="chart"></div></div>
+  <div id="cmpOut" class="grid g2 cards-cmp"></div>
   <h2 style="margin-top:34px">Taxas médias do Banco Central usadas</h2>
   <div class="tw"><table id="taxTab"><thead><tr><th>Modalidade</th><th>% ao ano</th><th>% ao mês</th><th>Mês</th><th>Série SGS</th></tr></thead><tbody></tbody></table></div>
   <p class="note">Fonte: Banco Central do Brasil, Sistema Gerenciador de Séries Temporais (SGS), taxas médias das novas operações para pessoa física. Home equity: taxa "a partir de" divulgada pelos bancos (não há série no Bacen). Dados de consórcio: Banco Central, dados agregados do segmento de consórcios. Atualizado em <span data-k="atualizado">—</span>.</p>
@@ -154,6 +179,19 @@
     </div>
     <div class="card" id="lRes"></div>
   </div>
+  <h2 style="margin-top:34px">Lance x sorteio: como as pessoas são contempladas</h2>
+  <p class="sub">Contemplações dos últimos 12 meses, por tipo de bem (Banco Central, Panorama de Consórcios, jun/2026).</p>
+  <div class="card"><div id="chLanceSorteio" class="chart"></div></div>
+  <h2 style="margin-top:34px">Estratégia de lance: concentrar para ganhar</h2>
+  <p class="sub">A ideia é simples: em vez de dividir o dinheiro em vários lances médios que costumam perder, junte o caixa em uma ou duas cotas e dê um lance forte, acima dos lances que venceram nas últimas assembleias de cada grupo.</p>
+  <div class="grid g2">
+    <div class="card"><h3>🎯 1. Concentre o caixa em 1 ou 2 cotas</h3><p>Espalhar lances médios por todas as cotas costuma significar perder em todas. Escolha uma ou duas cotas e coloque nelas um lance acima dos últimos lances vencedores do grupo. As demais cotas ficam só com um lance mínimo.</p></div>
+    <div class="card"><h3>🧩 2. Nas outras cotas, só o mínimo com embutido</h3><p>O <b>lance embutido</b> usa parte da própria carta como lance, sem tirar dinheiro do bolso. Assim as outras cotas continuam concorrendo (e podem ganhar num sorteio ou numa assembleia fraca) sem gastar o caixa que vai para a cota escolhida.</p></div>
+    <div class="card"><h3>🏆 3. Quem oferta mais costuma ganhar</h3><p>Segundo o Banco Central, cerca de <span data-k="pct_lance">80%</span> das contemplações são <b>por lance</b>, e não por sorteio. Por isso, no lance livre, quem oferece o maior percentual geralmente leva a carta.</p></div>
+    <div class="card"><h3>📏 4. Calibre o lance pelo histórico</h3><ul class="ck"><li>Veja os últimos lances vencedores do seu grupo (menor, médio e maior)</li><li>Confira as datas das assembleias e o prazo para registrar a oferta</li><li>Ofereça um pouco acima do que costuma vencer: gaste o mínimo necessário para ganhar, sem exagerar</li></ul></div>
+  </div>
+  <p class="note">Estratégia aumenta as chances, mas não garante contemplação: os lances dos outros participantes não são públicos e mudam a cada assembleia. Se a cota de lance mínimo ganhar, o crédito recebido diminui na parte usada como embutido.</p>
+
   <h2 style="margin-top:34px">5 regras que aumentam suas chances</h2>
   <div class="grid g2">
     <div class="card"><h3>1. Fuja do pico do 13º</h3><p>Em dezembro e janeiro muita gente usa o 13º para ofertar, e o lance vencedor sobe. Fevereiro e março tendem a ser menos disputados.</p></div>
@@ -164,6 +202,35 @@
     <div class="card"><h3>Bônus: carta contemplada pode render</h3><p>Se você não precisa usar o crédito agora, a carta pode ficar aplicada enquanto você segue pagando as parcelas.</p></div>
   </div>
   <p class="note">A chance é uma estimativa com base no histórico informado e não é garantia de contemplação: os lances dos outros participantes não são públicos.</p>
+  <div class="band" style="margin-top:22px"><div><h3 style="font-size:24px">Quer saber quanto ofertar?</h3><span class="sub" style="margin:0">A calculadora de lance ótimo sugere o percentual, divide entre o seu bolso e o embutido e mostra o custo de ganhar agora ou esperar.</span></div><a class="btn" href="#lanceotimo" data-go="lanceotimo">Calcular meu lance ótimo →</a></div>
+</div></section></section>
+
+<!-- ============ LANCE ÓTIMO ============ -->
+<section class="pane" id="lanceotimo"><section class="s"><div class="wrap">
+  <h2>Calculadora de <span class="hl">lance ótimo</span></h2>
+  <p class="sub">Coloque os números da sua cota e os lances que venceram nas últimas assembleias do seu grupo. A calculadora sugere um lance um pouco acima deles, mostra quanto sai do bolso e quanto pode ser embutido, e compara o custo de ser contemplado agora com o de esperar.</p>
+  <div class="grid g2">
+    <div class="card">
+      <div class="row"><div><label for="oCarta">Valor da carta (R$)</label><input id="oCarta" type="number" inputmode="decimal" value="100000" min="0" step="1000"></div>
+      <div><label for="oSaldo">Saldo devedor da cota (R$)</label><input id="oSaldo" type="number" inputmode="decimal" value="115000" min="0" step="1000"></div></div>
+      <label for="oVenc">Lances vencedores das últimas assembleias do grupo (% da carta)</label>
+      <input id="oVenc" type="text" inputmode="decimal" value="45; 52; 48; 55; 50" placeholder="Ex.: 45; 52; 48; 55">
+      <p class="note" style="margin-top:8px">Separe por ponto e vírgula. Está no resultado da assembleia ou no app da administradora. Use de 3 a 6 assembleias recentes.</p>
+      <div class="row"><div><label for="oMargem">Margem acima do maior vencedor (pontos %)</label><input id="oMargem" type="number" inputmode="decimal" value="3" min="0" max="30" step="0.5"></div>
+      <div><label for="oCaixa">Dinheiro disponível para o lance (R$)</label><input id="oCaixa" type="number" inputmode="decimal" value="30000" min="0" step="1000"></div></div>
+      <div class="row"><div><label for="oEmb">Lance embutido permitido pelo grupo (%)</label><input id="oEmb" type="number" inputmode="decimal" value="30" min="0" max="50" step="5"></div>
+      <div><label for="oCotas">Quantas cotas você tem?</label><input id="oCotas" type="number" inputmode="numeric" value="3" min="1" max="50" step="1"></div></div>
+      <details style="margin-top:14px"><summary>Para calcular o custo (CET): parcela e prazo</summary>
+        <div class="row"><div><label for="oParc">Parcela mensal atual (R$)</label><input id="oParc" type="number" inputmode="decimal" value="1400" min="0" step="10"></div>
+        <div><label for="oRest">Parcelas que faltam</label><input id="oRest" type="number" inputmode="numeric" value="80" min="1" max="300" step="1"></div></div>
+        <label for="oEspera">Se esperar, em quantos meses você acha que seria contemplado sem lance?</label><input id="oEspera" type="number" inputmode="numeric" value="24" min="1" max="300" step="1">
+        <p class="note">A espera é uma hipótese sua, não uma previsão. Serve só para comparar cenários.</p>
+      </details>
+    </div>
+    <div class="card res" id="oRes" aria-live="polite"></div>
+  </div>
+  <p class="note"><b>Sem garantia:</b> o lance sugerido é uma referência calculada a partir do histórico que você informou. Os lances dos outros participantes não são públicos e mudam a cada assembleia, então ninguém pode garantir contemplação. Confira no regulamento do grupo as regras de lance, de embutido e o prazo para pagar o lance.</p>
+  <p class="note">Como calculamos: <b>lance sugerido</b> = maior lance vencedor informado + margem. <b>Embutido</b> = parte do lance paga com a própria carta (até o limite do grupo); o resto sai do seu bolso. <b>CET</b> = taxa mensal que iguala o crédito que você recebe (carta menos embutido, menos o dinheiro do lance) às parcelas que ainda vai pagar, contando que o lance abate o saldo devedor. Se esperar, você segue pagando parcelas até a contemplação sem lance. Premissas: valores nominais, sem correção das parcelas, sem seguro. É uma estimativa educativa.</p>
 </div></section></section>
 
 <!-- ============ PREÇOS ============ -->
@@ -226,5 +293,6 @@
   <p>© 2026 Lancerta · Beta · <a href="app.html">Painel avançado</a></p>
 </div></footer>
 <script src="core.js"></script>
+<script src="charts.js"></script>
 <script src="site.js"></script>
 </body></html>

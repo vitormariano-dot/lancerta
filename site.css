@@ -106,3 +106,12 @@ code{background:#141e3b;border:1px solid #2a3a6a;border-radius:6px;padding:1px 6
 .dl{display:grid;grid-template-columns:150px 1fr 48px;gap:4px 10px;align-items:center;margin:8px 0}.dl small{grid-column:2/4;color:var(--mut)}.dl span{font-weight:650}
 .spk{width:96px;height:28px;display:block}
 @media(max-width:759px){.dl{grid-template-columns:110px 1fr 44px}}
+/* marketing: faixa de números da home */
+.mgrid{gap:16px}.mstat{display:flex;flex-direction:column;gap:6px}
+.mtop{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mnum{font-size:34px;font-weight:900;letter-spacing:-.03em;color:var(--g);line-height:1.05}
+.mspk{flex:none;width:120px;height:36px}
+.mstat h3{font-size:16px;margin:4px 0 0}.mstat p{color:var(--mut);font-size:14.5px;margin:0}
+.mcta{font-weight:750;text-decoration:none;margin-top:auto;padding-top:6px}
+.mf{color:var(--mut);font-size:11.5px;opacity:.85}
+@media(max-width:600px){.mnum{font-size:30px}.mspk{width:100px}}

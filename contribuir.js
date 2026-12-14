@@ -13,7 +13,7 @@
       M.textContent = 'Enviando…';
       try {
         const x = await fetch(API + rota, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(r.dados) });
-        M.textContent = x.ok ? 'Recebido! Vai para revisão antes de aparecer no site.' : 'Não foi possível enviar agora (' + x.status + '). Tente mais tarde.';
+        M.textContent = x.ok ? (rota === '/api/assembleias' || rota === '/api/promocoes' ? 'Recebido! Vai para revisão antes de aparecer no site.' : 'Recebido! Obrigado. Guardamos só o que você informou, para este fim.') : 'Não foi possível enviar agora (' + x.status + '). Tente mais tarde.';
         if (x.ok) F.reset();
       } catch (_) { M.textContent = 'Sem conexão com o serviço de recebimento. Tente mais tarde.'; }
     });
@@ -32,5 +32,32 @@
     if (!d.nome || !d.contato) return { erro: 'Informe nome e um contato.' };
     if (!$('#pOk').checked) return { erro: 'Marque a autorização (LGPD).' };
     return { dados: d };
+  });
+  ligar('#caForm', '#caMsg', '/api/cartas', () => {
+    const d = { lado: $('#caLado').value, segmento: $('#caSeg').value, valor_aprox: $('#caVal').value, uf: $('#caUF').value, contato: $('#caCont').value.trim(), consentimento: $('#caOk').checked, site: $('#caSite').value };
+    if (!d.lado || !d.segmento || !d.uf) return { erro: 'Escolha se quer comprar ou vender, o segmento e a UF.' };
+    if (!(+d.valor_aprox >= 1000)) return { erro: 'Informe o valor aproximado da carta.' };
+    if (d.contato.length < 6) return { erro: 'Informe um e-mail ou WhatsApp para retorno.' };
+    if (/\d{3}\.\d{3}\.\d{3}-\d{2}/.test(d.contato)) return { erro: 'Não envie CPF.' };
+    if (!d.consentimento) return { erro: 'Marque a autorização (LGPD).' };
+    return { dados: d };
+  });
+  ligar('#prForm', '#prMsg', '/api/promocoes', () => {
+    const d = { administradora: $('#prAdm').value.trim(), titulo: $('#prTit').value.trim(), validade: $('#prVal').value, link: $('#prLink').value.trim(), contato: $('#prCont').value.trim(), consentimento: $('#prOk').checked, site: $('#prSite').value };
+    if (!d.administradora || !d.titulo) return { erro: 'Informe a administradora e o título da promoção.' };
+    if (!/^https:\/\/\S+$/.test(d.link)) return { erro: 'Informe o link oficial começando com https://.' };
+    if (!d.validade || d.validade < new Date().toISOString().slice(0, 10)) return { erro: 'Informe a data de validade (não pode ser passada).' };
+    if (d.contato.length < 6) return { erro: 'Informe um contato para confirmarmos.' };
+    if (!d.consentimento) return { erro: 'Marque a autorização (LGPD).' };
+    return { dados: d };
+  });
+  document.querySelectorAll('.jForm').forEach((F, k) => {
+    const M = F.querySelector('.jMsg'); F.id = F.id || 'jf' + k; F.querySelector('.jMsg').id = 'jm' + k;
+    ligar('#' + F.id, '#jm' + k, '/api/interesse', () => {
+      const d = { tema: F.dataset.tema, contato: F.querySelector('.jCont').value.trim(), consentimento: F.querySelector('.jOk').checked, site: F.querySelector('.jSite').value };
+      if (d.contato.length < 6) return { erro: 'Informe um e-mail ou WhatsApp.' };
+      if (!d.consentimento) return { erro: 'Marque a autorização (LGPD).' };
+      return { dados: d };
+    });
   });
 })();

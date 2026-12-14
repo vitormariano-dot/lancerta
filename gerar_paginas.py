@@ -51,7 +51,7 @@ R = {
    'Biblioteca de legislação do consórcio com links oficiais: Lei 11.795/2008, Resoluções BCB 285 e 234, normas revogadas, Tema 312 e Súmula 538 do STJ e o que cada uma muda para o consorciado.', 'biblioteca', ('Ver notícias e projetos', 'noticias')),
  'promocoes': ('promocoes', 'Promoções de administradoras de consórcio, com fonte e validade | Lancerta',
    'Promoções de consórcio mostradas de forma neutra, com administradora, validade, fonte e data de verificação, e formulário para administradoras enviarem campanhas para revisão. Sem alterar o ranking.', 'promocoes', ('Ver o ranking', 'ranking')),
- 'guia': ('guia-nao-perca-dinheiro', 'Guia: 12 erros que fazem perder dinheiro em consórcio e como evitar | Lancerta',
+ 'guia': ('guia-nao-perca-dinheiro', 'Guia: 9 erros que fazem perder dinheiro em consórcio e como evitar | Lancerta',
    'Os erros mais caros em consórcio, da parcela baixa ao lance no escuro, à carta contemplada sem verificar e ao crédito parado, e como evitar cada um com as ferramentas da Lancerta.', '', ('Calcular lance ótimo', 'lanceotimo')),
  'privado': ('area-privada', 'Área privada | Lancerta', 'Área privada protegida por senha.', '', None),
 }

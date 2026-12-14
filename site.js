@@ -7,23 +7,21 @@
   const MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
   const ym = s => { const [y, m] = s.split('-'); return MES[+m - 1] + '/' + y; };
 
-  // ---------- navegação por abas ----------
-  const TABS = $$('#tabs button').map(b => b.dataset.go);
-  function go(t, push) {
-    if (!TABS.includes(t)) t = 'inicio';
-    $$('.pane').forEach(p => p.classList.toggle('on', p.id === t));
-    $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.go === t));
-    const ab = $('#tabs button.on'); if (ab && ab.scrollIntoView) ab.scrollIntoView({ block: 'nearest', inline: 'center' });
-    $('#sticky').style.display = (t === 'simulador' || t === 'privado') ? 'none' : '';
-    if (push) history.pushState(null, '', '#' + t);
-    window.scrollTo(0, 0);
-  }
-  document.addEventListener('click', e => { const a = e.target.closest('[data-go]'); if (a) { e.preventDefault(); go(a.dataset.go, true); } });
-  window.addEventListener('popstate', () => go(location.hash.slice(1)));
-  go(location.hash.slice(1) || 'inicio');
+  // ---------- navegação (cada aba é uma página; links reais, com troca instantânea quando o painel já está na página) ----------
+  const ROUTES = window.ROUTES || {};
+  const hashAlvo = location.hash.slice(1);
+  if (hashAlvo && ROUTES[hashAlvo] && !document.getElementById(hashAlvo)) location.replace(ROUTES[hashAlvo]);   // links antigos (#simulador etc.)
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-go]'); if (!a) return;
+    if (document.getElementById(a.dataset.go) && document.getElementById(a.dataset.go).classList.contains('pane')) { e.preventDefault(); window.scrollTo(0, 0); }
+  });
+  const abAtiva = $('#tabs a.on'); if (abAtiva && abAtiva.scrollIntoView) abAtiva.scrollIntoView({ block: 'nearest', inline: 'center' });
 
-  const getJ = u => fetch(u, { cache: 'no-cache' }).then(r => r.json());
-  Promise.all([getJ('dados/taxas.json'), getJ('dados/pesquisa.json'), getJ('dados/administradoras.json'), getJ('dados/graficos.json').catch(() => null)]).then(([T, P, A, G]) => { init(T, P, G); admLista(A); }).catch(e => console.warn('dados', e));
+  const getJ = u => fetch(u).then(r => r.json());
+  const QUER = (document.body.dataset.load || '').split(/\s+/).filter(Boolean);
+  Promise.all([getJ('/dados/taxas.json'), getJ('/dados/pesquisa.json'),
+    QUER.includes('adm') ? getJ('/dados/administradoras.json') : null, QUER.includes('graficos') ? getJ('/dados/graficos.json').catch(() => null) : null])
+    .then(([T, P, A, G]) => { init(T, P, G); if (A) admLista(A); }).catch(e => console.warn('dados', e));
 
   function init(T, P, G) {
     const S = T.series, X = T.extras.consorcio, casos = C.casos(T), I = P.imovel, Ca = P.carro, M = P.mercado;
@@ -44,6 +42,7 @@
     comparar(T, casos); tabela(T); simulador(T); lance(); lanceOtimo(); if (G) { graficos(G); window.addEventListener('lancerta:redraw', () => { graficos(G); window.dispatchEvent(new Event('lancerta:redraw2')); }); }
   }
   function admLista(A) {
+    if (!$('#admTab')) return;
     const norm = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const draw = q => {
       const n = norm(q || ''), L = A.lista.filter(a => !n || norm(a.n).includes(n) || a.c.includes(n.replace(/\D/g, '') || '@'));
@@ -54,6 +53,7 @@
 
   // ---------- comparações ----------
   function comparar(T, casos) {
+    if (!$('#cmpOut')) return;
     const K = window.Charts;
     const linhas = c => [{ nome: 'Consórcio', nota: `taxa adm. ${pc(c.taxaAdm, 2)} + 2% fundo, ${c.prazo} meses`, total: c.cons.total, parcela: c.cons.parcela, cons: true }]
       .concat(c.alts.map(a => ({ nome: a.nome, nota: a.nota, total: a.r.total, parcela: a.r.parcela, econ: a.econ })))
@@ -81,6 +81,7 @@
     }
   }
   function tabela(T) {
+    if (!$('#taxTab')) return;
     const S = T.series, he = T.extras.home_equity;
     const keys = ['sfh', 'sfi', 'veiculos', 'cdc_bens', 'cons_pub', 'cons_inss', 'cons_priv', 'cons_tot', 'pessoal', 'cheque', 'rotativo', 'selic', 'cdi', 'ipca12'];
     const rows = keys.map(k => { const s = S[k]; const am = s.unidade === 'a.a.' ? C.am(s.valor) * 100 : null;
@@ -91,6 +92,7 @@
 
   // ---------- simulador ----------
   function simulador(T) {
+    if (!$('#sRes')) return;
     const S = T.series, seg = T.extras.consorcio.segmentos, he = T.extras.home_equity;
     const ALTS = {
       imovel: [['sfh', 'Financiamento SFH', S.sfh.valor, 360, 20, false], ['sfi', 'Financiamento SFI (mercado)', S.sfi.valor, 360, 20, false], ['he', 'Home equity', (Math.pow(1 + he.valor / 100, 12) - 1) * 100, 240, 0, true]],
@@ -168,6 +170,8 @@
   function lanceOtimo() {
     if (!$('#oRes')) return;
     const ids = ['#oCarta', '#oSaldo', '#oVenc', '#oMargem', '#oCaixa', '#oEmb', '#oCotas', '#oParc', '#oRest', '#oEspera'];
+    // pré-preenchimento por #hash (não vai para o servidor): ex. /lance-otimo/#carta=90562&caixa=28979
+    new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { const el = $('#o' + k.charAt(0).toUpperCase() + k.slice(1)); if (el && /^[\d.,; -]{1,40}$/.test(v)) el.value = v; });
     function calc() {
       const carta = +$('#oCarta').value || 0, saldo = +$('#oSaldo').value || 0, margem = Math.max(0, +$('#oMargem').value || 0);
       const caixa = Math.max(0, +$('#oCaixa').value || 0), embMax = Math.min(100, Math.max(0, +$('#oEmb').value || 0)), ncotas = Math.max(1, Math.round(+$('#oCotas').value || 1));
@@ -220,6 +224,7 @@
 
   // ---------- chance de lance ----------
   function lance() {
+    if (!$('#lRes')) return;
     function calc() {
       const carta = +$('#lCarta').value || 0, emb = Math.min(30, +$('#lEmb').value || 0), din = +$('#lDin').value || 0;
       const mn = +$('#lMin').value || 0, md = +$('#lMed').value || 0, mx = +$('#lMax').value || 0;
@@ -235,12 +240,17 @@
   // redesenha os gráficos quando a largura muda (layout mobile x desktop) ou quando a aba aparece
   let rsz; window.addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(() => window.dispatchEvent(new Event('lancerta:redraw')), 200); });
 
+  // ---------- checklist de compra (só na tela, nada é salvo) ----------
+  const ckBoxes = $$('.chk input[type=checkbox]');
+  if (ckBoxes.length) { const upd = () => { const n = ckBoxes.filter(c => c.checked).length; $('#ckProg').textContent = n + ' de ' + ckBoxes.length + ' itens conferidos'; $('#ckBar').style.width = (n / ckBoxes.length * 100) + '%'; ckBoxes.forEach(c => c.closest('.ckl').classList.toggle('feito', c.checked)); };
+    ckBoxes.forEach(c => c.addEventListener('change', upd)); upd(); }
+
   // ---------- área privada (AES-GCM + PBKDF2, tudo no navegador) ----------
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
-  $('#pForm').addEventListener('submit', async e => {
+  if ($('#pForm')) $('#pForm').addEventListener('submit', async e => {
     e.preventDefault(); $('#pErr').textContent = 'Abrindo…';
     try {
-      const E = await (await fetch('dados/privado.enc.json', { cache: 'no-cache' })).json();
+      const E = await (await fetch('/dados/privado.enc.json', { cache: 'no-cache' })).json();
       const base = await crypto.subtle.importKey('raw', new TextEncoder().encode($('#pPass').value), 'PBKDF2', false, ['deriveKey']);
       const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(E.salt), iterations: E.iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
       const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(E.iv) }, key, b64(E.ct));
@@ -249,7 +259,7 @@
   });
   function renderPriv(D) {
     $('#privOut').innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2>${esc(D.titulo)}</h2><button class="btn alt sm" id="pLock">🔒 Fechar</button></div><p class="sub">${esc(D.subtitulo || '')}</p>` +
-      D.blocos.map(b => `<div class="card" style="margin-bottom:16px"><h3>${esc(b.titulo)}</h3>${b.kpis ? `<div class="kv">${b.kpis.map(k => `<div><b class="${k[2] || ''}">${esc(k[1])}</b><span>${esc(k[0])}</span></div>`).join('')}</div>` : ''}
+      D.blocos.map(b => `<div class="card" style="margin-bottom:16px"><h3>${esc(b.titulo)}</h3>${b.links ? `<p style="display:flex;gap:10px;flex-wrap:wrap">${b.links.map(l => `<a class="btn alt sm" href="${esc(l[1])}">${esc(l[0])}</a>`).join('')}</p>` : ''}${b.kpis ? `<div class="kv">${b.kpis.map(k => `<div><b class="${k[2] || ''}">${esc(k[1])}</b><span>${esc(k[0])}</span></div>`).join('')}</div>` : ''}
         ${b.tabela ? `<div class="tw"><table><thead><tr>${b.tabela.cab.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.tabela.linhas.map(l => `<tr>${l.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
         ${(b.texto || []).map(t => `<p>${esc(t)}</p>`).join('')}</div>`).join('') + `<p class="note">${esc(D.rodape || '')}</p>`;
     $('#pLock').onclick = () => { $('#privOut').innerHTML = ''; $('#lockbox').style.display = ''; };

@@ -6,8 +6,8 @@ header.top{position:sticky;top:0;z-index:40;background:rgba(6,9,20,.86);backdrop
 .brand{display:flex;gap:10px;align-items:center;font-weight:900;font-size:21px;letter-spacing:-.03em;color:var(--txt);text-decoration:none}
 .logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--g),var(--v));display:grid;place-items:center;color:#041;font-weight:900}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 0 8px}.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;background:none;border:1px solid transparent;color:var(--mut);padding:7px 13px;border-radius:999px;font-weight:650;font-size:14px;cursor:pointer;white-space:nowrap}
-.tabs button.on{color:var(--txt);background:#141e3b;border-color:#2a3a6a}.tabs button.lock{margin-left:auto}
+.tabs a,.tabs button{text-decoration:none;flex:none;background:none;border:1px solid transparent;color:var(--mut);padding:7px 13px;border-radius:999px;font-weight:650;font-size:14px;cursor:pointer;white-space:nowrap}
+.tabs a.on,.tabs button.on{color:var(--txt);background:#141e3b;border-color:#2a3a6a}.tabs a.lock,.tabs button.lock{margin-left:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 24px;font-weight:800;font-size:16px;cursor:pointer;background:linear-gradient(135deg,var(--g),var(--g2));color:#03140c;box-shadow:0 10px 30px rgba(34,227,155,.3);text-decoration:none}
 .btn:hover{filter:brightness(1.08)}.btn.alt{background:transparent;color:var(--txt);border:1.5px solid #34467a;box-shadow:none}.btn.sm{padding:9px 16px;font-size:14px}
 .pane{display:none;padding-bottom:110px}.pane.on{display:block}
@@ -68,8 +68,41 @@ a.passo{text-decoration:none;color:inherit;display:block;transition:border-color
 .cmp-card .cons{background:rgba(34,227,155,.07);border-radius:12px;padding:4px 10px}
 @media(max-width:759px){
  .dk{display:none}.mb{display:inline}
- .tabs button{padding:7px 11px;font-size:13.5px}
+ .tabs a,.tabs button{padding:7px 11px;font-size:13.5px}
  .chart .t-lbl{font-size:15px}.chart .t-val{font-size:15px}
  .row{grid-template-columns:1fr}
  h1{font-size:38px}
 }
+
+/* ranking, checklist, metodologia (13/12/2026) */
+.tag{display:inline-block;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:1px 7px;border-radius:999px;vertical-align:middle}
+.tag.oficial{background:rgba(34,227,155,.15);color:var(--g)}.tag.imprensa{background:rgba(255,200,61,.15);color:var(--y)}.tag.corretora{background:rgba(139,123,255,.18);color:#b8adff}
+.mut{color:var(--mut);font-size:12px}
+.tw.wide table{min-width:1180px;font-size:13.5px}.tw.wide th{cursor:pointer;white-space:normal;min-width:84px}.tw.wide th:hover{color:var(--txt)}
+.tw.wide td:first-child,.tw.wide th:first-child{position:sticky;left:0;background:#0d1530;z-index:1;min-width:112px;box-shadow:2px 0 0 var(--line)}
+.rkc .rkw li{font-size:14px;padding-top:3px;padding-bottom:3px}.rkw li.aviso{color:var(--y)}.rkw li.aviso:before{content:"!";color:var(--y)}
+.chart .t-pt{fill:#dfe6ff;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#0b1226;stroke-width:3px}
+.ckl{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:#0a1124;cursor:pointer;color:#d2daf8;font-size:14.5px}
+.ckl input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:#22e39b}.ckl.feito{border-color:rgba(34,227,155,.5);background:#0d2a22}
+ol.ql{padding-left:20px;margin:12px 0 0;color:#d2daf8}ol.ql li{padding:4px 0}
+table.mt td,table.mt th{font-size:13.5px}.fnav a{color:var(--mut)}
+@media(max-width:759px){.tw.wide td:first-child,.tw.wide th:first-child{min-width:96px}}
+/* análise econômica (13/12/2026) */
+ul.ql{padding-left:20px;margin:10px 0 0;color:#d2daf8}ul.ql li{padding:4px 0}
+.big small{font-size:15px;font-weight:700;color:var(--mut);letter-spacing:0}.big.bom{color:var(--g)}.big.med{color:var(--y)}.big.ruim{color:var(--r)}
+.chip{background:#141e3b;border:1px solid #2a3a6a;color:var(--txt);padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:650;cursor:pointer;font-family:inherit}.chip:hover{border-color:var(--g)}
+table.eco th,table.eco td{white-space:normal}table.eco td{font-weight:800;font-variant-numeric:tabular-nums}
+td.c-bom{color:var(--g);background:rgba(34,227,155,.10)}td.c-med{color:var(--y);background:rgba(255,200,61,.10)}td.c-ruim{color:var(--r);background:rgba(255,107,107,.10)}td.c-na{color:var(--mut)}
+#ecoBCB small{color:var(--mut);font-weight:500}
+label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13.5px;color:#d2daf8}label.consent input{width:auto;margin-top:3px}
+code{background:#141e3b;border:1px solid #2a3a6a;border-radius:6px;padding:1px 6px;font-size:12.5px}
+/* nota lancerta e histórico (14/12/2026) */
+.seal{display:inline-block;min-width:24px;text-align:center;font-weight:900;font-size:13px;padding:2px 8px;border-radius:8px;color:#06101c}.seal.A{background:var(--g)}.seal.B{background:var(--y)}.seal.C{background:#9aa6cc}
+.bar{height:6px;background:#1a2547;border-radius:99px;margin-top:5px;overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#4fb3ff,#22e39b)}.bar.big{height:10px;margin:0}
+.nota{font-size:18px;font-variant-numeric:tabular-nums}
+.dm{font-weight:800;font-variant-numeric:tabular-nums}.dm.hi{color:var(--g)}.dm.md{color:var(--y)}.dm.lo{color:var(--r)}
+.ntw table{min-width:980px}.ntw tr.m{cursor:pointer}.ntw tr.m:hover td{background:#10193a}.ntw td.pos{color:var(--mut);font-weight:700}
+.ntw tr.det>td{background:#0b1226;white-space:normal;padding:16px}.ntw tr.det h4{margin:0 0 10px}.mut{color:var(--mut);font-size:12px;font-weight:500}
+.dl{display:grid;grid-template-columns:150px 1fr 48px;gap:4px 10px;align-items:center;margin:8px 0}.dl small{grid-column:2/4;color:var(--mut)}.dl span{font-weight:650}
+.spk{width:96px;height:28px;display:block}
+@media(max-width:759px){.dl{grid-template-columns:110px 1fr 44px}}

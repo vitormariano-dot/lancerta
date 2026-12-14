@@ -1,0 +1,227 @@
+{
+ "atualizado": "2026-12-14",
+ "itens": [
+  {
+   "tipo": "Lei",
+   "id": "Lei 11.795/2008",
+   "titulo": "Sistema de Consórcios",
+   "situacao": "vigente",
+   "muda": "É a lei-base: define grupo, contemplação, cessão, encerramento e recursos não procurados.",
+   "pontos": [
+    "Art. 13: direitos e obrigações podem ser transferidos a terceiros com prévia anuência da administradora.",
+    "Art. 22: contemplação por sorteio ou lance; § 3º, crédito pode quitar financiamento.",
+    "Art. 24, § 1º: o crédito recebe rendimentos líquidos até ser usado.",
+    "Art. 30: restituição ao excluído não contemplado.",
+    "Arts. 31 a 36: encerramento do grupo e recursos não procurados (pagamento em 30 dias corridos).",
+    "Art. 32, § 2º: prescrição de 5 anos."
+   ],
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11795.htm",
+   "fonte": "Planalto"
+  },
+  {
+   "tipo": "Lei",
+   "id": "Lei 13.506/2017",
+   "titulo": "Processo administrativo sancionador do Banco Central e da CVM",
+   "situacao": "vigente",
+   "muda": "Reformulou as sanções aplicáveis às administradoras; revogou dispositivos de penalidades da Lei 11.795 (art. 7º, IV; art. 42, incisos I a VIII e parágrafo único; arts. 43 e 44).",
+   "pontos": [],
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/L13506.htm",
+   "fonte": "Planalto"
+  },
+  {
+   "tipo": "Lei",
+   "id": "Lei 6.024/1974",
+   "titulo": "Intervenção e liquidação extrajudicial de instituições financeiras",
+   "situacao": "vigente",
+   "muda": "Se a administradora entra em liquidação, as operações dos grupos continuam (Lei 11.795, art. 40).",
+   "pontos": [
+    "Aplicável às administradoras por força da Lei 11.795, art. 39."
+   ],
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l6024.htm",
+   "fonte": "Planalto"
+  },
+  {
+   "tipo": "Lei",
+   "id": "Lei 8.078/1990 (CDC)",
+   "titulo": "Código de Defesa do Consumidor",
+   "situacao": "vigente",
+   "muda": "Usado pelos tribunais nos contratos de consórcio, por exemplo sobre publicidade enganosa e cláusulas abusivas.",
+   "pontos": [],
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "fonte": "Planalto",
+   "revisao": "Dispositivos mais citados nas decisões de consórcio: em revisão"
+  },
+  {
+   "tipo": "Lei",
+   "id": "Lei 13.709/2018 (LGPD)",
+   "titulo": "Lei Geral de Proteção de Dados",
+   "situacao": "vigente",
+   "muda": "Vale para quem recebe seus dados, inclusive formulários de corretoras e deste site.",
+   "pontos": [],
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "fonte": "Planalto"
+  },
+  {
+   "tipo": "Lei",
+   "id": "Normas antigas revogadas",
+   "titulo": "Revogações do art. 48 da Lei 11.795/2008",
+   "situacao": "revogada",
+   "muda": "Normas anteriores deixaram de valer por este artigo; relevantes só para contratos muito antigos.",
+   "pontos": [
+    "Lei 8.177/1991, art. 33.",
+    "Lei 5.768/1971, art. 7º, incisos I e V.",
+    "Decreto 70.951/1972, art. 31, incisos I e V.",
+    "Decreto 97.384/1988.",
+    "Lei 7.691/1988, art. 10."
+   ],
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11795.htm",
+   "fonte": "Planalto (Lei 11.795, art. 48)"
+  },
+  {
+   "tipo": "Norma do Banco Central",
+   "id": "Resolução BCB 285/2023",
+   "titulo": "Constituição e funcionamento de grupos de consórcio",
+   "situacao": "vigente",
+   "muda": "Regula lance, contemplação, uso do crédito, exclusão e encerramento. Vale para grupos constituídos desde 1º/7/2024 (art. 56).",
+   "pontos": [
+    "Art. 12: lance só após os sorteios; o valor do lance vai para prestações vincendas.",
+    "Art. 13: lance embutido.",
+    "Art. 14: indenização de seguro por morte vale como lance vencedor, se cobrir o saldo.",
+    "Art. 15, § 2º: receber o crédito em dinheiro após 180 dias sem uso, com quitação.",
+    "Art. 16: crédito à disposição até o 3º dia útil.",
+    "Art. 17: rendimentos sobre o crédito.",
+    "Art. 32: exclusão (inclusive por 3 vencimentos).",
+    "Arts. 37 e 38: sobras e comunicação no encerramento."
+   ],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=285",
+   "fonte": "Banco Central (texto consolidado)"
+  },
+  {
+   "tipo": "Norma do Banco Central",
+   "id": "Resolução BCB 362/2023",
+   "titulo": "Altera a Resolução BCB 285/2023",
+   "situacao": "vigente",
+   "muda": "Ajustes à 285, entre eles o parágrafo único do art. 12 e os arts. 25-A, 25-B e 49.",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=362",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central",
+   "id": "Resolução BCB 234/2022",
+   "titulo": "Constituição e funcionamento das administradoras de consórcio",
+   "situacao": "vigente",
+   "muda": "Regula a empresa que administra o grupo: capital mínimo, limites operacionais e governança.",
+   "pontos": [
+    "Em vigor desde 1º/7/2023; revogou as Circulares 3.433/2009 e 3.893/2018, entre outras."
+   ],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=234",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central",
+   "id": "Resolução BCB 517/2025 e Res. Conjunta CMN/BCB 14/2025",
+   "titulo": "Apuração do limite mínimo de capital social",
+   "situacao": "vigente",
+   "muda": "Muda o cálculo do capital mínimo das instituições autorizadas pelo Banco Central.",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=517",
+   "fonte": "Banco Central",
+   "revisao": "Aplicação específica às administradoras de consórcio: a confirmar no texto oficial"
+  },
+  {
+   "tipo": "Norma do Banco Central (revogada)",
+   "id": "Circular 3.432/2009",
+   "titulo": "Regulava grupos de consórcio, lance e contemplação",
+   "situacao": "revogada",
+   "muda": "Revogada pela Res. BCB 285/2023, mas ainda rege grupos constituídos antes de 1º/7/2024.",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3432",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central (revogada)",
+   "id": "Circular 3.433/2009",
+   "titulo": "Autorização para funcionamento das administradoras",
+   "situacao": "revogada",
+   "muda": "Revogada (Res. BCB 234/2022).",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3433",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central (revogada)",
+   "id": "Circular 3.501/2010",
+   "titulo": "Ouvidoria das administradoras de consórcio",
+   "situacao": "revogada",
+   "muda": "Revogada.",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3501",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central (revogada)",
+   "id": "Circular 3.524/2011",
+   "titulo": "Limites de alavancagem e imobilização das administradoras",
+   "situacao": "revogada",
+   "muda": "Revogada.",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3524",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central (revogada)",
+   "id": "Circular 2.766/1997",
+   "titulo": "Constituição e funcionamento de grupos de consórcio (marco de 1997 nos gráficos de 30 anos)",
+   "situacao": "revogada",
+   "muda": "Revogada.",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2766",
+   "fonte": "Banco Central"
+  },
+  {
+   "tipo": "Norma do Banco Central (revogada)",
+   "id": "Outras circulares",
+   "titulo": "Circulares 2.381/1993, 3.023/2001, 3.394/2008, 3.558/2011, 3.618/2012, 3.785/2016, 3.936/2019 e 4.009/2020, e Cartas Circulares 3.671/2014 e 3.776/2016",
+   "situacao": "revogada",
+   "muda": "Revogadas pela Resolução BCB 285/2023 (art. 58).",
+   "pontos": [],
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=285",
+   "fonte": "Banco Central (Res. 285, art. 58)"
+  },
+  {
+   "tipo": "STJ",
+   "id": "Tema 312 (REsp 1.119.300/RS)",
+   "titulo": "Restituição ao consorciado desistente",
+   "situacao": "vigente",
+   "muda": "Tese: a restituição é devida, mas não de imediato, e sim em até 30 dias do prazo contratual de encerramento do plano.",
+   "pontos": [
+    "Julgado como recurso repetitivo, Segunda Seção.",
+    "Em 2026 o STJ afastou o tema em caso de morte coberta por seguro prestamista (restituição imediata)."
+   ],
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=312&cod_tema_final=312",
+   "fonte": "STJ"
+  },
+  {
+   "tipo": "STJ",
+   "id": "Súmula 538",
+   "titulo": "Taxa de administração",
+   "situacao": "vigente",
+   "muda": "As administradoras têm liberdade para fixar a taxa de administração, mesmo acima de 10%.",
+   "pontos": [],
+   "link": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp",
+   "fonte": "STJ (pesquise o número da súmula)"
+  },
+  {
+   "tipo": "STJ",
+   "id": "Súmula 35",
+   "titulo": "Restituição ao desistente ou excluído",
+   "situacao": "vigente",
+   "muda": "Trata de correção monetária sobre as prestações pagas, quando restituídas ao participante que sai do plano.",
+   "pontos": [],
+   "link": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp",
+   "fonte": "STJ (pesquise o número da súmula)",
+   "revisao": "Texto literal da súmula: em revisão"
+  }
+ ]
+}

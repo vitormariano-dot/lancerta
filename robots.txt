@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /area-privada/
 Disallow: /app.html
+Disallow: /_src/
+
+Sitemap: https://lancerta.onrender.com/sitemap.xml

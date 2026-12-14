@@ -19,8 +19,15 @@
     const fmt = opt.fmt || f1;
     let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opt.title || 'série histórica')}">`;
     for (let k = 0; k <= 4; k++) { const v = lo + (hi - lo) * k / 4; s += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" class="t-ax">${fmt(v)}</text>`; }
-    labels.forEach((m, i) => { if (m.slice(4) === '12' || (i === 0)) s += `<text x="${X(i)}" y="${H - B + 18}" text-anchor="middle" class="t-ax">${i === 0 ? mesLbl(m) : m.slice(0, 4)}</text>`; });
+    const passo = labels.length > 200 ? 5 : labels.length > 80 ? 2 : 1;
+    labels.forEach((m, i) => { if ((m.slice(4) === '12' && (+m.slice(0, 4)) % passo === 0) || (i === 0 && passo === 1)) s += `<text x="${X(i)}" y="${H - B + 18}" text-anchor="middle" class="t-ax">${i === 0 ? mesLbl(m) : m.slice(0, 4)}</text>`; });
     s += `<text x="${X(labels.length - 1)}" y="${H - 4}" text-anchor="end" class="t-sub">até ${mesLbl(labels[labels.length - 1])}</text>`;
+    (opt.marcos || []).forEach(mc => {
+      const i = labels.indexOf(mc.mes); if (i < 0) return;
+      s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Tp}" y2="${H - B}" stroke="#ffc83d" stroke-dasharray="4 4" stroke-width="1.5"/>`;
+      const anchor = X(i) > W - 120 ? 'end' : 'start';
+      s += `<text x="${X(i) + (anchor === 'end' ? -4 : 4)}" y="${Tp + 11}" text-anchor="${anchor}" class="t-sub" style="font-size:11px;fill:#ffc83d">${esc(mc.rotulo)}</text>`;
+    });
     series.forEach(se => {
       let d = '', pen = false, first = null, last = null;
       se.values.forEach((v, i) => { if (v == null) { if (!opt.connect) pen = false; return; } d += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1) + ' '; pen = true; if (first == null) first = i; last = i; });
@@ -39,7 +46,9 @@
     window.addEventListener('lancerta:redraw', () => draw(H));
   }).catch(e => console.warn('historico', e));
 
+  let LONGO = false;
   function draw(H) {
+    if (LONGO && H.longo) return drawLongo(H);
     const M = H.meses, m = H.mercado, S1 = m.seg['1'], put = (id, fn) => { const el = $(id); if (el) fn(el); };
     put('#chHCotas', el => ts(el, M, [{ name: 'Todos os segmentos (milhões de cotas)', color: C.g, values: m.cotas_ativas.map(v => v && v / 1e6) }, { name: 'Imóveis (milhões)', color: C.v, values: S1.cotas_ativas.map(v => v && v / 1e6) }], { min: 0, fmt: v => f1(v) + ' mi', title: 'Cotas ativas ao longo do tempo' }));
     put('#chHLance', el => ts(el, M, [{ name: 'Mercado todo', color: C.g, values: alinha(M, H.lance.trimestres, H.lance.mercado) }, { name: 'Imóveis', color: C.v, values: alinha(M, H.lance.trimestres, H.lance.seg['1'] || []) }], { connect: true, fmt: v => f1(v) + '%', title: 'Participação do lance nas contemplações, 12 meses' }));
@@ -59,5 +68,20 @@
       put('#hAdmNota', el => { const sh = a.share.filter(v => v != null); el.textContent = `${a.nome}: participação ${f1(sh[0])}% (dez/21) → ${f1(sh[sh.length - 1])}% (out/26); cotas ativas ${Math.round(a.cotas.find(v => v != null) / 1000).toLocaleString('pt-BR')} mil → ${Math.round(a.cotas[a.cotas.length - 1] / 1000).toLocaleString('pt-BR')} mil.`; });
     }
   }
+  function drawLongo(H) {
+    const L = H.longo, M = L.meses, put = (id, fn) => { const el = $(id); if (el) fn(el); }, mk = L.marcos;
+    put('#chHCotas', el => ts(el, M, [{ name: 'Todos os segmentos (milhões de cotas)', color: C.g, values: L.cotas_ativas.map(v => v && v / 1e6) }, { name: 'Imóveis (milhões)', color: C.v, values: L.cotas_imoveis.map(v => v && v / 1e6) }], { min: 0, fmt: v => f1(v) + ' mi', marcos: mk, title: 'Cotas ativas desde 1997' }));
+    put('#chHLance', el => ts(el, M, [{ name: 'Mercado todo (desde set/2008)', color: C.g, values: alinha(M, L.lance_tri, L.lance) }], { connect: true, fmt: v => f1(v) + '%', marcos: mk, title: 'Participação do lance nas contemplações, 12 meses' }));
+    put('#chHContempl', el => ts(el, M, [{ name: 'Mercado todo', color: C.g, values: L.contempl12 }, { name: 'Imóveis', color: C.v, values: L.contempl12_imoveis }], { min: 0, fmt: v => f1(v) + '%', marcos: mk, title: 'Velocidade de contemplação em 12 meses desde 1997' }));
+    put('#chHTaxa', el => ts(el, M, [{ name: 'Mercado todo', color: C.g, values: L.taxa_adm }], { fmt: v => f1(v) + '%', marcos: mk, title: 'Taxa de administração média desde 1997' }));
+    put('#chHShare', el => ts(el, M, [{ name: 'Participação das 5 maiores (%)', color: C.g, values: L.top5 }, { name: 'Número de administradoras com cotas ativas', color: C.y, values: L.administradoras }], { min: 0, fmt: v => f1(v), marcos: mk, title: 'Concentração e número de administradoras' }));
+    const nota = $('#longoNota'); if (nota) nota.hidden = false;
+  }
+  document.querySelectorAll('[data-periodo]').forEach(b => b.addEventListener('click', () => {
+    LONGO = b.dataset.periodo === 'longo';
+    document.querySelectorAll('[data-periodo]').forEach(x => x.classList.toggle('on', x === b));
+    const nota = $('#longoNota'); if (nota) nota.hidden = !LONGO;
+    if (window.__HIST) draw(window.__HIST);
+  }));
   const sel = $('#hAdm'); if (sel) sel.addEventListener('change', () => window.__HIST && draw(window.__HIST));
 })();

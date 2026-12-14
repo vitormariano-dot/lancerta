@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Comparar consórcio, financiamento, consignado e CDI | Lancerta</title>
+<meta name="description" content="Gráficos lado a lado do total pago no consórcio e em SFH, SFI, financiamento de veículo, consignado, crédito pessoal, CDC, home equity e investindo no CDI.">
+<link rel="canonical" href="https://lancerta.onrender.com/comparar/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060914"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lancerta"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Comparar consórcio, financiamento, consignado e CDI | Lancerta">
+<meta property="og:description" content="Gráficos lado a lado do total pago no consórcio e em SFH, SFI, financiamento de veículo, consignado, crédito pessoal, CDC, home equity e investindo no CDI.">
+<meta property="og:url" content="https://lancerta.onrender.com/comparar/">
+<meta property="og:image" content="https://lancerta.onrender.com/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comparar consórcio, financiamento, consignado e CDI | Lancerta">
+<meta name="twitter:description" content="Gráficos lado a lado do total pago no consórcio e em SFH, SFI, financiamento de veículo, consignado, crédito pessoal, CDC, home equity e investindo no CDI.">
+<meta name="twitter:image" content="https://lancerta.onrender.com/og.svg">
+<link rel="preload" href="/dados/taxas.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/pesquisa.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lancerta.onrender.com/"},{"@type":"ListItem","position":2,"name":"Comparar consórcio, financiamento, consignado e CDI","item":"https://lancerta.onrender.com/comparar/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-pane="comparar" data-load="">
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="/" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="/simulador/" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <a data-go="inicio" href="/">Início</a>
+    <a data-go="oque" href="/o-que-e-consorcio/"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></a>
+    <a data-go="simulador" href="/simulador/">Simulador</a>
+    <a data-go="comparar" href="/comparar/" class="on" aria-current="page">Comparar</a>
+    <a data-go="ranking" href="/ranking-administradoras/">Ranking</a>
+    <a data-go="assembleias" href="/resultados-de-assembleias/"><span class="dk">Assembleias</span><span class="mb">Assembleias</span></a>
+        <a data-go="comprar" href="/como-escolher/"><span class="dk">Vou comprar</span><span class="mb">Comprar</span></a>
+    <a data-go="lance" href="/como-funciona-o-lance/"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></a>
+    <a data-go="lanceotimo" href="/lance-otimo/">Lance ótimo</a>
+        <a data-go="economia" href="/analise-economica/"><span class="dk">Análise econômica</span><span class="mb">Economia</span></a>
+    <a data-go="precos" href="/precos/">Preços</a>
+    <a data-go="seguranca" href="/seguranca/">Segurança</a>
+    <a data-go="faq" href="/duvidas/">Dúvidas</a>
+    <a data-go="privado" href="/area-privada/" class="lock">🔒 Área privada</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="pane on" id="comparar"><section class="s"><div class="wrap">
+  <h2>Tudo o que dá para comparar</h2>
+  <p class="sub">Para cada tipo de bem, usamos a carta, a taxa e o prazo médios dos consórcios no Brasil e as taxas médias atuais do Banco Central para cada alternativa. Total pago em valores de hoje.</p>
+  <p class="note" style="margin-bottom:18px">Aqui a comparação é a mais conservadora: tudo em reais de hoje (descontada a inflação), com a carta, a taxa e o prazo médios de cada segmento. Por isso os percentuais ficam abaixo do "até 40%" da página inicial, que usa valores nominais. A escolha da administradora também pesa: em imóveis, a taxa média vai de <span data-k="tx_min">9,2%</span> a <span data-k="tx_max">25,3%</span> — veja a lista na aba <a href="/seguranca/" data-go="seguranca">Segurança</a>.</p>
+  <div class="card" style="margin-bottom:18px"><h3>Comparação lado a lado</h3><p class="csub">Total pago em reais de hoje, pela carta média de cada tipo de bem. Verde = consórcio · vermelho = crédito com juros · roxo = juntar investindo no CDI.</p>
+    <div class="seg" id="cmpSeg" style="margin:12px 0"></div><div id="cmpChart" class="chart"></div></div>
+  <div id="cmpOut" class="grid g2 cards-cmp"></div>
+  <h2 style="margin-top:34px">Taxas médias do Banco Central usadas</h2>
+  <div class="tw"><table id="taxTab"><thead><tr><th>Modalidade</th><th>% ao ano</th><th>% ao mês</th><th>Mês</th><th>Série SGS</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">Fonte: Banco Central do Brasil, Sistema Gerenciador de Séries Temporais (SGS), taxas médias das novas operações para pessoa física. Home equity: taxa "a partir de" divulgada pelos bancos (não há série no Bacen). Dados de consórcio: Banco Central, dados agregados do segmento de consórcios. Atualizado em <span data-k="atualizado">—</span>.</p>
+</div></section></section>
+</main>
+
+<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="/simulador/" data-go="simulador">Simular</a></div>
+<footer><div class="wrap">
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p class="fnav"><a href="/metodologia/" data-go="metodologia">Metodologia e fontes</a> · <a href="/seguranca/" data-go="seguranca">Segurança</a> · <a href="/duvidas/" data-go="faq">Dúvidas</a> · <a href="/precos/" data-go="precos">Preços</a> · <a href="/caso-real/" data-go="caso">Caso real</a> · <a href="/parceiros/" data-go="parceiros">Para corretores</a> · <a href="/app.html">Painel avançado</a></p>
+  <p>© 2026 Lancerta · Beta</p>
+</div></footer>
+<script>window.ROUTES={"inicio":"/","oque":"/o-que-e-consorcio/","simulador":"/simulador/","comparar":"/comparar/","ranking":"/ranking-administradoras/","comprar":"/como-escolher/","lance":"/como-funciona-o-lance/","lanceotimo":"/lance-otimo/","economia":"/analise-economica/","assembleias":"/resultados-de-assembleias/","parceiros":"/parceiros/","caso":"/caso-real/","precos":"/precos/","seguranca":"/seguranca/","faq":"/duvidas/","metodologia":"/metodologia/","privado":"/area-privada/"}</script>
+<script defer src="/core.js"></script>
+<script defer src="/charts.js"></script>
+<script defer src="/site.js"></script>
+</body></html>

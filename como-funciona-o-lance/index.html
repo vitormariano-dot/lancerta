@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Como funciona o lance de consórcio e como aumentar suas chances | Lancerta</title>
+<meta name="description" content="Lance livre, fixo e embutido explicados, quanto da contemplação vem de lance, como calibrar pelo histórico do grupo e por que concentrar o caixa em 1 ou 2 cotas.">
+<link rel="canonical" href="https://lancerta.onrender.com/como-funciona-o-lance/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060914"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lancerta"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Como funciona o lance de consórcio e como aumentar suas chances | Lancerta">
+<meta property="og:description" content="Lance livre, fixo e embutido explicados, quanto da contemplação vem de lance, como calibrar pelo histórico do grupo e por que concentrar o caixa em 1 ou 2 cotas.">
+<meta property="og:url" content="https://lancerta.onrender.com/como-funciona-o-lance/">
+<meta property="og:image" content="https://lancerta.onrender.com/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como funciona o lance de consórcio e como aumentar suas chances | Lancerta">
+<meta name="twitter:description" content="Lance livre, fixo e embutido explicados, quanto da contemplação vem de lance, como calibrar pelo histórico do grupo e por que concentrar o caixa em 1 ou 2 cotas.">
+<meta name="twitter:image" content="https://lancerta.onrender.com/og.svg">
+<link rel="preload" href="/dados/taxas.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/pesquisa.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/graficos.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lancerta.onrender.com/"},{"@type":"ListItem","position":2,"name":"Como funciona o lance de consórcio e como aumentar suas chances","item":"https://lancerta.onrender.com/como-funciona-o-lance/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-pane="lance" data-load="graficos">
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="/" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="/simulador/" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <a data-go="inicio" href="/">Início</a>
+    <a data-go="oque" href="/o-que-e-consorcio/"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></a>
+    <a data-go="simulador" href="/simulador/">Simulador</a>
+    <a data-go="comparar" href="/comparar/">Comparar</a>
+    <a data-go="ranking" href="/ranking-administradoras/">Ranking</a>
+    <a data-go="assembleias" href="/resultados-de-assembleias/"><span class="dk">Assembleias</span><span class="mb">Assembleias</span></a>
+        <a data-go="comprar" href="/como-escolher/"><span class="dk">Vou comprar</span><span class="mb">Comprar</span></a>
+    <a data-go="lance" href="/como-funciona-o-lance/" class="on" aria-current="page"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></a>
+    <a data-go="lanceotimo" href="/lance-otimo/">Lance ótimo</a>
+        <a data-go="economia" href="/analise-economica/"><span class="dk">Análise econômica</span><span class="mb">Economia</span></a>
+    <a data-go="precos" href="/precos/">Preços</a>
+    <a data-go="seguranca" href="/seguranca/">Segurança</a>
+    <a data-go="faq" href="/duvidas/">Dúvidas</a>
+    <a data-go="privado" href="/area-privada/" class="lock">🔒 Área privada</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="pane on" id="lance"><section class="s"><div class="wrap">
+  <h2>Como funciona o lance (e como aumentar suas chances)</h2>
+  <p class="sub">Todo mês, na assembleia, a administradora contempla cotas por <b>sorteio</b> e por <b>lance</b>. O lance é uma oferta para antecipar parcelas — vence quem oferece o maior percentual da carta.</p>
+  <div class="grid g3">
+    <div class="card"><h3>💵 Lance livre</h3><p>Você escolhe o percentual. Ganha quem oferece mais. Se ganhar, paga em poucos dias úteis (veja o regulamento).</p></div>
+    <div class="card"><h3>📌 Lance fixo</h3><p>Percentual definido pelo grupo (ex.: 25%). Se muitos ofertam, há sorteio entre eles.</p></div>
+    <div class="card"><h3>🧩 Lance embutido</h3><p>Usa parte da própria carta (normalmente até 30%) para dar o lance. Você recebe uma carta menor, mas não tira dinheiro do bolso.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:20px">
+    <div class="card"><h3>Calcule sua chance</h3>
+      <label for="lCarta">Valor da carta (R$)</label><input id="lCarta" type="number" value="200000" step="1000">
+      <div class="row"><div><label for="lEmb">Lance embutido (%)</label><input id="lEmb" type="number" value="30" min="0" max="30"></div><div><label for="lDin">Lance com dinheiro próprio (R$)</label><input id="lDin" type="number" value="20000" step="1000"></div></div>
+      <label>Lances vencedores nas últimas assembleias do seu grupo (% da carta)</label>
+      <div class="row" style="grid-template-columns:1fr 1fr 1fr"><input id="lMin" type="number" value="30" aria-label="menor"><input id="lMed" type="number" value="38" aria-label="médio"><input id="lMax" type="number" value="48" aria-label="maior"></div>
+      <p class="note" style="margin-top:8px">Menor · médio · maior. Está no extrato da assembleia ou no app da administradora.</p>
+    </div>
+    <div class="card" id="lRes"></div>
+  </div>
+  <h2 style="margin-top:34px">Lance x sorteio: como as pessoas são contempladas</h2>
+  <p class="sub">Contemplações dos últimos 12 meses, por tipo de bem (Banco Central, Panorama de Consórcios, jun/2026).</p>
+  <div class="card"><div id="chLanceSorteio" class="chart"></div></div>
+  <h2 style="margin-top:34px">Estratégia de lance: concentrar para ganhar</h2>
+  <p class="sub">A ideia é simples: em vez de dividir o dinheiro em vários lances médios que costumam perder, junte o caixa em uma ou duas cotas e dê um lance forte, acima dos lances que venceram nas últimas assembleias de cada grupo.</p>
+  <div class="grid g2">
+    <div class="card"><h3>🎯 1. Concentre o caixa em 1 ou 2 cotas</h3><p>Espalhar lances médios por todas as cotas costuma significar perder em todas. Escolha uma ou duas cotas e coloque nelas um lance acima dos últimos lances vencedores do grupo. As demais cotas ficam só com um lance mínimo.</p></div>
+    <div class="card"><h3>🧩 2. Nas outras cotas, só o mínimo com embutido</h3><p>O <b>lance embutido</b> usa parte da própria carta como lance, sem tirar dinheiro do bolso. Assim as outras cotas continuam concorrendo (e podem ganhar num sorteio ou numa assembleia fraca) sem gastar o caixa que vai para a cota escolhida.</p></div>
+    <div class="card"><h3>🏆 3. Quem oferta mais costuma ganhar</h3><p>Segundo o Banco Central, cerca de <span data-k="pct_lance">80%</span> das contemplações são <b>por lance</b>, e não por sorteio. Por isso, no lance livre, quem oferece o maior percentual geralmente leva a carta.</p></div>
+    <div class="card"><h3>📏 4. Calibre o lance pelo histórico</h3><ul class="ck"><li>Veja os últimos lances vencedores do seu grupo (menor, médio e maior)</li><li>Confira as datas das assembleias e o prazo para registrar a oferta</li><li>Ofereça um pouco acima do que costuma vencer: gaste o mínimo necessário para ganhar, sem exagerar</li></ul></div>
+  </div>
+  <p class="note">Estratégia aumenta as chances, mas não garante contemplação: os lances dos outros participantes não são públicos e mudam a cada assembleia. Se a cota de lance mínimo ganhar, o crédito recebido diminui na parte usada como embutido.</p>
+
+  <h2 style="margin-top:34px">5 regras que aumentam suas chances</h2>
+  <div class="grid g2">
+    <div class="card"><h3>1. Fuja do pico do 13º</h3><p>Em dezembro e janeiro muita gente usa o 13º para ofertar, e o lance vencedor sobe. Fevereiro e março tendem a ser menos disputados.</p></div>
+    <div class="card"><h3>2. Uma cota por vez</h3><p>Vários lances médios em cotas diferentes costumam perder todos. Um lance forte numa cota ganha.</p></div>
+    <div class="card"><h3>3. Mire acima do menor vencedor</h3><p>Ofertar só o menor lance da última assembleia é moeda ao ar. Mire entre o médio e o maior.</p></div>
+    <div class="card"><h3>4. Use o embutido antes do bolso</h3><p>Se o grupo permite, o embutido aumenta seu percentual sem mexer na reserva.</p></div>
+    <div class="card"><h3>5. Não pare de pagar</h3><p>Cota em atraso não participa de sorteio nem de lance.</p></div>
+    <div class="card"><h3>Bônus: carta contemplada pode render</h3><p>Se você não precisa usar o crédito agora, a carta pode ficar aplicada enquanto você segue pagando as parcelas.</p></div>
+  </div>
+  <p class="note">A chance é uma estimativa com base no histórico informado e não é garantia de contemplação: os lances dos outros participantes não são públicos.</p>
+  <div class="band" style="margin-top:22px"><div><h3 style="font-size:24px">Quer saber quanto ofertar?</h3><span class="sub" style="margin:0">A calculadora de lance ótimo sugere o percentual, divide entre o seu bolso e o embutido e mostra o custo de ganhar agora ou esperar.</span></div><a class="btn" href="/lance-otimo/" data-go="lanceotimo">Calcular meu lance ótimo →</a></div>
+</div></section></section>
+</main>
+
+<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="/lance-otimo/" data-go="lanceotimo">Calcular lance ótimo</a></div>
+<footer><div class="wrap">
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p class="fnav"><a href="/metodologia/" data-go="metodologia">Metodologia e fontes</a> · <a href="/seguranca/" data-go="seguranca">Segurança</a> · <a href="/duvidas/" data-go="faq">Dúvidas</a> · <a href="/precos/" data-go="precos">Preços</a> · <a href="/caso-real/" data-go="caso">Caso real</a> · <a href="/parceiros/" data-go="parceiros">Para corretores</a> · <a href="/app.html">Painel avançado</a></p>
+  <p>© 2026 Lancerta · Beta</p>
+</div></footer>
+<script>window.ROUTES={"inicio":"/","oque":"/o-que-e-consorcio/","simulador":"/simulador/","comparar":"/comparar/","ranking":"/ranking-administradoras/","comprar":"/como-escolher/","lance":"/como-funciona-o-lance/","lanceotimo":"/lance-otimo/","economia":"/analise-economica/","assembleias":"/resultados-de-assembleias/","parceiros":"/parceiros/","caso":"/caso-real/","precos":"/precos/","seguranca":"/seguranca/","faq":"/duvidas/","metodologia":"/metodologia/","privado":"/area-privada/"}</script>
+<script defer src="/core.js"></script>
+<script defer src="/charts.js"></script>
+<script defer src="/site.js"></script>
+</body></html>

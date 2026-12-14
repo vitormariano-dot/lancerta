@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Calculadora de lance ótimo de consórcio | Lancerta</title>
+<meta name="description" content="Informe a carta, o saldo e os lances vencedores do grupo e veja o lance sugerido, quanto sai do bolso e quanto pode ser embutido, e o custo de ganhar agora ou esperar.">
+<link rel="canonical" href="https://lancerta.onrender.com/lance-otimo/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060914"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lancerta"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Calculadora de lance ótimo de consórcio | Lancerta">
+<meta property="og:description" content="Informe a carta, o saldo e os lances vencedores do grupo e veja o lance sugerido, quanto sai do bolso e quanto pode ser embutido, e o custo de ganhar agora ou esperar.">
+<meta property="og:url" content="https://lancerta.onrender.com/lance-otimo/">
+<meta property="og:image" content="https://lancerta.onrender.com/og.svg"><meta property="og:image:type" content="image/svg+xml"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Lancerta: consórcio comparado, explicado e com estratégia de lance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de lance ótimo de consórcio | Lancerta">
+<meta name="twitter:description" content="Informe a carta, o saldo e os lances vencedores do grupo e veja o lance sugerido, quanto sai do bolso e quanto pode ser embutido, e o custo de ganhar agora ou esperar.">
+<meta name="twitter:image" content="https://lancerta.onrender.com/og.svg">
+<link rel="preload" href="/dados/taxas.json" as="fetch" crossorigin>
+<link rel="preload" href="/dados/pesquisa.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lancerta.onrender.com/"},{"@type":"ListItem","position":2,"name":"Calculadora de lance ótimo de consórcio","item":"https://lancerta.onrender.com/lance-otimo/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-pane="lanceotimo" data-load="">
+<header class="top"><div class="wrap">
+  <div class="bar1"><a class="brand" href="/" data-go="inicio"><span class="logo">L</span>Lancerta</a><a class="btn sm" href="/simulador/" data-go="simulador">Simular grátis</a></div>
+  <nav class="tabs" id="tabs" aria-label="Seções">
+    <a data-go="inicio" href="/">Início</a>
+    <a data-go="oque" href="/o-que-e-consorcio/"><span class="dk">O que é consórcio</span><span class="mb">Consórcio</span></a>
+    <a data-go="simulador" href="/simulador/">Simulador</a>
+    <a data-go="comparar" href="/comparar/">Comparar</a>
+    <a data-go="ranking" href="/ranking-administradoras/">Ranking</a>
+    <a data-go="assembleias" href="/resultados-de-assembleias/"><span class="dk">Assembleias</span><span class="mb">Assembleias</span></a>
+        <a data-go="comprar" href="/como-escolher/"><span class="dk">Vou comprar</span><span class="mb">Comprar</span></a>
+    <a data-go="lance" href="/como-funciona-o-lance/"><span class="dk">Como funciona o lance</span><span class="mb">Lances</span></a>
+    <a data-go="lanceotimo" href="/lance-otimo/" class="on" aria-current="page">Lance ótimo</a>
+        <a data-go="economia" href="/analise-economica/"><span class="dk">Análise econômica</span><span class="mb">Economia</span></a>
+    <a data-go="precos" href="/precos/">Preços</a>
+    <a data-go="seguranca" href="/seguranca/">Segurança</a>
+    <a data-go="faq" href="/duvidas/">Dúvidas</a>
+    <a data-go="privado" href="/area-privada/" class="lock">🔒 Área privada</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="pane on" id="lanceotimo"><section class="s"><div class="wrap">
+  <h2>Calculadora de <span class="hl">lance ótimo</span></h2>
+  <p class="sub">Coloque os números da sua cota e os lances que venceram nas últimas assembleias do seu grupo. A calculadora sugere um lance um pouco acima deles, mostra quanto sai do bolso e quanto pode ser embutido, e compara o custo de ser contemplado agora com o de esperar.</p>
+  <div class="grid g2">
+    <div class="card">
+      <div class="row"><div><label for="oCarta">Valor da carta (R$)</label><input id="oCarta" type="number" inputmode="decimal" value="100000" min="0" step="1000"></div>
+      <div><label for="oSaldo">Saldo devedor da cota (R$)</label><input id="oSaldo" type="number" inputmode="decimal" value="115000" min="0" step="1000"></div></div>
+      <label for="oVenc">Lances vencedores das últimas assembleias do grupo (% da carta)</label>
+      <input id="oVenc" type="text" inputmode="decimal" value="45; 52; 48; 55; 50" placeholder="Ex.: 45; 52; 48; 55">
+      <p class="note" style="margin-top:8px">Separe por ponto e vírgula. Está no resultado da assembleia ou no app da administradora. Use de 3 a 6 assembleias recentes.</p>
+      <div class="row"><div><label for="oMargem">Margem acima do maior vencedor (pontos %)</label><input id="oMargem" type="number" inputmode="decimal" value="3" min="0" max="30" step="0.5"></div>
+      <div><label for="oCaixa">Dinheiro disponível para o lance (R$)</label><input id="oCaixa" type="number" inputmode="decimal" value="30000" min="0" step="1000"></div></div>
+      <div class="row"><div><label for="oEmb">Lance embutido permitido pelo grupo (%)</label><input id="oEmb" type="number" inputmode="decimal" value="30" min="0" max="50" step="5"></div>
+      <div><label for="oCotas">Quantas cotas você tem?</label><input id="oCotas" type="number" inputmode="numeric" value="3" min="1" max="50" step="1"></div></div>
+      <details style="margin-top:14px"><summary>Para calcular o custo (CET): parcela e prazo</summary>
+        <div class="row"><div><label for="oParc">Parcela mensal atual (R$)</label><input id="oParc" type="number" inputmode="decimal" value="1400" min="0" step="10"></div>
+        <div><label for="oRest">Parcelas que faltam</label><input id="oRest" type="number" inputmode="numeric" value="80" min="1" max="300" step="1"></div></div>
+        <label for="oEspera">Se esperar, em quantos meses você acha que seria contemplado sem lance?</label><input id="oEspera" type="number" inputmode="numeric" value="24" min="1" max="300" step="1">
+        <p class="note">A espera é uma hipótese sua, não uma previsão. Serve só para comparar cenários.</p>
+      </details>
+    </div>
+    <div class="card res" id="oRes" aria-live="polite"></div>
+  </div>
+  <p class="note"><b>Sem garantia:</b> o lance sugerido é uma referência calculada a partir do histórico que você informou. Os lances dos outros participantes não são públicos e mudam a cada assembleia, então ninguém pode garantir contemplação. Confira no regulamento do grupo as regras de lance, de embutido e o prazo para pagar o lance.</p>
+  <p class="note">Como calculamos: <b>lance sugerido</b> = maior lance vencedor informado + margem. <b>Embutido</b> = parte do lance paga com a própria carta (até o limite do grupo); o resto sai do seu bolso. <b>CET</b> = taxa mensal que iguala o crédito que você recebe (carta menos embutido, menos o dinheiro do lance) às parcelas que ainda vai pagar, contando que o lance abate o saldo devedor. Se esperar, você segue pagando parcelas até a contemplação sem lance. Premissas: valores nominais, sem correção das parcelas, sem seguro. É uma estimativa educativa.</p>
+</div></section></section>
+</main>
+
+<div class="sticky" id="sticky"><b>Consórcio sem juros: veja quanto você economiza</b><a class="btn" href="/ranking-administradoras/" data-go="ranking">Ver o ranking</a></div>
+<footer><div class="wrap">
+  <p>Lancerta (nome provisório) é uma ferramenta educativa e independente de cálculo. Não é administradora de consórcio, não vende cotas, não é instituição financeira e não faz recomendação de investimento. Simulações usam médias do Banco Central e não garantem contemplação nem resultado. Confira sempre o regulamento do seu grupo.</p>
+  <p class="fnav"><a href="/metodologia/" data-go="metodologia">Metodologia e fontes</a> · <a href="/seguranca/" data-go="seguranca">Segurança</a> · <a href="/duvidas/" data-go="faq">Dúvidas</a> · <a href="/precos/" data-go="precos">Preços</a> · <a href="/caso-real/" data-go="caso">Caso real</a> · <a href="/parceiros/" data-go="parceiros">Para corretores</a> · <a href="/app.html">Painel avançado</a></p>
+  <p>© 2026 Lancerta · Beta</p>
+</div></footer>
+<script>window.ROUTES={"inicio":"/","oque":"/o-que-e-consorcio/","simulador":"/simulador/","comparar":"/comparar/","ranking":"/ranking-administradoras/","comprar":"/como-escolher/","lance":"/como-funciona-o-lance/","lanceotimo":"/lance-otimo/","economia":"/analise-economica/","assembleias":"/resultados-de-assembleias/","parceiros":"/parceiros/","caso":"/caso-real/","precos":"/precos/","seguranca":"/seguranca/","faq":"/duvidas/","metodologia":"/metodologia/","privado":"/area-privada/"}</script>
+<script defer src="/core.js"></script>
+<script defer src="/charts.js"></script>
+<script defer src="/site.js"></script>
+</body></html>

@@ -1,0 +1,1058 @@
+{
+ "gerado_em": "2026-12-14",
+ "aviso": "Resultados públicos de assembleia coletados das páginas das próprias administradoras (e envios de usuários aprovados). Lance vencedor de uma assembleia não prevê o seguinte. Segmento (imóvel/auto) não é informado pelas fontes.",
+ "cobertura": {
+  "pesquisa_em": "2026-12-13",
+  "administradoras_autorizadas": 130,
+  "publicam_aberto": 14,
+  "pct_cotas_que_publicam_aberto": 2.7,
+  "maiores_sem_publicacao_aberta": [
+   "Honda",
+   "BB",
+   "Bradesco",
+   "Ademicon",
+   "Itaú",
+   "Porto",
+   "Sicoob",
+   "Sicredi",
+   "HS",
+   "Embracon",
+   "Santander",
+   "Caixa/XS5"
+  ],
+  "nota": "Nenhuma das 12 maiores administradoras publica o lance vencedor de forma aberta (só em app com login, em vídeo, ou o site recusa acesso automatizado). Por isso, para elas, o envio pelos usuários é o caminho principal."
+ },
+ "administradoras": [
+  {
+   "administradora": "ABM Consórcios",
+   "grupos": 2,
+   "ultima": "2026-11-26",
+   "primeira": "2024-01-25",
+   "assembleias": 33,
+   "fonte": "https://consorcio.abmnet.org.br/assembleias/index.html"
+  },
+  {
+   "administradora": "Brenner",
+   "grupos": 30,
+   "ultima": "2026-11-17",
+   "primeira": "2026-09-17",
+   "assembleias": 82,
+   "fonte": "https://www.brennerconsorcio.com.br/resultados.html"
+  },
+  {
+   "administradora": "Ferraz",
+   "grupos": 3,
+   "ultima": "2026-11-13",
+   "primeira": "2026-09-15",
+   "assembleias": 9,
+   "fonte": "https://ferraz.com.br/resultados-da-assembleia/"
+  },
+  {
+   "administradora": "Fipal",
+   "grupos": 22,
+   "ultima": "2026-11-25",
+   "primeira": "2026-10-26",
+   "assembleias": 31,
+   "fonte": "https://aol.consorciofipal.com.br/assembleia.php?pagina=anteriores&segmento=FIP"
+  }
+ ],
+ "grupos": [
+  {
+   "administradora": "ABM Consórcios",
+   "grupo": "130",
+   "ultima_assembleia": "2024-06-27",
+   "assembleias": 5,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 4,
+   "lance_min": 10.0,
+   "lance_mediano": 12.5,
+   "lance_max": 15.0,
+   "fontes": [
+    "https://consorcio.abmnet.org.br/assembleias/index.html?pag=3"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "ABM Consórcios",
+   "grupo": "131",
+   "ultima_assembleia": "2026-11-26",
+   "assembleias": 28,
+   "contemplados_lance": 40,
+   "contemplados_sorteio": 27,
+   "lance_min": 10.0,
+   "lance_mediano": 52.32,
+   "lance_max": 65.0,
+   "fontes": [
+    "https://consorcio.abmnet.org.br/assembleias/index.html",
+    "https://consorcio.abmnet.org.br/assembleias/index.html?pag=2"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1000",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 7.2469,
+   "lance_mediano": 11.11,
+   "lance_max": 14.9739,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1010",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 10.7315,
+   "lance_mediano": 18.08,
+   "lance_max": 25.4369,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1011",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 17.9134,
+   "lance_mediano": 20.83,
+   "lance_max": 23.7421,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1012",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 33.5,
+   "lance_mediano": 35.32,
+   "lance_max": 37.1492,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1013",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 9.4408,
+   "lance_mediano": 18.09,
+   "lance_max": 26.7474,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1014",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 32.4797,
+   "lance_mediano": 33.73,
+   "lance_max": 34.9768,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1015",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 22.2895,
+   "lance_mediano": 31.14,
+   "lance_max": 40.0,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1016",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 3,
+   "contemplados_sorteio": 3,
+   "lance_min": 33.9158,
+   "lance_mediano": 45.11,
+   "lance_max": 51.7475,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1017",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 31.4693,
+   "lance_mediano": 34.4,
+   "lance_max": 37.335,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1018",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 44.5418,
+   "lance_mediano": 45.62,
+   "lance_max": 46.6953,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1019",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 2,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 2,
+   "lance_min": 35.2918,
+   "lance_mediano": 35.29,
+   "lance_max": 35.2918,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "1020",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 0,
+   "lance_min": 24.595,
+   "lance_mediano": 24.59,
+   "lance_max": 24.595,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "230",
+   "ultima_assembleia": "2026-10-19",
+   "assembleias": 1,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "231",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 1,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "233",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 3,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "234",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 3,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "235",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 3,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "236",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 14.9983,
+   "lance_mediano": 15.83,
+   "lance_max": 16.665,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "237",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 3,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "238",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 3,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "239",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 3,
+   "lance_min": 15.1747,
+   "lance_mediano": 15.17,
+   "lance_max": 15.1747,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "240",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 3,
+   "lance_min": 16.6667,
+   "lance_mediano": 16.67,
+   "lance_max": 16.6667,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "241",
+   "ultima_assembleia": "2026-10-19",
+   "assembleias": 2,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 2,
+   "lance_min": 18.8127,
+   "lance_mediano": 18.81,
+   "lance_max": 18.8127,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_setembro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "242",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 3,
+   "lance_min": 4.9992,
+   "lance_mediano": 5.0,
+   "lance_max": 4.9992,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "243",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 2,
+   "lance_min": 24.7461,
+   "lance_mediano": 29.36,
+   "lance_max": 33.9732,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "244",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 20.4474,
+   "lance_mediano": 25.22,
+   "lance_max": 29.9986,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "245",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 3,
+   "lance_min": 17.1753,
+   "lance_mediano": 17.18,
+   "lance_max": 17.1753,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "246",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 3,
+   "lance_min": 12.0954,
+   "lance_mediano": 19.7,
+   "lance_max": 27.3145,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "247",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 3,
+   "contemplados_sorteio": 3,
+   "lance_min": 16.8892,
+   "lance_mediano": 20.0,
+   "lance_max": 28.0444,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Brenner",
+   "grupo": "248",
+   "ultima_assembleia": "2026-11-17",
+   "assembleias": 3,
+   "contemplados_lance": 3,
+   "contemplados_sorteio": 3,
+   "lance_min": 23.0,
+   "lance_mediano": 30.0,
+   "lance_max": 33.2138,
+   "fontes": [
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_novembro_2026.pdf",
+    "https://www.brennerconsorcio.com.br/ouvidoria/resultado_assembleia_outubro_2026.pdf"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Ferraz",
+   "grupo": "1142",
+   "ultima_assembleia": "2026-11-13",
+   "assembleias": 3,
+   "contemplados_lance": 3,
+   "contemplados_sorteio": 3,
+   "lance_min": 34.72,
+   "lance_mediano": 36.11,
+   "lance_max": 37.4995,
+   "fontes": [
+    "https://ferraz.com.br/resultados-da-assembleia/"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Ferraz",
+   "grupo": "1143",
+   "ultima_assembleia": "2026-11-13",
+   "assembleias": 3,
+   "contemplados_lance": 7,
+   "contemplados_sorteio": 3,
+   "lance_min": 40.0,
+   "lance_mediano": 47.5,
+   "lance_max": 49.9996,
+   "fontes": [
+    "https://ferraz.com.br/resultados-da-assembleia/"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Ferraz",
+   "grupo": "1144",
+   "ultima_assembleia": "2026-11-13",
+   "assembleias": 3,
+   "contemplados_lance": 6,
+   "contemplados_sorteio": 3,
+   "lance_min": 25.0,
+   "lance_mediano": 56.0,
+   "lance_max": 76.0,
+   "fontes": [
+    "https://ferraz.com.br/resultados-da-assembleia/"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "1004",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 2,
+   "lance_min": 24.0,
+   "lance_mediano": 24.5,
+   "lance_max": 25.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "1005",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "1006",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "236",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 2,
+   "lance_min": 10.0,
+   "lance_mediano": 10.0,
+   "lance_max": 10.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "239",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "240",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "242",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "245",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 5,
+   "contemplados_sorteio": 2,
+   "lance_min": 20.0,
+   "lance_mediano": 25.0,
+   "lance_max": 37.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "246",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "247",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": 20.0,
+   "lance_mediano": 20.0,
+   "lance_max": 20.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "248",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 1,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "249",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "250",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 4,
+   "contemplados_sorteio": 2,
+   "lance_min": 30.0,
+   "lance_mediano": 32.0,
+   "lance_max": 34.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "251",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 4,
+   "contemplados_sorteio": 2,
+   "lance_min": 40.0,
+   "lance_mediano": 52.0,
+   "lance_max": 65.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "252",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": 15.0,
+   "lance_mediano": 15.0,
+   "lance_max": 15.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "253",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 2,
+   "contemplados_sorteio": 1,
+   "lance_min": 42.0,
+   "lance_mediano": 43.0,
+   "lance_max": 44.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "254",
+   "ultima_assembleia": "2026-11-25",
+   "assembleias": 2,
+   "contemplados_lance": 9,
+   "contemplados_sorteio": 2,
+   "lance_min": 20.0,
+   "lance_mediano": 70.0,
+   "lance_max": 72.0,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "255",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "256",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "257",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "258",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 0,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  },
+  {
+   "administradora": "Fipal",
+   "grupo": "260",
+   "ultima_assembleia": "2026-11-16",
+   "assembleias": 1,
+   "contemplados_lance": 1,
+   "contemplados_sorteio": 1,
+   "lance_min": null,
+   "lance_mediano": null,
+   "lance_max": null,
+   "fontes": [
+    "https://aol.consorciofipal.com.br/includes/anteriores.php"
+   ],
+   "origem": [
+    "coleta"
+   ]
+  }
+ ]
+}

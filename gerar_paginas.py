@@ -9,7 +9,7 @@ HOJE = '2026-12-13'
 
 # id: (slug, título, descrição, dados extras a carregar, texto/link do CTA fixo no celular)
 R = {
- 'inicio': ('', 'Lancerta | O lance decide 80% das contemplações: saiba quanto dar',
+ 'inicio': ('', 'Lancerta | O lance decide 80% das contemplações: saiba quanto ofertar',
    'O lance decide 80% das contemplações de consórcio (Banco Central, dez/2021 a set/2026). Calcule quanto ofertar, compare administradoras e veja o custo real. Sem promessa de contemplação.', 'graficos', ('Calcular lance', 'lanceotimo')),
  'oque': ('o-que-e-consorcio', 'O que é consórcio, quanto custa e quando vale a pena | Lancerta',
    'Entenda o consórcio sem juridiquês: como funciona, taxa de administração, fundo de reserva, regulação do Banco Central e quando ele é (ou não) melhor que o financiamento.', 'graficos', ('Simular', 'simulador')),

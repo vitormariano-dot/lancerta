@@ -1,6 +1,18 @@
 {
- "gerado_em": "15/12/2026 07:08",
+ "gerado_em": "15/12/2026 07:09",
  "itens": [
+  {
+   "id": "5ad09a913cca",
+   "titulo": "Minidólar (WDOF27) mantém viés de alta, mas fechamento acende alerta para correção",
+   "fonte": "InfoMoney",
+   "via": "",
+   "data": "2026-12-15",
+   "data_br": "15/12/2026",
+   "ts": 1797329280,
+   "trecho": "Contrato sobe 0,42%, mas encerra abaixo das médias móveis curtas; rompimento dos 5.805 pontos poderá fortalecer fluxo comprador. The post Minidólar (WDOF27) mantém viés de alta…",
+   "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-15122026/",
+   "categoria": "financas"
+  },
   {
    "id": "b5a3c9f72894",
    "titulo": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
@@ -14,18 +26,6 @@
    "categoria": "juros"
   },
   {
-   "id": "8a23735e3777",
-   "titulo": "Consumidores de maior renda também buscam descontos no Natal, diz Serasa",
-   "fonte": "InfoMoney",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797325200,
-   "trecho": "(Foto: Valter Campanato/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/05/compras_natal_dsc_0295.jpg?fit=1170%2C700&quality=70&strip=all\"…",
-   "link": "https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/",
-   "categoria": "financas"
-  },
-  {
    "id": "746aa77dc5a2",
    "titulo": "Tempo real: Ibovespa reage à ata do Copom",
    "fonte": "Money Times",
@@ -36,6 +36,18 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTWJIVEhIQmN4MFRhTURWQUJvRzkwd0J1VWUxNEFaMW9sV0JwNU5aZTRlYnlkYzBULTdOMzhRSHdqLXdQUVRvalcxSW1Pb0VMNUhUT2JKRWN3cm1iUjA1NFdPei1PeWo2ekp4TA?oc=5",
    "categoria": "juros"
+  },
+  {
+   "id": "8a23735e3777",
+   "titulo": "Consumidores de maior renda também buscam descontos no Natal, diz Serasa",
+   "fonte": "InfoMoney",
+   "via": "",
+   "data": "2026-12-15",
+   "data_br": "15/12/2026",
+   "ts": 1797325200,
+   "trecho": "(Foto: Valter Campanato/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/05/compras_natal_dsc_0295.jpg?fit=1170%2C700&quality=70&strip=all\"…",
+   "link": "https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/",
+   "categoria": "financas"
   },
   {
    "id": "40a5c6c10121",
@@ -398,18 +410,6 @@
    "categoria": "financas"
   },
   {
-   "id": "12222b7c6572",
-   "titulo": "Quem vai financiar a sua longevidade?",
-   "fonte": "Estadão",
-   "via": "Google Notícias",
-   "data": "2026-12-12",
-   "data_br": "12/12/2026",
-   "ts": 1797071400,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVVFZWw5M2lqTll0QTZvNVg4YlBSeFpnQWp2VWU2QTNwVXV1VWw0Tkxfb19yRkE2V1lBRUtPdVA2WEQ5RzdvS3FfY0V2V3NPbUVFZU0wbDFoOFlKRDUtN3FnUnBlOF95QmhGblhFS01LTUk4Zjc5TEtNOFQ3c0JQSkZlUFk5LXFJclpqTnBZWk9ZYllkTjNwV1Fn0gGfAUFVX3lxTE1TME1yLTkyVDdyUGRuTUhQbXdmdFpSRDZnZzFUNGdTT0VGWXlPOUVBVjZ4SEtUa0RXVkE5anNTQ3NvaFhicEc4NlhpbHpBNm9rLTVBYkQ5TkI5aTBETW5fWTltS2Z0YmJqT1p3dUpPSnZmY2V3X3p4WWRkUmNqeEpmQWVoTUJZdVpIT1VJNE9vVmlYMTJhVFB6RUxCVEhmWQ?oc=5",
-   "categoria": "financas"
-  },
-  {
    "id": "40d515169f97",
    "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
    "fonte": "InfoMoney",
@@ -650,18 +650,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "c27bf924a88d",
-   "titulo": "Renda fixa e consórcio: como ampliar o patrimônio sem resgatar investimentos",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-08",
-   "data_br": "08/12/2026",
-   "ts": 1796738400,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wOGhGQ25GQVZ6ZWpJV2dfb29xQUhxU3NiNXhjaGlZc1g0YndCb1ctTDVJeDJDWWF5Tm9IdmFzOXlIeEpMQXpHZEhhTTBpYklfWnlkM0F0U2tiakkybHpmOWVxWjgzQ3I2STZubVBtbFVhYWkyLUJj0gF8QVVfeXFMTV9MYXZUd2ZNSWRfcW11VG14cUdhYkNwNWdvZjRlaWVBYnpiRjVUNkF2SGNKLXFCaDlLNG9BSGRma1pGTXIzZngzU1ZGRldzcGhDRmwwSDQ4bHVXcEdMZEczOWZ1RjUyOUtNRDBnOXQ2dFFmUW9DSmc0QnRodQ?oc=5",
-   "categoria": "consorcio"
-  },
-  {
    "id": "8d66c6134eb4",
    "titulo": "INSS suspende acordo de consignados com financeira já liquidada mais de um ano após alerta da CGU",
    "fonte": "Gazeta do Povo",
@@ -775,7 +763,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 48
+   "itens": 49
   },
   {
    "fonte": "Google Notícias",
@@ -787,7 +775,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 19
+   "itens": 24
   },
   {
    "fonte": "Google Notícias",

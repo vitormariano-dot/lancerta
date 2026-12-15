@@ -1,5 +1,5 @@
 {
- "gerado_em": "15/12/2026 07:06",
+ "gerado_em": "15/12/2026 07:08",
  "itens": [
   {
    "id": "b5a3c9f72894",
@@ -626,6 +626,18 @@
    "categoria": "credito"
   },
   {
+   "id": "7bbfd129c244",
+   "titulo": "Regularização de área no Lago Sul e crédito à Caesb são aprovados pela CLDF",
+   "fonte": "Câmara Legislativa do Distrito Federal - CLDF",
+   "via": "Google Notícias",
+   "data": "2026-12-08",
+   "data_br": "08/12/2026",
+   "ts": 1796774520,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOakJXLXFwbEZlSC1vSXJ1dzc3RlVpOVg0eTJUOXBESHZhdlFqMi14NE5qN3VMcGZZVXhucHFseEptMVBUUHVPSWE2dVU2NUlxQmxrbjZlWUJzZ1JnUWtqQ2JiZ09uMkM1aW1iTldUX1Zhd1ZxYkRNQURJWkJnVTRpUE9zdG1ERXdIUmx5NzFJUGxLQXJCeGQ0YW41VW54YXRQLXZjXw?oc=5",
+   "categoria": "credito"
+  },
+  {
    "id": "1d65cc2ebbbd",
    "titulo": "Liquidação da BMP trava fluxo de antecipação de saque-aniversário do FTGS e consignado",
    "fonte": "Valor Econômico",
@@ -636,18 +648,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVjBGT3Rtc0VkVVNsNzlNOW5QRDh5TFVHT3Zub1ZCWTJReHBEWmpTcWxxeEVRd3c2QjdqZWV0Y1MxS0V5aEJsQTFaMlItMlJyZWp5NWotbUtDeElxaldKZUFiQ1JESlZ5eTJkeU9BdEpGZk5uald2b3JXZEVBNlpGQzVnbEx4Z1hXbFFDSWJQbkRhU0JVWHNBUXMxR3o5SjNjb0lqdU5PQ3hEbGpNVEpFUVR3WDFqTFQwWWZKakhjYVl3SWN0MGo1UERzMndpS0o2Q1k0cDJn0gHkAUFVX3lxTE9IM2tPd0N5b2pmcTZsbGFPVnRhdnRpQUhtanpQc1J3N3I1UXBpN2UzQnNKZ1ZzdHZLVnNrcTRqdlh4bERzNWRSN2JVWjNEaGVRby14U1M0bUY1SjJaT3F0MVhuWnZRWmlvUmsxZmRmcWJkZF9wVnN1Qm52WmV2YTE5RUpVdHFCWFhsc2RmZnJDdUowVmhiTGVFOElMWmdZTDk2Z0JTTDNUWjloVEV6WDlsbC1iUDY5Z2dGR0ZfaTZ6MFpHU2N5bFVGSk4tWnRtWHhKLTJYcE1nY19ZcWYwUVJvSXlTTg?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "784dfccccad5",
-   "titulo": "COMUNICADO CNH POPULAR – CRÉDITO AULA PRÁTICA",
-   "fonte": "Governo do Estado do Ceará",
-   "via": "Google Notícias",
-   "data": "2026-12-08",
-   "data_br": "08/12/2026",
-   "ts": 1796742262,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDItMzZkYl9ra2dULTdsdzZYUGhPR0ZJZTlHekFYbkwxSlBoVTdoajJ2UTBIdUg3VWxHQnQ1a2lNR2hlOFNDOUhSZUVNdTgyS0xPbzNKanlnM0tuSFNnMXNsb1cxdzFDWEZhb2RXaDZJbEJCSm9kQm53QlZEWDZ6T2tQMkQ1dEE3aGJJTA?oc=5",
-   "categoria": "credito"
   },
   {
    "id": "c27bf924a88d",
@@ -763,7 +763,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 3
+   "itens": 5
   },
   {
    "fonte": "Google Notícias",
@@ -793,7 +793,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 10
+   "itens": 11
   },
   {
    "fonte": "Banco Central",

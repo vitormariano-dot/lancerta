@@ -1,5 +1,5 @@
 {
- "gerado_em": "15/12/2026 07:01",
+ "gerado_em": "15/12/2026 07:06",
  "itens": [
   {
    "id": "cam-2612016",
@@ -710,8 +710,8 @@
   },
   {
    "fonte": "Senado",
-   "ok": false,
-   "erro": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "itens": 16
   },
   {
    "fonte": "Normas BCB/CMN",

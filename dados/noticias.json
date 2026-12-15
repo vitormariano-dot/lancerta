@@ -1,28 +1,16 @@
 {
- "gerado_em": "15/12/2026 07:01",
+ "gerado_em": "15/12/2026 07:06",
  "itens": [
   {
-   "id": "ed870b2a8b9d",
+   "id": "b5a3c9f72894",
    "titulo": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
    "fonte": "InfoMoney",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797328740,
-   "trecho": "Índice perde os 164 mil pontos e reforça viés baixista; dólar futuro mantém tendência de alta e Bitcoin se aproxima de suporte relevante. The post Day Trade hoje (15): Ibovespa…",
-   "link": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-15122026/",
-   "categoria": "juros"
-  },
-  {
-   "id": "746aa77dc5a2",
-   "titulo": "Tempo real: Ibovespa reage à ata do Copom",
-   "fonte": "Money Times",
    "via": "Google Notícias",
    "data": "2026-12-15",
    "data_br": "15/12/2026",
-   "ts": 1797325200,
+   "ts": 1797328740,
    "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTWJIVEhIQmN4MFRhTURWQUJvRzkwd0J1VWUxNEFaMW9sV0JwNU5aZTRlYnlkYzBULTdOMzhRSHdqLXdQUVRvalcxSW1Pb0VMNUhUT2JKRWN3cm1iUjA1NFdPei1PeWo2ekp4TA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmRxR01EbTVMU25Cdk1mREtJN2xWV1NqdGhja3p0XzYtMFJTbFZ3YVpuY3JLNFNkX0MzR1c3Mi01T0lVcmp0ZTh6Q0ZUSmZVc2k5d01kVEoyQ2h1ZGFXUkh2Z0dzdkY4ZWI4SnlsTGc5NHJraTlGVGdBUGtKNVM5LWJ6T0xEUXly0gGOAUFVX3lxTE9VREVfQVVsTEQ0eUM0ejRadnJtRHc0TFRUWDhPWldlczcxNnkzdlJMX1dXQU0tSV9oODFISHZVVWtnUlJhQVFEUVlHclR4Rll5X0tXZWpKVVRNVWlQdk9pVlV5d09CY3VzLUE2R0Y4Ny01UC1hb2RleWgyTWpJM0kwMVIyRmFtLVR6cWlKZnc?oc=5",
    "categoria": "juros"
   },
   {
@@ -36,6 +24,18 @@
    "trecho": "(Foto: Valter Campanato/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/05/compras_natal_dsc_0295.jpg?fit=1170%2C700&quality=70&strip=all\"…",
    "link": "https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/",
    "categoria": "financas"
+  },
+  {
+   "id": "746aa77dc5a2",
+   "titulo": "Tempo real: Ibovespa reage à ata do Copom",
+   "fonte": "Money Times",
+   "via": "Google Notícias",
+   "data": "2026-12-15",
+   "data_br": "15/12/2026",
+   "ts": 1797325200,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTWJIVEhIQmN4MFRhTURWQUJvRzkwd0J1VWUxNEFaMW9sV0JwNU5aZTRlYnlkYzBULTdOMzhRSHdqLXdQUVRvalcxSW1Pb0VMNUhUT2JKRWN3cm1iUjA1NFdPei1PeWo2ekp4TA?oc=5",
+   "categoria": "juros"
   },
   {
    "id": "40a5c6c10121",
@@ -74,6 +74,30 @@
    "categoria": "juros"
   },
   {
+   "id": "65223b82998d",
+   "titulo": "‘Ou o fiscal entra em campo para ganhar ou continuaremos com PIB medíocre’, diz ex-diretor do BC",
+   "fonte": "Estadão",
+   "via": "Google Notícias",
+   "data": "2026-12-14",
+   "data_br": "14/12/2026",
+   "ts": 1797282000,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWlWdWV0TWxrekQ3QzdRS3oxVHVvQWVVY0xfRVd4bjdseWpZT3Z5ZUJfdWttSGR1WUhwUUxlRnlfMXNOa1R3T3lHVDZPMGFCb0M0X1gtUnJURFJzSmdyeXkyQlNhWlpwR1lXeVBQN1lvNjlLaVVnQzY3NFd6ZVJfME42U2d2ZF9GeTBrWEZ0M3A2RVRsVWlFa9IBngFBVV95cUxPSWljUzhUbE1LZldSTlZaMlV2RnZ4b09hSHFFSkVMRzd4R0hrYmlZWFRkSHRqTGVaRHdQQ216V0xkbzRhSnF2alpmcmI1QUZ2LVZvckZYQmhYME54RWlOUVZjY3ZUZ3R6bkdCdU9PS0JhblZJanVLdkwwbVJ3TU5GaHBwZ3llRG94RG1TNFMyejVySldFWmF2UGhsblV3Zw?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "80d4302373d2",
+   "titulo": "Crédito do Bolsa Presença será realizado nesta terça-feira (15) | SEC - Secretaria de Educação",
+   "fonte": "ba.gov.br",
+   "via": "Google Notícias",
+   "data": "2026-12-14",
+   "data_br": "14/12/2026",
+   "ts": 1797278630,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTgxRWQzb016MHRnbkliejVDa2Rkeng3VzZncTNFSE9fZldvMHlwcUQtcmRyVzVweUYtZUkxVTY2X1FiVVh3aW5ybS1ISWotQWZPNWdNN3RNYU9MMnJEN2U4em16dmhMTVpYeVNfQS1aTklvZTV5ams4cncxZnFGY0lwV0NzN1NBSUNrMG5ocXNYNmp5bU1Jc1lOLTdtcDU0RUV4dzNRbUZzWjdLUmhiNQ?oc=5",
+   "categoria": "credito"
+  },
+  {
    "id": "646d09e45aba",
    "titulo": "Credcesta: o que é cartão consignado citado em delação sobre Jaques Wagner",
    "fonte": "UOL Notícias",
@@ -84,6 +108,18 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONUpDNUNEaU9WLXVWSF9YSWNvUFdzQ2VtOERRczNLQ0x0Z2xna1BFX3p0UWdHUDhWR015c09abHZHU2JFd1N5V3RKRlh0LXo1MjhMTnBMUHlHazlDeUp1a0lNV0RGMWwzOGtzM3VXYjRKQlNmbnFHSGNIMjBULVFKa01ybF9xWWJLc0NJbEtpRzhEWmQ0RkNfU05vTi03X3V3NTd6T01STTBsU1lrMnlndlhsNGxEdXNEYlo5WU94QUpiM1Y2S1FpSUoxSGpJZ1JLYkd1YXdvLWJvd21lalFSa2VySUxXdFk?oc=5",
    "categoria": "consignado"
+  },
+  {
+   "id": "cfe5bc9a233f",
+   "titulo": "Prazo para regularizar débitos de ICMS com até 95% de desconto em juros e multas entra nos últimos dias",
+   "fonte": "Portal do Estado do Rio Grande do Sul",
+   "via": "Google Notícias",
+   "data": "2026-12-14",
+   "data_br": "14/12/2026",
+   "ts": 1797273543,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdzNwLWR1ZERvV2RPaTNFLUVneGkxRXRHbTNFTTRtb0ZTaElSbHhMWU9YVUdUMmxPdDgyWkRWX3pVRzRwa0J0UVlhNzZ6c3FzZEFFM29qdUM1M09qZHUxcXJDWVhyT0trSEx3Ym1kM2U1ZkNEM1NKX21UYldsREtmSTc3M2FyZ3o4cEljZi1RejNpME5Tdi01Rjl6UVBVQl92dnY0YlZxamF2Sl9HdnRGZ0drcDdHSTZ6U1Z5d3VpRmxkWHdkX0E?oc=5",
+   "categoria": "juros"
   },
   {
    "id": "2f5d45a525a3",
@@ -518,30 +554,6 @@
    "categoria": "juros"
   },
   {
-   "id": "f4a75b5a6e80",
-   "titulo": "Selic Parada e Fed em Alta: o Dólar Já Olha para Brasília",
-   "fonte": "Forbes Brasil",
-   "via": "Google Notícias",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1796976000,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzMxZ045Y2FkSGdpekNRNTROdm1LMVIteGdhVmVzYllaVDBZQkQtVjhrY1F6X2o1NVFTVjFMNUM4ZUdNMHpLVjROTkxBdG83RzZUekRQNXVESjRObW03RVN0WHlOd1ZOa0YxekJON1M3aXlnRnN0WkxUZ25tVkVneWt5TFJWU0lSRHJEX09vd0Nlbzg?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "419966b777a8",
-   "titulo": "Dólar Tem Alta Forte Puxada por Pacote Fiscal e Decisões do Fed e do Copom",
-   "fonte": "Forbes Brasil",
-   "via": "Google Notícias",
-   "data": "2026-12-10",
-   "data_br": "10/12/2026",
-   "ts": 1796940094,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEZ0SmdPaFNFS1VBaF9wdEtPaWpUTjJZUHFWbnliNjhpZllBN0Jqa2t2Rl9ZOTVMTTFCT0lTUjZNTnU3YVpFVTFlRGRlTXY2ZFhjSXZPakRkRDJxYW12QlE5YTNDeUF5cVNBcFRyVjV3b1RaQ2NIMUkyRGpsYXFpZlhNd1ZHck1uTDBuX2RnZDBnNTlMN1ZuSlFfeFZ6RXlhZWtoZjZWR2JCLW5vUDlsXy0tazBJMkJQTnc?oc=5",
-   "categoria": "juros"
-  },
-  {
    "id": "99647745f953",
    "titulo": "Servidor municipal do Rio, veja como contestar desconto indevido do cartão consignado",
    "fonte": "Extra online",
@@ -552,6 +564,18 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYld2T2pGejJzQ1cxV1pxbmZEQVMyZTlvUDdBZjJYbTBOaWZKV2tIcVBDOXZnaEx4RjJ1b3l4a1UtWi1DNm1ETkRzQTFWRDR2UzJaMFZfTUkyQ1lMUGpNQkVMNW1wQ2JhU3Fid0JOb1BIQ0Zud0d3Q2FfZzU0c1BPa0U0dVAwdkVYaUUwWjRhTGROMi0zSFBHaFY5dk9Camw5UXhXTlg0Um1uVjBqUmtuQi1XOWlaUGRkOVZ1ejVuZ0V6T3hIdjNYbjRmN1Y5VWVuZ1pBdFZiakRnbkV2VjZPU2pDWDJRWTNKd1NyMtIB-wFBVV95cUxPNXJCWENveWh1Mlc2MTc0UXpTWHd3LUZVR3NfQURGUkZKQnFWU1ZEVmRJSnJMY19YdF8zbHZ5SjV1VUtGUktVMWc2NFJXZmM5Rl9NRFE2ZmN6LXpyTDN2VFRYWktJZDZwUk9FdmRTSHA5TlFJNWFVV1R3Y0pfR3N6ZjliWE5YUUdzWF8xT200NmpMbjU5QlBXVEtCNEMyYTZJQTZUMHNOWmtORzduTHJsdllaUlRmaUtRay1kTksyakpqcWIxb1dESHVEeE5veW56c3VkSWkyRlQwWHJ6eWxnNk42QzhIMTF5UzlsdTlGM0duWS01MkRYZVpHYw?oc=5",
    "categoria": "consignado"
+  },
+  {
+   "id": "65ffa77e6fe1",
+   "titulo": "Ministério do Turismo firma parceria para ampliar financiamentos ao setor em todo o Brasil",
+   "fonte": "Governo Federal",
+   "via": "Google Notícias",
+   "data": "2026-12-10",
+   "data_br": "10/12/2026",
+   "ts": 1796913060,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa2RlWUtfVDNZMVN0VnpJdDVvYlRVeWYyS1ZsdTRQQnI2Q3lJWFFHQnVvYkh4NnVmdHdIbjJqckVZYVRBX20tRzlBXzFqSkJEdW1CUHBSWnc0Y2hUSnhfeUNncU14ZGFYekZ0X3RzelFNeTFoMTNyQXAwcTlqcVpraFhxUDZPN0xzN3p5RHhCR3l6NnZwWU16bjZjMnJEUHIyM25DcWNQNjBwcnN3cUZoSVp0eHpiTU5kRUtoVVpBZktibmJtSkZfMGx2QjJjN0o2ZEVQYjJ6MTA?oc=5",
+   "categoria": "credito"
   },
   {
    "id": "6e9d49146b98",
@@ -614,6 +638,18 @@
    "categoria": "consignado"
   },
   {
+   "id": "784dfccccad5",
+   "titulo": "COMUNICADO CNH POPULAR – CRÉDITO AULA PRÁTICA",
+   "fonte": "Governo do Estado do Ceará",
+   "via": "Google Notícias",
+   "data": "2026-12-08",
+   "data_br": "08/12/2026",
+   "ts": 1796742262,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDItMzZkYl9ra2dULTdsdzZYUGhPR0ZJZTlHekFYbkwxSlBoVTdoajJ2UTBIdUg3VWxHQnQ1a2lNR2hlOFNDOUhSZUVNdTgyS0xPbzNKanlnM0tuSFNnMXNsb1cxdzFDWEZhb2RXaDZJbEJCSm9kQm53QlZEWDZ6T2tQMkQ1dEE3aGJJTA?oc=5",
+   "categoria": "credito"
+  },
+  {
    "id": "c27bf924a88d",
    "titulo": "Renda fixa e consórcio: como ampliar o patrimônio sem resgatar investimentos",
    "fonte": "InfoMoney",
@@ -624,18 +660,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wOGhGQ25GQVZ6ZWpJV2dfb29xQUhxU3NiNXhjaGlZc1g0YndCb1ctTDVJeDJDWWF5Tm9IdmFzOXlIeEpMQXpHZEhhTTBpYklfWnlkM0F0U2tiakkybHpmOWVxWjgzQ3I2STZubVBtbFVhYWkyLUJj0gF8QVVfeXFMTV9MYXZUd2ZNSWRfcW11VG14cUdhYkNwNWdvZjRlaWVBYnpiRjVUNkF2SGNKLXFCaDlLNG9BSGRma1pGTXIzZngzU1ZGRldzcGhDRmwwSDQ4bHVXcEdMZEczOWZ1RjUyOUtNRDBnOXQ2dFFmUW9DSmc0QnRodQ?oc=5",
    "categoria": "consorcio"
-  },
-  {
-   "id": "109d3fe6bb43",
-   "titulo": "Plano de desenvolvimento econômico, atração de novos negócios e crédito ampliam oportunidades para empresas no RS",
-   "fonte": "RS.GOV.BR - Portal de Serviços Digitais",
-   "via": "Google Notícias",
-   "data": "2026-12-08",
-   "data_br": "08/12/2026",
-   "ts": 1796733190,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0RaNE9ya3duMWxQYjhWSGh6aktwbHo2a0pfdVExRXI4SnRMY3Z1RVd6dEJSVGx3RDNTTHdGaXNBUzIxcWFQYWFVNUNTOVRIeTlqV2dMbkRCVlY1eGw2NjlsX0ladFNnd2hESlQ4czJyUmdqczdnbkwweHNVWUhLVlVxUHFPLWZfSWZLSjZGV0dHcm04ZW9aNDI0SWMwT1o3SW1PYkoyRENndE8xNnFUUUwxRXBYTHdvamlrUUlzMzFiWXB1YWl1Q1ZEbnVVbFU?oc=5",
-   "categoria": "credito"
   },
   {
    "id": "8d66c6134eb4",
@@ -662,18 +686,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "0392b885ae2a",
-   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
-   "fonte": "Banco Central do Brasil",
-   "via": "Google Notícias",
-   "data": "2026-12-04",
-   "data_br": "04/12/2026",
-   "ts": 1796371200,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jX25VTUQ0WVR0MXlqdGFnMW1RTnFjOUkzaldCNjRXVnZQRDZYb0Z2RTVZdHAzOXN0czdNdEdVYmdUaFY4MVVUMHFmNFdpeFpSeVEwT21aZUhpX0tM?oc=5",
-   "categoria": "credito"
-  },
-  {
    "id": "18e671f80132",
    "titulo": "STJ vai decidir se basta aval do consumidor para validar cartão de crédito consignado",
    "fonte": "JOTA Info",
@@ -684,18 +696,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORE1WYnV4b2NfVHFYaThyOWE5NDRrQVJtMzViRjJfY0hRX0NZa2VxdHdGWWxjbURCRUlTLTBKX1o0NU9ZOGdaTkhzczhIekdmN2h0aFI3WEhqUjNOa0ZRem1Nb0tjeUtjSXB0XzRUdnpKVHprUndWQUkxakczOU9KUS1PeE54NU1DYlgyY3YzQmtPU21jMmtacC10WTBlR1FrbHlXV2FsdFBJZ2JabGZVaVlBakF3UQ?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "37968e2ebfb6",
-   "titulo": "Crédito do Trabalhador chega a R$ 200 bilhões em empréstimos desde o lançamento",
-   "fonte": "Governo Federal",
-   "via": "Google Notícias",
-   "data": "2026-12-01",
-   "data_br": "01/12/2026",
-   "ts": 1796112000,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNanQ4OXdvY3dJNWxFTTJHZ3NUWG5CVDBtUHhidnNwTEFBcmJGYnpkbFc3N3VCc19KR3hRc1JOeVFaR0psT19HZFVweng5V1F0WWwzbEwxX2tmbzRfQ1VLTUo0OEZIRGJtcjZ2N1A1c0kzakUxVG1fSHpYazdJTFdGR2YxdW5sU2hyRkNodENYVG05NjBwYTdsaUNxdFdHQVRRZ0VTaU1MR01uZy1kam1FazZXUmI4aFFjZVZkSUpZb1NKY3VvUlRMVFBoWUpCM1I1emxySHczTjNqOHJRV0V5WUVtX3FsbmVkeElNVQ?oc=5",
-   "categoria": "credito"
   },
   {
    "id": "7824bb79fa8a",
@@ -763,7 +763,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 5
+   "itens": 3
   },
   {
    "fonte": "Google Notícias",
@@ -775,7 +775,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 47
+   "itens": 48
   },
   {
    "fonte": "Google Notícias",
@@ -791,9 +791,9 @@
   },
   {
    "fonte": "Google Notícias",
-   "url": "https://news.google.com/rss/search",
-   "ok": false,
-   "erro": "HTTPError"
+   "url": "Google Notícias RSS",
+   "ok": true,
+   "itens": 10
   },
   {
    "fonte": "Banco Central",
@@ -811,7 +811,7 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/feed/",
    "ok": true,
-   "itens": 2
+   "itens": 1
   },
   {
    "fonte": "Estadão",

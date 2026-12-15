@@ -1,6 +1,20 @@
 {
- "gerado_em": "14/12/2026 07:01",
+ "gerado_em": "15/12/2026 07:01",
  "itens": [
+  {
+   "id": "cam-2612016",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 1413/2026",
+   "titulo": "Institui a Política Nacional de Reestruturação Financeira das Famílias, com diretrizes para prevenção e tratamento do superendividamento, e dá outras providências.",
+   "autor": "Lucas Abrahao",
+   "situacao": "Aguardando Designação de Relator(a) (Recebimento, CFT)",
+   "data": "2026-03-25",
+   "ultima": "2026-12-14",
+   "tema": "credito",
+   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612016"
+  },
   {
    "id": "cam-2518124",
    "casa": "Câmara dos Deputados",
@@ -44,20 +58,6 @@
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631246"
   },
   {
-   "id": "cam-2612016",
-   "casa": "Câmara dos Deputados",
-   "tipo": "proposicao",
-   "numero": "PL 1413/2026",
-   "titulo": "Institui a Política Nacional de Reestruturação Financeira das Famílias, com diretrizes para prevenção e tratamento do superendividamento, e dá outras providências.",
-   "autor": "Lucas Abrahao",
-   "situacao": "Aguardando Encaminhamento (Aprovação do Parecer, CDC)",
-   "data": "2026-03-25",
-   "ultima": "2026-12-09",
-   "tema": "credito",
-   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612016"
-  },
-  {
    "id": "anu-99b0d649b2fb",
    "casa": "Banco Central",
    "tipo": "anuncio",
@@ -78,7 +78,7 @@
    "numero": "PL 6168/2026",
    "titulo": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento consignado contratadas por aposentados e pensionistas do Regime Geral de Previdência Social e por titulares do Benefício de Prestação Continuada, e para estabelecer…",
    "autor": "Duda Ramos",
-   "situacao": "Apresentação de Proposição",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Apresentação de Proposição, MESA)",
    "data": "2026-12-08",
    "ultima": "2026-12-08",
    "tema": "consignado",
@@ -92,7 +92,7 @@
    "numero": "PL 6167/2026",
    "titulo": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento com desconto em folha de pagamento ou remuneração e adotar medidas destinadas à redução do custo do crédito para o trabalhador.",
    "autor": "Duda Ramos",
-   "situacao": "Apresentação de Proposição",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Apresentação de Proposição, MESA)",
    "data": "2026-12-08",
    "ultima": "2026-12-08",
    "tema": "juros",
@@ -106,7 +106,7 @@
    "numero": "PL 5806/2023",
    "titulo": "Dispõe sobre medidas de proteção e prevenção contra fraudes em operações de crédito consignado envolvendo aposentados e pensionistas e dá outras providências.",
    "autor": "Alfredinho",
-   "situacao": "Pronta para Pauta (Parecer do(a) Relator(a), CDC)",
+   "situacao": "Aguardando Deliberação (Parecer do(a) Relator(a), CDC)",
    "data": "2023-11-30",
    "ultima": "2026-12-08",
    "tema": "consignado",
@@ -710,8 +710,8 @@
   },
   {
    "fonte": "Senado",
-   "ok": true,
-   "itens": 16
+   "ok": false,
+   "erro": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "fonte": "Normas BCB/CMN",

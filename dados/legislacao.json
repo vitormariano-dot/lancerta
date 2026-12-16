@@ -1,6 +1,90 @@
 {
- "gerado_em": "15/12/2026 07:09",
+ "gerado_em": "16/12/2026 07:01",
  "itens": [
+  {
+   "id": "cam-2631295",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 3015/2026",
+   "titulo": "Institui a Lei Nacional de Proteção Financeira da Pessoa Idosa, estabelece mecanismos de prevenção a fraudes financeiras, combate ao superendividamento, proteção contra assédio comercial e contratação indevida de operações de crédito, e dá outras providências.",
+   "autor": "José Medeiros",
+   "situacao": "Pronta para Pauta (Abertura de Prazo, CIDOSO)",
+   "data": "2026-06-10",
+   "ultima": "2026-12-16",
+   "tema": "credito",
+   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631295"
+  },
+  {
+   "id": "cam-369205",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 4089/2023",
+   "titulo": "Torna obrigatória a homologação em cartório de todo contrato de empréstimo consignado a ser efetuado por aposentado ou pensionista do INSS. NOVA EMENTA: Altera as Leis nºs 10.820, de 17 de dezembro de 2003, e 14.509, de 27 de dezembro de 2022, para dispor sobre a concessão de crédito consignado sem autorização do beneficiário…",
+   "autor": "Edgar Moury",
+   "situacao": "Distribuição",
+   "data": "2007-09-26",
+   "ultima": "2026-12-15",
+   "tema": "consignado",
+   "impacto": "Pode mudar regras do crédito consignado.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=369205"
+  },
+  {
+   "id": "nor-1b6c48e281e2",
+   "casa": "Banco Central / CMN",
+   "tipo": "norma",
+   "numero": "Resolução BCB nº 626",
+   "titulo": "Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio.",
+   "autor": "SECRE",
+   "situacao": "Norma publicada",
+   "data": "2026-12-15",
+   "ultima": "2026-12-15",
+   "tema": "consorcio",
+   "impacto": "Norma do Banco Central dirigida a administradoras de consórcio; pode mudar obrigações delas, sem efeito direto automático no seu contrato.",
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=626"
+  },
+  {
+   "id": "nor-5a1fe7c97eac",
+   "casa": "Banco Central / CMN",
+   "tipo": "norma",
+   "numero": "Resolução BCB nº 625",
+   "titulo": "Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.",
+   "autor": "SECRE",
+   "situacao": "Norma publicada",
+   "data": "2026-12-15",
+   "ultima": "2026-12-15",
+   "tema": "consorcio",
+   "impacto": "Norma do Banco Central dirigida a administradoras de consórcio; pode mudar obrigações delas, sem efeito direto automático no seu contrato.",
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=625"
+  },
+  {
+   "id": "nor-b0d1778fbc5a",
+   "casa": "Banco Central / CMN",
+   "tipo": "norma",
+   "numero": "Resolução BCB nº 624",
+   "titulo": "Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+   "autor": "SECRE",
+   "situacao": "Norma publicada",
+   "data": "2026-12-15",
+   "ultima": "2026-12-15",
+   "tema": "consorcio",
+   "impacto": "Pode alterar regras do sistema de consórcios (Lei 11.795/2008) ou direitos do consorciado.",
+   "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=624"
+  },
+  {
+   "id": "anu-5656dabf198a",
+   "casa": "Banco Central",
+   "tipo": "anuncio",
+   "numero": "Nota à imprensa",
+   "titulo": "BC divulga Ata da 283ª reunião do Copom",
+   "autor": "Banco Central",
+   "situacao": "Anúncio oficial",
+   "data": "2026-12-15",
+   "ultima": "2026-12-15",
+   "tema": "outros",
+   "impacto": "Relação com consórcio ou crédito a avaliar.",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21360/nota"
+  },
   {
    "id": "cam-2612016",
    "casa": "Câmara dos Deputados",
@@ -78,7 +162,7 @@
    "numero": "PL 6168/2026",
    "titulo": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento consignado contratadas por aposentados e pensionistas do Regime Geral de Previdência Social e por titulares do Benefício de Prestação Continuada, e para estabelecer…",
    "autor": "Duda Ramos",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Apresentação de Proposição, MESA)",
+   "situacao": "Aguardando Autorização do Despacho (Apresentação de Proposição, MESA)",
    "data": "2026-12-08",
    "ultima": "2026-12-08",
    "tema": "consignado",
@@ -352,20 +436,6 @@
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640670"
   },
   {
-   "id": "cam-2631295",
-   "casa": "Câmara dos Deputados",
-   "tipo": "proposicao",
-   "numero": "PL 3015/2026",
-   "titulo": "Institui a Lei Nacional de Proteção Financeira da Pessoa Idosa, estabelece mecanismos de prevenção a fraudes financeiras, combate ao superendividamento, proteção contra assédio comercial e contratação indevida de operações de crédito, e dá outras providências.",
-   "autor": "José Medeiros",
-   "situacao": "Aguardando Parecer (Encerramento de Prazo, CIDOSO)",
-   "data": "2026-06-10",
-   "ultima": "2026-11-04",
-   "tema": "credito",
-   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631295"
-  },
-  {
    "id": "cam-2497449",
    "casa": "Câmara dos Deputados",
    "tipo": "proposicao",
@@ -392,20 +462,6 @@
    "tema": "credito",
    "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598621"
-  },
-  {
-   "id": "cam-2639457",
-   "casa": "Câmara dos Deputados",
-   "tipo": "proposicao",
-   "numero": "PL 3684/2026",
-   "titulo": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para vedar a imposição de contratação de produtos ou serviços acessórios em operações de crédito consignado destinadas a aposentados e pensionistas do Regime Geral de Previdência Social e estabelecer medidas de proteção ao consumidor.",
-   "autor": "Alencar Santana, Paulo Pimenta e outros",
-   "situacao": "Aguardando Designação de Relator(a) (Notificações, MESA)",
-   "data": "2026-07-14",
-   "ultima": "2026-09-15",
-   "tema": "consignado",
-   "impacto": "Pode mudar regras do crédito consignado.",
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639457"
   },
   {
    "id": "sen-160926",
@@ -716,12 +772,12 @@
   {
    "fonte": "Normas BCB/CMN",
    "ok": true,
-   "itens": 6
+   "itens": 9
   },
   {
    "fonte": "Anúncios BCB",
    "ok": true,
-   "itens": 1
+   "itens": 2
   }
  ],
  "nota": "Dados públicos da Câmara, do Senado e do Banco Central. O \"impacto possível\" é uma leitura nossa, não uma previsão de aprovação."

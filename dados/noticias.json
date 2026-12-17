@@ -1,6 +1,186 @@
 {
- "gerado_em": "16/12/2026 07:01",
+ "gerado_em": "17/12/2026 06:57",
  "itens": [
+  {
+   "id": "202640509c8c",
+   "titulo": "Quanto custa financiar o carro mais barato do Brasil com a Selic a 13,75%",
+   "fonte": "Exame",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797494672,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGtYd2ZvNElUQ3pkYmowYk5nOWZ6TEFhZmlCOTRqWkhTVHozN2NzQ1Zfb3RfeFdadnR5N2piS2VvNlVuclg1MW1ZVm4yTFNacjAxUFUtVi1XcVNxNEZOemZoUW00UG9qX3E4TWZUVlo2ek5WbWdYQi02TmpuYzQyWGVRU1pldkpYMFFicTQ3MjdkcFBTQVFnQXdIQU5GdHlSYnJiNlA5Zy16dXo2amN3bG5OVQ?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "beb1d9811838",
+   "titulo": "Grupo 3RN Expande Negócios E Leva Tecnologia Ao Mercado De Crédito Consignado",
+   "fonte": "Forbes Brasil",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797494400,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTU4SUtvLU9aWUl2UU81YnRIZG1XSy1uYVQ4RVBidUJ6blU2NUxwUFZlNVFaOGk1LXRSc1NhVUplTjJsb0s1Z2RLX1pYWHAxRVIzVWZSLUhGZWJMbUFNWkFLSzhaS0QxYTZnWE8zMlc4V2FaeFNLclFJY2Vram1nbWhlUGpsMFdKTFFjYlFxbnhNZUVkRnVQM0VFTnk1VGVfM09QRHJ6TFFreTVmRnh3VXI5UUNlcjlEaTNybGlR?oc=5",
+   "categoria": "consignado"
+  },
+  {
+   "id": "24cc64c4f450",
+   "titulo": "Consumidores pagarão R$47,8 bilhões em subsídios na conta de energia elétrica em 2027; entenda",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797476400,
+   "trecho": "O orçamento da Conta de Desenvolvimento Energético (CDE) para 2027 prevê que os consumidores paguem R$ 47,8 bilhões em subsídios ao setor elétrico. 🔎A CDE é um dos principais…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
+   "categoria": "financas"
+  },
+  {
+   "id": "f32f3f2f9e3a",
+   "titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797471101,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-faz-consumidor-pagar-por-energia-de-baterias-e-encarece-conta-de-luz/",
+   "categoria": "financas"
+  },
+  {
+   "id": "f11fbac67d95",
+   "titulo": "Governo de SP chega a R$ 70 bi em dívidas renegociadas",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797469140,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/coluna-da-broad/governo-de-sp-chega-a-r-70-bi-em-dividas-renegociadas/",
+   "categoria": "credito"
+  },
+  {
+   "id": "b26f6b42ac3a",
+   "titulo": "Grupo é denunciado por dar golpe com falsas cartas de consórcio contempladas em Boa Vista",
+   "fonte": "G1",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797461404,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcEJhd0lNYjUtc19FTnliSGJ2Rnh4THNpc0xjUTBPdXU4bWh2MGtlSU4wU3RLSzY1QWNZUW9iWnZNWFQyU2lxeW9qeTAzYkdGVWk0NjdlMmVBTlBKNll0aFJmeGdDZHhWWmRIU0RYZktOY0RRSjM0aEZmYnZJMHJHQXVFR1dFVFM5VGN6X1pNVkNGaHYzalUtcVFKV0ZEUzhTQk9nX2UwOExra0JnWGtIOHUwTWlwWWdxaGMzMGpfdGl3ekNHSWFyU3BTbjRzS203ZmVacjdiVnN5aEEzdGFF0gHuAUFVX3lxTE5temxxUVBwLW1MZ1JDbXJYRTktNXdpTmVhZTFWQlppLU01QUxoSGxXRTUxcHA5b09LLVFpSHBTN0k3QkQzR3JZZmVRQ2xaRmE0akZsVnFNMmNGYjFJaF9pbE1wN0xaZ1hITUY5NUN1X01tSFpiRjloXzlycklILXFmSXJhRU14MGFPMWI2ZjhicnhaSHAzNDFBMS1pY05ubjNBNHpuLVd3NzJtN291QlJxcExhbjRDRTA4OG5SSGh6NFNHQXdOQ1MtcnlJMlFBbS1FNWZhbEJMbzZrTWxyWHU3clAzRHFYdFRHZGNnRUE?oc=5",
+   "categoria": "consorcio"
+  },
+  {
+   "id": "d4051587a45d",
+   "titulo": "O grau de investimento para os títulos de dívida do Brasil é o alvo de Trabuco",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797459616,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/celso-ming/o-grau-de-investimento-para-os-titulos-de-divida-do-brasil-e-o-alvo-de-trabuco/",
+   "categoria": "credito"
+  },
+  {
+   "id": "07284e869e38",
+   "titulo": "Educação financeira nas escolas",
+   "fonte": "FOLHAMAX",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797448800,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZV1JLQXRkOHZkMkJxMFAwQms3YzhOeVh6Q3E2eG0wVFl5aU9QWkJEMXpQazlwOFowSnhtZlZKWFlObldRY1lIRm1jaDRkdDdwV2JRelNyVzdYODBiRzVZdm5CbUV6X2pCNXRkX2hHRTlCcThfY045MF9pOA?oc=5",
+   "categoria": "financas"
+  },
+  {
+   "id": "67d718d4ec9e",
+   "titulo": "Endividamento e dificuldade de crédito lideram riscos para empresas em 2027, alertam conselheiros",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797446737,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/governanca/endividamento-credito-riscos-empresas-2027-conselheiros/",
+   "categoria": "credito"
+  },
+  {
+   "id": "025405fc86cf",
+   "titulo": "Projetos pedagógicos transformam arte e educação financeira em ações de solidariedade em Vilhena",
+   "fonte": "ro.gov.br",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797443390,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1BmT1BwbXBWMHNJUTNRaGk0UkJFa1F4YmpMRUR6TW1Va0JGaG9pUGs3TkZ3dUM1cjVXS1dvUjlRNlpqUllNY1JzdDJndGhJWkJNY3FXTHAtUUNTbTFpanhtN2UxLXlGcXgzaHRXdmhNXzhLREZXTnBzeDBJNk1zTUdUMGdDWWhwZkJ5MGMwLXY1blJDUmhQSTZQMWRoRHFGUzVoNG91ZXF1cFM0Tlg0aXVXYTJ0ZFZyTWYyd0M0akdzQQ?oc=5",
+   "categoria": "financas"
+  },
+  {
+   "id": "9b0639ff5374",
+   "titulo": "Selic e IPCA no mesmo ETF: como funciona o CDIB11",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797442120,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xMjUzYVZ3N0ZaZEdvUG5UbDRlbFRNNXJINGN4WkdTU05KNnJpVkpBM1pPQjYtbEdaRDlVMHVoc044cXlzUnhtRDRja1EweDJ4N2MtRG1oS2szTFUyMWZvb3dzaDVXandWYl94NTM3cDJtSi1NQi1sWDlSNVDSAYIBQVVfeXFMT2JMMVV0QTMxMXdydXlycGRxMWhDYWp1VWFYSnk4SHFpSVVubE1wWng5MC0tZzVNOWJIMFVJUXVJSTVta2lPWFRpSjd0WU5hN25CV200dWE4M2poSm94NXJPX3ZNM1N2M1g3c200Z0NfbGxZSHBnaGdwNFFwZTFkYWpUQQ?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "1407d4a769bf",
+   "titulo": "Santander muda de lado e vê na XP uma oportunidade antes da queda da Selic",
+   "fonte": "Estadão",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797436342,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUnQ3YTFNMDRsNWhhcXNfcXE2SUJUSjZSWFNISktsRXNTOG12VnR4S21SbWhOSzRxY3ZSTGg4NVBUU2ZaSWg4OW1sbENhWWJlSU43YXo3bUVoUXhzZkNfNHBScUxibXRZLVpVdHpZeFV1VGJ1V2lOcHlRdmJPeWVaaS1KaHlHaHJkM0pDTEw4dVpSWTJBMlhxalVleGlMUlZGQ1h4MEN1U09aa3BaaVJrNFpocHlCWXVzRTVGblFMTjFPb0NLTkdIMVJYRTM5Qndyd3c?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "5045c42a4aab",
+   "titulo": "Governo do Ceará lança Portal Impacta Territórios e amplia acesso ao crédito para negócios de impacto",
+   "fonte": "Governo do Estado do Ceará",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797431403,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOUpfWE9zZTlyQmNvOGFtYV9idGRPMWlHS091aEhudGZoOUtoX1dMMmNZVzNsMHB0WDV3S193d0ZDRWJ6bFFFdDBBcXYtOW5WVnF5alBFXzh5eVB5TUtyWThUX1R0dUVROTZnZDNkT2pUSkJoS3hxSU5xeWU4bjFfZE5Va0tnNFJTQTMyUUtsdzJZdFM4Rl9kUHJQUlltZ3FJcWFBRDRlVmFpaHhNU3dwSGs4LUJWYW40dnpWa0pvX3ltMkYwd1J0eXpNUGZMb2Rx?oc=5",
+   "categoria": "credito"
+  },
+  {
+   "id": "3ad26843386a",
+   "titulo": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797427135,
+   "trecho": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A…",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+   "categoria": "financas"
+  },
+  {
+   "id": "07ba5eff38d9",
+   "titulo": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797422400,
+   "trecho": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml",
+   "categoria": "financas"
+  },
   {
    "id": "9f7adeebea1f",
    "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
@@ -110,18 +290,6 @@
    "categoria": "financas"
   },
   {
-   "id": "48e5f23991d4",
-   "titulo": "CSN, de Steinbruch, tenta superar endividamento bilionário com venda de ativos e nova gestão",
-   "fonte": "Estadão",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797368400,
-   "trecho": "",
-   "link": "https://www.estadao.com.br/economia/csn-steinbruch-endividamento-bilionario-ativos-gestao/",
-   "categoria": "credito"
-  },
-  {
    "id": "0677d6fb99bb",
    "titulo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom",
    "fonte": "Poder360",
@@ -192,18 +360,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWG5CcUVwQmpUbU5SZVpoVG5TMmNiU05RalJCNFdVNGRQNTNqUVROVVEwVi04OW1jT20tN2hKYUxsWDV3Q2F1RUJpWkM4bUF2ODRoVDJxVXpyVV9GUlpkM2wtU2Y5cnFDVUUyajdLYVowZjFnTHg4YU5iR2RFSVdSTmJILWtSWi0tcXBvOVp5ODFxX2lmZkpaWlBzMmNtbUl0ZW9DS2t0bW5Na2ZRQnk0WXRmX0NlVjk2T3NjLTZnY2xyYUZBZkROSVFORlowY1ZwMmNjblVwM3d6allXcVotTHlR?oc=5",
    "categoria": "juros"
-  },
-  {
-   "id": "43f31e7c32d7",
-   "titulo": "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-   "fonte": "Estadão",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797350220,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5",
-   "categoria": "financas"
   },
   {
    "id": "b2e420f5a8e8",
@@ -278,18 +434,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "642e773791db",
-   "titulo": "Juros futuros sobem após ata do Copom reforçar expectativa de Selic alta por mais tempo",
-   "fonte": "VEJA",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797340039,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTXRvVXljWWRXWVNNUW5BaHFDNWhZZFNDZk40ZzVHTmlvVEFwZFJkaDVqWGdCdEl3VWtlVUlwSVNBaU0zU0NZV0E5WmliczdCNDFvelZyY21KLXMtanNSdGw4R1Rock1SSlVYN1ZiVUFPWnRwWVAtR05zak1ydkgtX0EtOGMxSU5FMzlLQm1Ya1hPTGNqZlNGc2VhOEk3Ri1UaFRvRWZGbXowVC1ZQmx2Qkd4SldxYVRvWUxvdFVDYzJnMFRjSDQ5MXBPcWhkTUpuQzIxelUtRQ?oc=5",
-   "categoria": "juros"
-  },
-  {
    "id": "a6f7f4bb9916",
    "titulo": "Fui demitido e tenho consignado CLT: o banco pode ficar com minha rescisão?",
    "fonte": "Exame",
@@ -302,28 +446,16 @@
    "categoria": "consignado"
   },
   {
-   "id": "f36bd9aa4f6e",
-   "titulo": "Dólar fica perto da estabilidade a R$ 5,775 após ata do Copom",
-   "fonte": "ISTOÉ DINHEIRO",
+   "id": "bd318db80eca",
+   "titulo": "Vencedores das Olimpíadas de Educação Financeira serão premiados nessa quarta na UFCG",
+   "fonte": "www.gov.br",
    "via": "Google Notícias",
    "data": "2026-12-15",
    "data_br": "15/12/2026",
-   "ts": 1797339629,
+   "ts": 1797338160,
    "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XdG94V1k2Q3FaakRMZmYyUzNfanlQU1A2QlFDemNHeURxem9WM3JsYjRKSXpaNGNNRmxpWUlENlNJVTY0R3dmZG5yYWh2SzlaT3h2cmJjYlNMOG42VFppTDFpdUgyZEMtNXd1aGhzMlY5VzlJdUo0?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "00accb93d593",
-   "titulo": "Ata do Copom: O que realmente importa para os investidores",
-   "fonte": "Valor Investe",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797338511,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOanJ5T0d5Q0pIYkFOa3hlS29HdHltelN3Mm5qZ2pNT3I3SzBFRzFkdzNoU1BtNms1UjRZMVlJVmRBeTZsaHNKNkp1VTF1RHBUc3hQRkZVUE9HbkxSZTFFall3cEE2d0EwZ1ZscGxac2RMLW5qdEt5ZDg2SlJma04yZjR2WVE4dzN5dFpCOFhiSk9KZ2EtaFZET01rN0hfQ2FMVDRVcnE2Njl6NEl3dTRrWTdjbDFGXzhOWEhIT2JxR3FBR29SYTJZb3pRdXBVcDc1Uk130gHiAUFVX3lxTFBoQk9ocjVCa0M3Y016dm04cFNnX1BILTlTNVBZVWRfOEZrdFp5T3NrN0hLNG1pYkdRaW9UMXNWVFRXcWt0LXBxaTBTMmx4Q0dDU1FwbUwwZS00MElUNUd2bF9tTHl4T0FNekRlR0duZGt4QjVhM1Rmd2RTN2VSTGowamN1T08yeVljQWtraWNTdW5lSG9aQzBGWE8xNW1venVCTXdMS0VIV1BDMFZoZEVLZG9WNVNlREtXd3B5aTRBRkF3amVsSFVkUDlNSTRNeFE4MFFPb1RSUldwenJrTXFLRWc?oc=5",
-   "categoria": "juros"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM0ljbmc5TVVRVU5pcElHRDhIeW4zZ2kzeWQ3cXYzMXJ0MzBmRUpjYnFxWFdGUWQwekplXzFOa3k1YnpaWlQtOE4xdHBRYXZWbFhHQXViZUNtdkpQcjBXd3ZSWURFNlk4YWxJd3dKZjVXOUdFZmVNUXZfM00xWHhPS0p0TVlKM0pFdl90TzRrdE5fMkh3cnNMR1dKazZxWlVOaVpKUDdOVmdwdS1xanhMMmdJTGYyMGVnYzdnVkYtS0stZFgxUjVlYWU5OU5IX1ZVVG5lTUl6ampKMEw0cUZVeQ?oc=5",
+   "categoria": "financas"
   },
   {
    "id": "b34ceb46aa5b",
@@ -359,18 +491,6 @@
    "ts": 1797325200,
    "trecho": "(Foto: Valter Campanato/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/05/compras_natal_dsc_0295.jpg?fit=1170%2C700&quality=70&strip=all\"…",
    "link": "https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/",
-   "categoria": "financas"
-  },
-  {
-   "id": "ab1ffa50eff6",
-   "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-   "fonte": "Agência Brasil",
-   "via": "",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797288240,
-   "trecho": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
    "categoria": "financas"
   },
   {
@@ -422,18 +542,6 @@
    "categoria": "credito"
   },
   {
-   "id": "1660f12cbe51",
-   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-   "fonte": "Agência Brasil",
-   "via": "Google Notícias",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797260700,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
-   "categoria": "financas"
-  },
-  {
    "id": "41fb0821ae0a",
    "titulo": "BMP perde habilitação para oferecer consignado após ser liquidado pelo BC",
    "fonte": "UOL Notícias",
@@ -456,42 +564,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSllrZml2UzBQM2N4cW1qMm5nZ0FCRy12ZlNiNFVFandZTEZQY18yRGQ2a3NyM1lNT2UyU0FIenpzbjRaeTFYbnd1NDh3Wmo4cEk3ZDgwSm5WRzZVbnpIN1MtQW1qYm1sd1otSnNzU193OU9PQnk3akFMX2xsZlpoQk9RbHV5SG9lM2QyTw?oc=5",
    "categoria": "consorcio"
-  },
-  {
-   "id": "aa7e03708eb2",
-   "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797250089,
-   "trecho": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com…",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
-   "categoria": "financas"
-  },
-  {
-   "id": "98651d66ad1b",
-   "titulo": "Analistas elevam projeção de inflação em 2026; estimativa de crescimento do PIB se mantém",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797250043,
-   "trecho": "Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026. As informações fazem parte do \"Boletim Focus\", divulgado nesta segunda-feira (14) pelo Banco…",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml",
-   "categoria": "financas"
-  },
-  {
-   "id": "b063a7126274",
-   "titulo": "Ibovespa fecha no menor nível desde janeiro, pressionado pela Vale; dólar sobe e vai a R$ 5,77",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797249609,
-   "trecho": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de…",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
-   "categoria": "financas"
   },
   {
    "id": "4981159756f5",
@@ -518,18 +590,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "404bbbc64500",
-   "titulo": "Gastos de fim de ano: como usar o 13º sem apertar janeiro",
-   "fonte": "Folha Vitória",
-   "via": "Google Notícias",
-   "data": "2026-12-13",
-   "data_br": "13/12/2026",
-   "ts": 1797170400,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlZ3MzVkNE44dW5mTzl3V21FRTRIMTFhQ2dHZVJ4eDdrVXVNUkVoeXVOUWRlVTgxSENObEEydS1FMFNoMU5EUTFvdVJHejU2dnU5cklHU0tzYXl6Rk9iY2JTdlVxZmxJTVR3S2t2VTRQQVNkbGVYbDRsbkw5OTJZR3JiVFNtWl9nM0VUWkFjb3E0ZHcyNFV1TGctc2EzcGdWbE5xVWxNY0dJYk1yS1NFUG9WbzVybUZ6?oc=5",
-   "categoria": "financas"
-  },
-  {
    "id": "b4c0048463d2",
    "titulo": "Projeto prevê teto de 1% ao mês no consignado de aposentados",
    "fonte": "Let's Money",
@@ -540,18 +600,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2lWTjJKM3lwaUVoLTlVeHdQUTdoR0VoaVBtYjZKb0F0SUlqeTJaRkg4bmFZbk1wb3VvRUFUUk5Za1NGZ0Nlb19NNGpZV1NLU3lOYXRTbjdGSFB0eURqeGZvbFg2Q1RrUFNiXzkxVkRSN3dOR0FCUUw2WW5MRVR2ZU5PZVYtdnc3eHMzT3hHMA?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "038a87645c26",
-   "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1797033784,
-   "trecho": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo Já era madrugada quando os deputados aprovaram o texto do projeto de lei para aumentar a arrecadação…",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-   "categoria": "credito"
   },
   {
    "id": "cc733843aa37",
@@ -650,42 +698,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "65ffa77e6fe1",
-   "titulo": "Ministério do Turismo firma parceria para ampliar financiamentos ao setor em todo o Brasil",
-   "fonte": "Governo Federal",
-   "via": "Google Notícias",
-   "data": "2026-12-10",
-   "data_br": "10/12/2026",
-   "ts": 1796913060,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa2RlWUtfVDNZMVN0VnpJdDVvYlRVeWYyS1ZsdTRQQnI2Q3lJWFFHQnVvYkh4NnVmdHdIbjJqckVZYVRBX20tRzlBXzFqSkJEdW1CUHBSWnc0Y2hUSnhfeUNncU14ZGFYekZ0X3RzelFNeTFoMTNyQXAwcTlqcVpraFhxUDZPN0xzN3p5RHhCR3l6NnZwWU16bjZjMnJEUHIyM25DcWNQNjBwcnN3cUZoSVp0eHpiTU5kRUtoVVpBZktibmJtSkZfMGx2QjJjN0o2ZEVQYjJ6MTA?oc=5",
-   "categoria": "credito"
-  },
-  {
-   "id": "6e9d49146b98",
-   "titulo": "Aprovado crédito suplementar de R$ 140 milhões para pagamento de aposentados e pensionistas da Saúde",
-   "fonte": "Câmara Legislativa do Distrito Federal - CLDF",
-   "via": "Google Notícias",
-   "data": "2026-12-09",
-   "data_br": "09/12/2026",
-   "ts": 1796850960,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUJMVUpzS2lJRVYxa0c5UVhBX0tmYmJSLW9hT0RjcllPblhlV0JWRElMSUFUNDFBR0Vvek40QnVNNDJydFdYTWpCbkhOZWdEOTNQM2RLdFpPbjhUMkJKMlVvTk9ZdzU0b0otdXNfM0lXSkRKT0FUZnZMdVhTYVhxMnI2emZHaDlPWFBWNDRfdnFYTk44aFJxS2ZuOGpCZHp1bHpLNTBZSjN3cV9DSEd1OExha3NnYkRTVjFpUXV4OVA1SGY3?oc=5",
-   "categoria": "credito"
-  },
-  {
-   "id": "3f7b0ebb95a5",
-   "titulo": "Agência de Comunicação - Consignado digital avança entre trabalhadores CLT e muda a forma de pedir empréstimo",
-   "fonte": "Estadão Blue Studio",
-   "via": "Google Notícias",
-   "data": "2026-12-09",
-   "data_br": "09/12/2026",
-   "ts": 1796846105,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUkZYSWQ1c1diNVZxaFZwaVpJSHBIaW8xNTJDV0pLY2tHa2lpd0p0eldzRW16R3JKM0ZfU3g3SDhSLTBRSS1CRmM3ZGN6OGpHWko3cXViQ3F0VlVsYmQ4NU9IcGxIUm40WHd1aVhBZjh2UFVSbzUwcHR5cEtRZE8zY3JyV1dsR0p4MDVpanhmc3B6eWtWWjM1azlIR1MxdWFnXzJULTIxdTNPbWI0cW90SVJLbWN1emVDNEtic2JKNGZfcFl5aDA2VUNnNXdNX2RwOE9adk1jMXNzTnNBVThjWnpfVFFTdlc4TGd3TQ?oc=5",
-   "categoria": "consignado"
-  },
-  {
    "id": "7824bb79fa8a",
    "titulo": "Consórcio movimenta R$ 454 bilhões em 9 meses, e PAN mira quem quer planejar carro, casa e reforma",
    "fonte": "Exame",
@@ -749,9 +761,9 @@
  "fontes": [
   {
    "fonte": "Google Notícias",
-   "url": "https://news.google.com/rss/search",
-   "ok": false,
-   "erro": "HTTPError"
+   "url": "Google Notícias RSS",
+   "ok": true,
+   "itens": 1
   },
   {
    "fonte": "Google Notícias",
@@ -763,37 +775,37 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 56
+   "itens": 60
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 22
+   "itens": 19
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 21
+   "itens": 20
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 10
+   "itens": 9
   },
   {
    "fonte": "Banco Central",
    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/notasImprensa",
    "ok": true,
-   "itens": 2
+   "itens": 1
   },
   {
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "ok": true,
-   "itens": 1
+   "itens": 0
   },
   {
    "fonte": "InfoMoney",
@@ -805,13 +817,13 @@
    "fonte": "Estadão",
    "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
    "ok": true,
-   "itens": 2
+   "itens": 4
   },
   {
    "fonte": "g1 Economia",
    "url": "https://g1.globo.com/rss/g1/economia/",
    "ok": true,
-   "itens": 10
+   "itens": 8
   },
   {
    "fonte": "Agência Gov",

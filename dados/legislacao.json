@@ -1,6 +1,34 @@
 {
- "gerado_em": "16/12/2026 07:01",
+ "gerado_em": "17/12/2026 06:57",
  "itens": [
+  {
+   "id": "cam-2659994",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 5974/2026",
+   "titulo": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para instituir o Quadro Padrão do Custo do Crédito, de apresentação obrigatória nas ofertas, simulações, propostas e contratos de crédito ao consumidor.",
+   "autor": "Cabo Gilberto Silva",
+   "situacao": "Distribuição",
+   "data": "2026-11-25",
+   "ultima": "2026-12-16",
+   "tema": "credito",
+   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659994"
+  },
+  {
+   "id": "cam-2660008",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 5976/2026",
+   "titulo": "Institui a Lei Dívida Transparente e Recomeço Financeiro e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para assegurar a transparência na composição e na cessão de créditos, estabelecer a oferta obrigatória de renegociação de dívidas inadimplidas, vedar a cobrança e a comercialização de…",
+   "autor": "Marcos Tavares",
+   "situacao": "Distribuição",
+   "data": "2026-11-25",
+   "ultima": "2026-12-16",
+   "tema": "credito",
+   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660008"
+  },
   {
    "id": "cam-2631295",
    "casa": "Câmara dos Deputados",
@@ -190,7 +218,7 @@
    "numero": "PL 5806/2023",
    "titulo": "Dispõe sobre medidas de proteção e prevenção contra fraudes em operações de crédito consignado envolvendo aposentados e pensionistas e dá outras providências.",
    "autor": "Alfredinho",
-   "situacao": "Aguardando Deliberação (Parecer do(a) Relator(a), CDC)",
+   "situacao": "Pronta para Pauta (Parecer do(a) Relator(a), CDC)",
    "data": "2023-11-30",
    "ultima": "2026-12-08",
    "tema": "consignado",
@@ -322,34 +350,6 @@
    "tema": "consorcio",
    "impacto": "Pode alterar regras do sistema de consórcios (Lei 11.795/2008) ou direitos do consorciado.",
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643117"
-  },
-  {
-   "id": "cam-2659994",
-   "casa": "Câmara dos Deputados",
-   "tipo": "proposicao",
-   "numero": "PL 5974/2026",
-   "titulo": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para instituir o Quadro Padrão do Custo do Crédito, de apresentação obrigatória nas ofertas, simulações, propostas e contratos de crédito ao consumidor.",
-   "autor": "Cabo Gilberto Silva",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela) (Apresentação de Proposição, MESA)",
-   "data": "2026-11-25",
-   "ultima": "2026-11-25",
-   "tema": "credito",
-   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659994"
-  },
-  {
-   "id": "cam-2660008",
-   "casa": "Câmara dos Deputados",
-   "tipo": "proposicao",
-   "numero": "PL 5976/2026",
-   "titulo": "Institui a Lei Dívida Transparente e Recomeço Financeiro e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para assegurar a transparência na composição e na cessão de créditos, estabelecer a oferta obrigatória de renegociação de dívidas inadimplidas, vedar a cobrança e a comercialização de…",
-   "autor": "Marcos Tavares",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela) (Apresentação de Proposição, MESA)",
-   "data": "2026-11-25",
-   "ultima": "2026-11-25",
-   "tema": "credito",
-   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660008"
   },
   {
    "id": "nor-f0bf5638eed3",

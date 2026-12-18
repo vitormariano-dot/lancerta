@@ -1,6 +1,330 @@
 {
- "gerado_em": "17/12/2026 06:57",
+ "gerado_em": "18/12/2026 06:53",
  "itens": [
+  {
+   "id": "4e4583ec0154",
+   "titulo": "Suzano reduz investimento para R$10 bi em 2027",
+   "fonte": "InfoMoney",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797587566,
+   "trecho": "A companhia afirmou que a projeção de investimento para 2027 se baseia em ‌um câmbio médio ​de R$5,45 por dólar The post Suzano reduz investimento para R$10 bi em 2027 appeared…",
+   "link": "https://www.infomoney.com.br/mercados/suzano-reduz-investimento-para-r10-bi-em-2027/",
+   "categoria": "financas"
+  },
+  {
+   "id": "7caad2439102",
+   "titulo": "Brasil fecha o ano com recorde de 15,3 mil empresas em recuperação e falência e R$ 250 bi em dívidas",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797582600,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/negocios/brasil-recorde-empresas-recuperacao-falencia/",
+   "categoria": "credito"
+  },
+  {
+   "id": "9ac1b448936f",
+   "titulo": "Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação",
+   "fonte": "InfoMoney",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797580800,
+   "trecho": "Com juros altos e inadimplência em alta, analistas cortam projeções, e lucro dos grandes bancos deve crescer só 4% em 2027; alta da CSLL é risco adicional The post Bancos em 2027…",
+   "link": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/",
+   "categoria": "financas"
+  },
+  {
+   "id": "acc89051eb94",
+   "titulo": "Análise: BC constata que a credibilidade vale mais do que Selic",
+   "fonte": "CNN Brasil",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797577852,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUtCd0p5Q2xULVVKclgtaHJlMllsNlJnT0xpZi1RLXctTGhPRTg0NG9NbVJtSDMwZXJad1g5bk0tYThOMUU2ZkVxNC1xcENDZF82dUduV0tlTkc0V2o1N3YwaThrWmJUQmpxbGpzTjBkaGUtMThVYUdIdGRKZ09peGlIa09jbWxZOVQ5RUNtUTE5dmJ5dktKVzE3c0djTmhqbjdPSzYteUtjRWw3NzRic2RSMFNSMXp2QU1maXRhMDlrSHlxaWFtMlhGQWNONGtTVGFaTlljRQ?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "9c4eef006883",
+   "titulo": "Estudantes premiados na Olimpíada de Educação Financeira",
+   "fonte": "G1",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797563100,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQVWFuVVFlZlFQUy05T2VJdFE3aEd5Y0hLcFlJSGx6N20ybmFjNG42TDFFNmpaMHdtbWt0U1pTdzdBMkVxUXlhaVdxcjNPYkxEVWF0b21HM0IycUtpUEVmOGFrMU1EZHJEWEd0bkQ2R3RqVURRZmZGczctNVd6d2Jfb3I1ZzU1SFZVY0R0bVVsT2M4d3RlUTFtV0hHQkx6Z3RMcDljRjg3Y0dlUl9zTVVOdUxHX2NKY1l6bGVwNEwzWlBQdnRMMlJIQl9mRDlmVldGd1h0V0xtci02WW5rbXVBQTBQcnlTdm1kVGRTLWlWM1psbHl6NEdfZ01yUFZiQlh1S1RVLV9fRVVzMmllZ0xXSlVBTW8xZHZ2OHNvWDk0QUJFdjJLN2FpUHNyQ29WZmVrZW1RZTQtSXhNZHNjYm1lNGR5TnJ4SDZmWGfSAdgCQVVfeXFMTnVnUlB0eF9kZ3JTMFI4S3N4UzR0N2cwN1JYY1YwWGxXQUVBdVk5YUx0d203amdKbVlNSkxhN0NoNjVDMzhGNjBTQmJVaHhTaWpZZFN1alFHVWxyeWo4WWpzXzgyb2cxdXRGU1A1SjRNSlFrU3l5Ukl6UEV0elMza3JVbVBRRzY5MC1ia2oyWWg1VmFBTUxvNEl5NXRKcGc3NGl3Q2JpdWRpX01fb3poVllGNFVwNThyeWw5dUxVMWRDbHVoQUhwOGdnTEtoRWlKMHFzcUZHMktrQ1FZa251M3A5aGJqS3pMOWNhTG1mc3ZndjZaaGZTeHFqNGc5cldBcFhSaXlhelVGcHdiYmxYb3EzS0FFQ1hnUUgtbVJHUlkwekJoaFJWdlE3Qk5Lb3BzOUI2eTY2cjRWQ0hyUFhVUFdGYnM2Vm5Pc1J6WG9BOEZPSy1mVElMUUw?oc=5",
+   "categoria": "financas"
+  },
+  {
+   "id": "25ae5b8fff1a",
+   "titulo": "13º salário: prazo para pagamento da 2ª parcela termina hoje; calculadora mostra o valor a receber",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797562800,
+   "trecho": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com…",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
+   "categoria": "financas"
+  },
+  {
+   "id": "c82e089d7a55",
+   "titulo": "Recebeu o 13º salário? Veja como organizar as dívidas e as despesas de início de ano",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797562800,
+   "trecho": "Empresas têm até esta sexta-feira (18) para pagar a segunda parcela do 13º salário Os trabalhadores que recebem o 13º salário em duas parcelas devem receber a segunda até esta…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/recebeu-o-13o-salario-veja-como-organizar-as-dividas-e-as-despesas-de-inicio-de-ano.ghtml",
+   "categoria": "credito"
+  },
+  {
+   "id": "7df06adf1b33",
+   "titulo": "Vídeo: Educação financeira chega a estudantes de 13 escolas municipais de Cabedelo | Vídeos JPB2",
+   "fonte": "G1",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797549018,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlptY29MaXFrcXdvTmxfQmE0cFdSNHVEUF9qV0lzR0VtTXRoSGVXdUJyUTlDX045bTlvWHN4VTFaQnZ1b09uQlZwaVNKT2xxSzlvaTJMY3BWOGlJaE1SS29sd2FoWkkxZUViWmNfT1ZHNDNaUmFHT2NscF9zc0VXSjhqMGp3WW5zemZFMU1SZ1d4NjZVeVFlSnFnd3VYWWZVTWdsRnJvNzEybGtkYVdkMDlqLUFKaHdCbmM1eUpmakhnWnN1SjMwLVpaQ0JzOVZtU09ydmFsUQ?oc=5",
+   "categoria": "financas"
+  },
+  {
+   "id": "abab54fe8c40",
+   "titulo": "Com PIB raquítico, Lula terá mais dificuldade para conter a dívida pública",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797548812,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/celso-ming/com-pib-raquitico-lula-tera-mais-dificuldade-para-conter-a-divida-publica/",
+   "categoria": "credito"
+  },
+  {
+   "id": "6cc7b4c4c2c2",
+   "titulo": "Novo ciclo do MCMV terá reajuste dos valores dos imóveis para faixas 1 e 2 e juros diferenciados nas faixas 3 e 4",
+   "fonte": "www.gov.br",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797543244,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13WTloWFVpUmpleEJpZmlYbmZrV21ZcWRUQzR4M0VqdWsyWkhRMy1rNU1rWnZvRXNXby1Ha3RUbUQ5X2s2RjBQNV83RGFDTnlqOTVBb3VrM0oyZy1ISXI1TEZHOWx2YnpLQzZCWFJTeGszdVM3eFBsbjF3cUI?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "fbefcb1541bb",
+   "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+   "fonte": "Agência Brasil",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797541860,
+   "trecho": "O Conselho Curador do Fundo de Garantia por Tempo de Serviço (FGTS) aprovou nesta quinta-feira (17) o aumento dos limites de financiamento imobiliário do Minha Casa, Minha Vida…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+   "categoria": "juros"
+  },
+  {
+   "id": "710a46439759",
+   "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797540085,
+   "trecho": "Casas do programa habitacional Minha Casa, Minha Vida, do governo federal Semuc/Divulgação O Conselho Curador do FGTS aprovou nesta quinta-feira (17) a redução dos juros de…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
+   "categoria": "juros"
+  },
+  {
+   "id": "1f7dfef72321",
+   "titulo": "Conselho Curador do FGTS aprova redução de juros e ampliação dos limites de financiamento do Minha Casa, Minha Vida — Ministério do Trabalho e Emprego",
+   "fonte": "Governo Federal",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797537300,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTEZvRU1DNnJxWXp0Q1MyTzVsVGQ5YnhMamxhM01oVmNSdHhsdEdubWc4WjBZeThiS2xFYUdtbjNEZzhELV9RbHQwcmtRWC1qcWRpbHRRTENtS0R4MktNMW9ZNjFsc1RxaV9HMlBKR1R1dzYwMk1JLXdESGtjOVprX1gtd0lkZzlhV1RKZ2J6b0JlSGNKUWhpbFl1cXFRWDFtRW9qTnZtWHM3cXpkakdoY2l6YmY0NkFuX3pGVHVEZTQ4NTYtYmVfN0pteVJ2V2hHdGRVaU9GRHNrM1JZZ2tqeG5DMWJaM2swZmJQZlhNMkQ5eW42eE50WWtsWWI1QWh6Z3pWdWFrcXlKSExRcDRRMGNGT01yQV9BbHhHRQ?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "9e337ef930f7",
+   "titulo": "Câmbio e la Niña são riscos para Copom, diz Paulo Picchetti",
+   "fonte": "UOL Economia",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797524520,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXR4a25LZG4yZFU1SERiOG1BN2tpRy1VYVNBSHg4MEhWem1kMlRsUjEzSUx4WkozUXdnVWlDcGVPSWxQdjN4Sk5OcVZSRnh3T2VRQ2piMUJ1bFRQRlUtblVQMy1nVTFWaFgtWUhuVDN6Z25IbTVmdFZlTDlYYUkxVUxJXzVabTV3WVBZNVZvVmljckNSOTVzUXlKaHFBd2xnRVY0YzR4cWxXdVdkTmNyY3dSMUVoVHYyMkFzLU5uMzd0aDhYVlE?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "9bc9c7cf55cb",
+   "titulo": "O que poderia fazer o Banco Central voltar a subir a Selic? Dirigentes explicam cenário para 2027",
+   "fonte": "Money Times",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797523380,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeC1FQ0MzN0FaMlhJUTJ4amo2c240eWpGV0xzcnl3aHNZeVdJaEllUkxZSTA4TUxVZkM3UmZ4aUtyLUtOYURST3dwTHBnay1RMG9Hb1h3RklFdHhYdWhuTkp6M1U5NTh6TTQxaEEyeHIwb25tRmoyMnFYMkowUnNGRnBWYk1zWnNrZ3VYV3B6aUNoR0N1YjhMQTEwNllUdFpVVEcxaTdDNkYzMmUxYlYzSEdoSVUyaG5EcXg4Xzl3?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "c8b605a7d711",
+   "titulo": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic",
+   "fonte": "InfoMoney",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797522685,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "9a45c18b3aba",
+   "titulo": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
+   "fonte": "Agência Brasil",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797522660,
+   "trecho": "A solução para a crise do Banco de Brasília (BRB) prevê a segregação patrimonial de aproximadamente R$ 24 bilhões em obrigações relacionadas a depósitos judiciais e à exposição ao…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
+   "categoria": "credito"
+  },
+  {
+   "id": "344526a70618",
+   "titulo": "Uma Selic, duas contas: como planejar negócio e vida financeira, segundo a Requin",
+   "fonte": "InfoMoney",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797519175,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0JVcWJyd29RTXFOaGttbG9OMndzMlhBdDNnUWtqUktlb1o2Mm9QZDRrazJoMTA2Mkd4SGJWcUNGYmNjT19KR2lLNWRZQVFWQ0U0S1oxMkZ3bS1sZFpsZmFjMnBWOHhmRzJvamJLWkVBNS0zc1VGWmt2RFJZZmdzbjJYMWhlbS1mekHSAY8BQVVfeXFMTTVRT3pFdGdrTWM5a1BaWkFITXhDRF9CeTZObWhnZzFuODlqUi05WHpmOFRNSGhRUjVkbjVZbXNZSC1lZTg5RGVSeEgwMWVOSXhtdmZsM3ptVldLaFl0UW1PU1BueTZYdWJVR2RuX0VqdWxqVmNfTUpwTW9EX3RzOHVGREJsYXNDVnhYOHlyeDQ?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "3c38afc608b5",
+   "titulo": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
+   "fonte": "InfoMoney",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797518093,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBzbjlXRzUwT2djc1hJeU1ZaW9xNGVSZHh6R3pUbWpBLVIyQVJ5c1JqeEdQNHZraU9jSC1yWUg1a0IzTFhSVG01dkwxOU0zX1dRaXBkLWxHVUVnd1hHNHNUekxXR0hKV2p2VDJUYThKTmRiQXJaOC1fR0ZGTmpPUmp4T3Q5dlppeG5NaXhUUGhlOHdDQWd1bEJVZWc4MHhfVkVoUlZNbENCajjSAbABQVVfeXFMUFhuS25NTE11UWkxc1l6dEN6NHB2QXJXd3Vmd2ZlY19MM2xiU09IQVpMbjUyY3lXYnNQN0tfaGFPdDJYWTZZSkNQM0RUcU9hck14VlVKelVMSERPXzRBZDNLU0NTQ0FGLXh0TjRraWFjb0s3YjN4UE9Bd0s4SG9DYklLUzNwX0VWdll3T2hXNVJja0ZYejhJV2Q4QW5mTW9SekVHV1dQRnkzMV8zVlcyUTM?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "b26a05482280",
+   "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
+   "fonte": "Valor Econômico",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797517303,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQODJrc2xGVkFkQ3BwYi1IMGU5eTV4M1BCTkN5Qnc4c2lodWd0cEc0ajRhMDB0Z0tRM2NiUU5nNm5sbVc4blZKamlqMWlFUE5ZaklnWUtjc3piRkVpZmhSSmg5RnpqNWpYc3ZCSEJQaXB2Wm5WTlY4UUdyNFVjQTdBSHJwSlA2Q3ZxRURvRHkwUXhxeTYwYXFMaUstVlEzZndHc0VlaDdtVG9jT3BDS1J0TVhnWGluY05MY2c0UTdIV0FzTi13VFhMUHVNbkR4VGpRQjc0Mzl0djNwOUNxRk5neXBuNEU2WkpmY29FWtIB-wFBVV95cUxPckQtNzE1R21xVFRjYjhxTVlwMGo4bG9jV04tTkVNRlhheF9raDd5MTlxSTEyN3NiTHoyTVRtNUVUN1BsU242WmVpMDJ4cVZJQ1VfdGNtdnRHUjZMQ09lMkhRelBsdXBXdFRYQ0I1SVYzcU9ieHl1V2VldEU4aWQ1QjdiSHZndHZjUEZwZWZxdlVwM3IzeFdvb2s3YmVvNlVnbVZKX0hmRkduek1hLUU0X3pCbXluVk1MZV9qZ2hXcFVISW1GYkd0M29hN19CWTczdVI5UG1WYUJ2THluaVlRV3FsNnNLaW5WMUd5b0s5WkpiNno2OUw4TzhNSQ?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "9755d58cbe95",
+   "titulo": "Educação financeira é tema de evento para crianças e adolescentes",
+   "fonte": "Assembleia Legislativa do Estado de Santa Catarina",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797517129,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObXI3VWNkdFNTX2VTRkIxel8tQk1pcjIwNHRDZnJycEwwRkZwal9aakczMEx3QzVLSTlERE00OEliTGsyVDU0bTViZDZiOE9iSk9OT2JGOEJOMW05QVJDZzJFUjNaSnBJTVl0OFVETDVHVTZiUm12ZEVOb3FOZ0xtalBBUUpUdHhkYVo1R0Qxa0pQb0hNZlYwRmtzbEtkdUVYNTliWg?oc=5",
+   "categoria": "financas"
+  },
+  {
+   "id": "7b8413040847",
+   "titulo": "AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797514971,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTE9SckprdDNuWm9DT2k0SnBzWl92SGVfakRGbTdibEZzdXJBc2hxZnpIdHJpM2dxaWVaaEZUZC1HQzA4c1c0dDVCeFpfdWVnZlNBRS0xaWJ4cmVqMjVBcGJlS2ZVNWtucV9FUUNWWW9SYWYwTmJPSmRUWlpkV0ZZeTlURDZMZGPSAYwBQVVfeXFMTXJqaWJZeTNxZ0lKSk9TVG91aDA5Q25FLS1PSWNoUTNEcnpieDBoSkFJdXYyNUR2NmhwbVVkV0NiNlBuQzI5UzBDdlhxTXNzWWFWb3E4TkppcW51eWpzWHNIek9TUDZlQWxoeEt2Y2tXOWtZTDVmeXJfYm0ta0JFdGkxWEZINGpTRnN1Slo?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "1f1f65bb4b5c",
+   "titulo": "BC considera Selic a 13,75% até agosto de 2027 e a 13% no fim do ano",
+   "fonte": "ISTOÉ DINHEIRO",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797512871,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhZUY4MG5mb1pYUldBcXBSNi02aDVzME1uN1NFRG1NVmFGVjhCMzhyTGJiTGsxUVV1Q1g2VU8xbVpYTWhlVnhuQmhlZ2Y4ZXcybEdxd2tfeC1EZS1pc3lMZEdiVTd3eTJlZklVcGpkMA?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "d2d9419638da",
+   "titulo": "BC considera cenário de Selic mantida em 13,75% pelo menos até agosto de 2027",
+   "fonte": "InfoMoney",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797510423,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWRBRjZtVW5XYXRzUTd6eWgwMW03dzVacEdjeXFFSWhsM1pyMkFIaXdSZURoY1ZUMDlGenM3SWFGQ0R3eF9OSDN3R2dfUmJzWHJwaVBKM215ZnZMQlhIZ0JrR3pEQ3VwejM0aUpIazdDcjNHa1puUk1EVFJhcm01OThydENid002RmhwNENqcU1ZYkF2WTFsVFFmV0xYVTBWeVpGbTBSSklRZExxQmZ6WFJKOVbSAboBQVVfeXFMT2MwX1o5eWtGbnVRX1BBZ3NYbmpJOEgwU1BRWlY2bzRxOVlIRmxnT2FxdzF6RHNzQmE4d0hueEVWWDY2U0Zhbmpqc3B1UVo4dFFWWlVDWXRQWGc0alZqQTRUTDR5a0hpeHRKcXgydDNnRmxRTzloR2l2b1lSb25McG9BU1RaYmZBb1E2OWZ4cm9EeVFRNUJzbWNXaWZIakFhcDhsMWZsQVJNT0dpYkNXOHdaTk5sRWhOQnVB?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "87b086762988",
+   "titulo": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797508823,
+   "trecho": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
+   "categoria": "financas"
+  },
+  {
+   "id": "ea48268c754c",
+   "titulo": "Com crédito caro, empresas usam consórcio para investir e até montar holding",
+   "fonte": "InfoMoney",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797508800,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01cVBSMkpuaUtyZzJmbktzRGtRVHY3d2t4bEZvTVNjTXhNcXdwRVpzNkJsZThTQzV5b203WmVscEIxeEFfQXhvRVFvNGxibmtwSFc2R3JyeUoxcmYxMHl0Z1U0eS1PejkyYzZjR9IBckFVX3lxTE5DZnpvYmRhMG9XaHhBU3hCX3dqeUF4NkFwTERvWFdaX0hNNWlUUDVSYUJSWV9Hb2JQQXowV240MklGX0pyOXhvVkhHYTJ1THJNYVU0ZjRjb3NtR1o0WW1kTkNBenJUQUEwTFlBVEpsQVRVdw?oc=5",
+   "categoria": "consorcio"
+  },
+  {
+   "id": "6a469069dcd9",
+   "titulo": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797505318,
+   "trecho": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+   "categoria": "financas"
+  },
   {
    "id": "202640509c8c",
    "titulo": "Quanto custa financiar o carro mais barato do Brasil com a Selic a 13,75%",
@@ -158,30 +482,6 @@
    "categoria": "credito"
   },
   {
-   "id": "3ad26843386a",
-   "titulo": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797427135,
-   "trecho": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A…",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-   "categoria": "financas"
-  },
-  {
-   "id": "07ba5eff38d9",
-   "titulo": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797422400,
-   "trecho": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de…",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml",
-   "categoria": "financas"
-  },
-  {
    "id": "9f7adeebea1f",
    "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
    "fonte": "InfoMoney",
@@ -206,102 +506,6 @@
    "categoria": "credito"
   },
   {
-   "id": "4705f05dee4a",
-   "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar",
-   "fonte": "Forbes Brasil",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797371757,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0wwbmttTDdjOEM1NFphS1VmRkJDVkxGNHF0UXY1Z0ZrZUZ5X2RYVDI0ekhzVlZsNTRVR20tSXcxUjhsNE1yVVBsTHh4Zkg1dW1Wcy0xNWEzTTlDMVdZZjk4ZE5pSkFsUkhqNkRIMEZoclV5UFFTRUVldzZTeklQWm5lRVlfU21Ob3QzUnZrTnlYMnlkRlFQVlBCZWZ3WmJaMHM2TkQ0aFZGS0hYVEtwVWxYb0luX2R6LThZbWZEc2I?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "243667a8663f",
-   "titulo": "Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe",
-   "fonte": "Money Times",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797371580,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zdV82eENNVkxjUDBmTURUYkxYVE9JZTMtRzBrNkRkcHVteVBQVFZtT0RBRngxZWhtZzRnU1RLanhzWWR1Yl9sLTRJQzlSekd3MWs3SWF2UURvYzZJTzFhWXRIWQ?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "ca49e23ab152",
-   "titulo": "Tesouro Direto hoje: rendimentos oscilam após ata do Copom, com queda dos prefixados longos",
-   "fonte": "Estadão",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797370481,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1M3cHVlTjNaVno0aVB0OHdPbllKdWtsM0ROazRESmNTdVhTNFU0bDl1Vm1vaDdFUEpvZ1c0emxsOEMwdGxLTVRVUXFDbjBlQnF4RHpEa21tdnpmbmtnUWticDB1NE9NNHZvZ1EtYk5acjF3R2RmNlBZY3lqNWwtWjRzNFRQTHM5SVZjQzZrQ1JRdkN6NS1PejRYNmg1TjF2UENPUVFwemtjUEYwN2FUbU8tSG9hMllWWEx4SHBfNzQzNGQ1c0lxUkVQVzRmUVN6UTZ30gHYAUFVX3lxTE14aWFmaFl0bnRiaXY4bXg1M0h5VC1tTmh5QUNIbXA3S0xXNXZEbWhLUlpKcld4LUYtUTZkWjFjMHNPTl9lWVViNFNLRWh6S0o3bUh1RzQ0Z01hTjBwNDM3ODBMVlBYNzJsZFRFSldLRkN1SGZETlVWSHhGbEJIREx1WndUa3FDU0NfbHdtbXUwdlY3UUdmLURMSWx1R3kwMm9qS3E2UDN4cGlxM1RqRTVUY2pIbEpDVUkzOWE1cTU3NUhxOTJJNGVwd2tPU1pZcEdKMTJZQVBDeg?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "73851edac7fe",
-   "titulo": "Taxas encerram pregão de liquidez baixa em leve queda, digerindo ata do Copom",
-   "fonte": "UOL Economia",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797370080,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXNxOU1nd0lFdU5jRmxJcV91Y284U2tjMTlPRkFwMUhmeUJ4WXpyNC1SaHAxQ1Q4RmJraWxvWmNxdFpyMFVPWnpsYkxSb1g3TWVhRGhwN3dHeDRHdVJud0FkZlVZdVJTRGlaQktuejJFMUgtRm1IZ0VOTHZncmpDeXJvUlp1NnBqVW5GR1BvVGc5eUZLNl9SSXl6SDlfY0dGU2pQV2VaT3FSWDN4SE9ybEdXZk1iaFZfQ3JsRm8zTE1DdlZ4UVJJbWxNcXdRSmYxdmlSUkp0OGVEbll6SXc?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "4c204901d12c",
-   "titulo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797369812,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "93e025d435e7",
-   "titulo": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
-   "fonte": "Valor Econômico",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797369046,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYVIwVG1Ya1kxdUVlNkZRNWFlTHpPeVZOWXFlX3J1aWx3LWFwdkk4d0luMkxKZzE0TERyWjhhZWtVVU5DWmkyZlpoZktiTWNfdzhhNWlUY0dBcXB5X2lQSTlxRHhPd0tIN1J4X3BWd0dacEpNQWR4QVF6di02U0pFLW5BVmZPV2QtZkpQTE40Zlg0RXgxRURUTkFRc0hKTkVDbGhZWEQ2Sjg4b1pocVFTMG04eGFoQ1RRbmJGdWRFdTMyXzNJTlNzVXJjMHFEdWtqZ0tWZNIB4wFBVV95cUxNMGpOMDRCdTlnLVFsVEx1ekdIV3cwOXo4RGt5VmhNSmVXTTFPS1pCa2lWTWxvNlpONGFpTXAzWEN0WUwxYjJzZEt5RktwR2RiMm5ZcWlPTVQ2NU9YX1U3cEd4bWp1Qy1GMFJTajA5VkpKUEl3VE5NcllrRm5RVnV1TUNHNUR3ZXZsRGU2QU1mendZMVVnYmpfVU14WFVPNV9PeVk3eEdsS2NnRGF6b1RxVE14NHZVSlhZWDByYkgxa1F4X2YxTFRlaFdEOThuNmlkeU1Nd0FFZ3EtTllFUFF5WTZDaw?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "b3fed38991ce",
-   "titulo": "Natal e Ano Novo: veja o que abre e fecha no mercado financeiro e como ficam os pagamentos",
-   "fonte": "Estadão",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797368457,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdVhJdzV3WE92aHBLRGRVbkhiSkRaUVV3MmVQWGVmVWczNXZZaERicVBkbi1RV1VqcXhhdWFVRlNUX2JwNHpVYmxjT3J6NTZQV2tJN2pBaU5mZ1RaTUFHYWVyeEFVRlBDZ0dCM01CdEliWDFTUzFXUFZwbWNyU3hPWUVvaWtKLUhfZWpoaWVfcGdzZy1CLXF6UVQ4akI5eC1sUUgxcW5BanYwWHVyWU4zREJaYXNFY3l3eGtSRXFSZG1YbmlZWER2anpwZjFlU19VWWpzTHJkWnhOemNEcHRYU9IB5gFBVV95cUxOX1VKLXVhbjhPLTJabmNWblJnM1E2Y1MySVVPNDlQU0ZHdkt0MVEtQjV6Wk01OWR5d1N0SzMzTkFVbVNQNXQ0VWozSC02TEk1V1lBMW5lTVJvVTVNc2tMUTdGMW0tdDgzX2FkcGhwc2dVb3hUX2RJLUJkLURBWnNNdHJFbUhXSENiRllWRUl6Y05vWExqbDZqS2dRMjZxUVRnRmtHUHh0Q0dhNk5BbmxybG1LMWdRX2h3ZDFXSFZ5UmJsR0dKSGFBOERjdk9tRFJBWTVEWG1fOTlJZENCd0FBVndQdEs3Zw?oc=5",
-   "categoria": "financas"
-  },
-  {
-   "id": "0677d6fb99bb",
-   "titulo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom",
-   "fonte": "Poder360",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797366846,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelNWT2JvSm9PZHlyY05kUFJvVXNTZWlIOE83RE1rbEdweTR4UjhWaVpKRVBYTDBOcWVndkVzU0pXbkF1MXlnVkFPWUx2bVMxeGVTaHhqMTdUX2pBTmQyY0VySzU3Z3JpODFidHo0MHYwX2hnQy1OemJyLVZxV1FvUTF4SWs3V1luX000Qk9FMXNTbE1jNzY4aDBRVEtXQ0NOSTZNY3otNA?oc=5",
-   "categoria": "juros"
-  },
-  {
    "id": "4bfe038ff54b",
    "titulo": "Opinião - Bernardo Guimarães: R$ 200 bilhões de consignado em 20 meses",
    "fonte": "Folha de S.Paulo",
@@ -312,30 +516,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGkwZDZaMVItN2I4VzlZTHhndmVxdjlLQXkzSkVBSE1VM09kcDcwVEgtOHRiTldpUk12T253QkFBd2VvUTJXbi1yTUVROThvTC1HMk1yb2NXSjRBaFU2SDhxbmlWZDBmal9MU05YNVhnRHg1b1FISnQzMWQ2REtneUJmTkFmZGVQSEVCd2pfVEtFa2lRYzh6VFV0NDNaWE5mc1Nvak53WjFsX0JuV0dv?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "382963666ca8",
-   "titulo": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797364858,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEpLM3hteXNaeFNuY3JWcThTTVE5UGZ6YS16UTZ6TkVwTXBLU1lhbl9BUjFiOHREcFFPT3RScWRESHVZWC1iQUhicWhtN043STFraTlzZUVyMjhBNTBZRWNMOWFYSWFxeGt1Q2lRSi1FajZldDA3RTdBRjRfTnJzakh4MlFBSm9rdTFfUVIwakwyem83OUlXLXNuWmV1YUlna0t3SDJHQ3pVdFRCSXpFM3ZiRG5XZExZSjVv0gHAAUFVX3lxTE9WUGxxTG1NYXAtZEtsaFJQQ0tyeDlyZWhEOEVVNnJiWnJuMFZuVUt1MFFNcThvNjkyM1dxYkw4ei0wSEF3YlhqLWxTWUZjbzlIZ01nUm9JNzhEQVJ4eEpqU2x1YW1KeWttMlpOOUpJQ19GVmFTYWFMSDlNWmhkaHZhTi1MYjRfcUNIV3RKSDhfdmh6VWVoaEx6Mm1GWHlXaXdmUksyWEU2cUxlSFJadEJXVWE4WUF2bFNROGF1bUxiMA?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "99a7805675c5",
-   "titulo": "CNI projeta desaceleração do PIB e defende corte da Selic no início do ano",
-   "fonte": "SBT News",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797359816,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlRWclJhclNBNUd4U1Bvaldqb1UyVU9WN1BweTVuM2VNOF9iSEc2LVYtUk16Q0VoOURnN01HWHYyT25wRkdkT3k5RFJKenJ3b1BVN29JMW1ESVZvZ0N6SVlyNkxsSzlBd3pzQ2dYMC1KVlFzMVVaU1ZwdkVVZTdqdnY2WFlyMkNoSkh0a3RUZDV6ZHQtYWtxWmZpYTJfMjZVTjJ0Z3llQmJRNUN2SFlqU2V0cGl5czVyS2c?oc=5",
-   "categoria": "juros"
   },
   {
    "id": "86841c4d1d95",
@@ -350,76 +530,16 @@
    "categoria": "consignado"
   },
   {
-   "id": "73bdbbadad9c",
-   "titulo": "Ata do Copom diz que inflação está acelerando e cita cautela com juros | Radioagência Nacional",
-   "fonte": "Agência Brasil",
+   "id": "9dbe87b6a564",
+   "titulo": "ÁUDIO: Crédito do Bolsa Presença será realizado nesta terça-feira (15) | SECOM - Secretaria de Comunicação Social",
+   "fonte": "ba.gov.br",
    "via": "Google Notícias",
    "data": "2026-12-15",
    "data_br": "15/12/2026",
-   "ts": 1797351180,
+   "ts": 1797350284,
    "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWG5CcUVwQmpUbU5SZVpoVG5TMmNiU05RalJCNFdVNGRQNTNqUVROVVEwVi04OW1jT20tN2hKYUxsWDV3Q2F1RUJpWkM4bUF2ODRoVDJxVXpyVV9GUlpkM2wtU2Y5cnFDVUUyajdLYVowZjFnTHg4YU5iR2RFSVdSTmJILWtSWi0tcXBvOVp5ODFxX2lmZkpaWlBzMmNtbUl0ZW9DS2t0bW5Na2ZRQnk0WXRmX0NlVjk2T3NjLTZnY2xyYUZBZkROSVFORlowY1ZwMmNjblVwM3d6allXcVotTHlR?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "b2e420f5a8e8",
-   "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-   "fonte": "Agência Brasil",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797346380,
-   "trecho": "Pressionado pelos juros altos e pela provável queda na safra, o Produto Interno Bruto (PIB) brasileiro deve crescer 0,5% em 2027, segundo uma projeção feita pela Confederação…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-   "categoria": "financas"
-  },
-  {
-   "id": "d0a12b881bcf",
-   "titulo": "Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797344483,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGMyZWlyQXRqMmV0UzlDN2dhZlBpWWM5WVpvNnVzYmdubjR3SV9sR1BZcU54VnFubmVfNlRrSjVnNFRzOFZqaURwejlnbl9OTmdhb3dGbk1RX2lUQmNfWmVtMGRJdFpiMGFtM0dpbmR5dzR1UkdhU1dVc0QwQm5DNnBQcExaVGdzUEZBdDZXOVpwZjZSRFdiWXc1UU1mUdIBowFBVV95cUxQOHpfc1F5MEJwZTNFdVBtZHRfMUpQZk1ZVmZPLVY2UGpjNkNaQmRVQ0JSRklfcy11Y0RXcmo4WDRZRmhwMjFBczlLM3dCSy1PVUp0WW1UeGpfYjY5NWdCZEt1TjRFd0RfMkg1c2pvQWVSSWVFVS1pWjFXN1lqaXdkZUZsWTVJOXo5cUppVEh1dnF2STJWS3FNSVVDaHlScU5DMGRR?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "2765eac796c5",
-   "titulo": "Ibovespa cai com mercado cauteloso após ata do Copom",
-   "fonte": "VEJA",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797344386,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWhhdnBXaFg1SmdwZVIzMjlJUUcyRDJ6S3ktWTFhcHZSSWNCakxmWkJ6NFd4Skt6NzJVTWR1R0xOQ1hjT0h3NjNUb180ZDdXOHYteDlqSExmWTY4RGtVdlJBMXkyWFJ5Y3JUZEJ3bUZQMm9oakZVMDVfemZtNWZoektTZTloc3BJUHZpYmNyd2dsdw?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "b99630adb1b4",
-   "titulo": "Taxas dos Tesouro Direto viram para queda com ata do Copom no radar",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797343535,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakViN2xWWFFrZ0pBZkRQRC1Pdl9pQjNZUVBUSUl5ek16OU1Ld2dXNlFwUTRqYXZJU3g3Q282WWctYU5aNEFLYVQ1b1MzZXV6RnpIMVdDU01QQXBfc0xzekFubXg1elY0RV9wS3ZjLWY0WWFsbTFUanUwZVRnemtFbHpSZTR1ZTEtSTl2b3pMUDR0YUUyZC1DM0hjVWpSZ0Z0bDVhZjhvOTc0azlQS1F3UFN6ZmlBMFF1RWRMWUd5TFgzQlAw0gHKAUFVX3lxTFBsdVkycFJCRUxxME9BbzAtX0xIMzlBdDU0TnhscUlxcDNJZ1U0bEotTW9oNnNqVGdCZW05QkhHOUZoc0tpU1cyQ241Y2VLczJCRVlSVDlUT1dENHh1eHF5YzZnY1h2Q244UmlDTHAweDlqMjAxWnNWbVRPbE84OWZiTExROGFieXBTeUR4eUp2cVdMdTV3V1VSUlpqSVBwRkNjeVhyT1VEQ0Y4eVdRQWVPLXFYU2hOTFJnUjBpRnNyTldrNHY4ZThUVUE?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "16d60a5bf55c",
-   "titulo": "Selic refém do fiscal? Economistas veem cortes em junho e alertam para fantasma da dominância fiscal",
-   "fonte": "Money Times",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797342240,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ291YjVnZ0R0bFQ3WnlYbC1ZTlo1M054NWJHOEJTVDZXSTB2RHN6VFZFTUlmdU1ORzZTZ0J1TmtfYm1jc3JMWktxNjJQYUxOajdtalpVdmFHYzBFYTlOQmEzU0ZEbm16Z3RYdFhfWGdTZVFvUEVxYkZxQUlhNjg5bkIxRVFQdzBxck5TdzJQcEQxN0xkYm1ZcmxDYzVPa01JNnZjLTBuZDNkWWJ6NE94RklseHM0MkVqcDVMOXoydHRhb1VXYkI1Q3poRlNZdkk?oc=5",
-   "categoria": "juros"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGZKUEVOVVFVNEhTZFV1VGlLM0tyb1I5ckZGNVFnWjdCU0pSTlR3N2RoQ21GTk94RXR0ZTQwRjRHSE9ub3BRd2tSUTlPLTFoVEpnRzlza1ZBS1hfZWxqRWFTU1FnVGZkVExnM09uTHhxMjA1UTFELXE2ZkxaNTVHdC1DMTF1NDV2MldrZS1qRjh2aGduWTFmUnlMTk5fVHRLUFlIZTd6dnF4VEtqcnhpMlhFY3h4dUFiRkNPbmczbXNPUQ?oc=5",
+   "categoria": "credito"
   },
   {
    "id": "1fa0781d2a1a",
@@ -444,54 +564,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1JxbU5EbDlSdjNLN0tLVEpSMVJjSG9BN0RKT29PNzlGYmlxWGlzRWliOTRtbkp4Yk9jb0ZnY0V6THJKV1RzbkVBUHkxR3cxUVZacC1rcG00MmhVekItZGFBeUJqT0FHUnU0TTg0Z3JKbE9wY191ZTZqcGpJMEE4UGxRaEo1MmtaYkJwQXc2cFNxRW1KMXZkQl8xRmpmZjhadFVmZ1ZrTExKZlRqbHpEV2xwNk5DQQ?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "bd318db80eca",
-   "titulo": "Vencedores das Olimpíadas de Educação Financeira serão premiados nessa quarta na UFCG",
-   "fonte": "www.gov.br",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797338160,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM0ljbmc5TVVRVU5pcElHRDhIeW4zZ2kzeWQ3cXYzMXJ0MzBmRUpjYnFxWFdGUWQwekplXzFOa3k1YnpaWlQtOE4xdHBRYXZWbFhHQXViZUNtdkpQcjBXd3ZSWURFNlk4YWxJd3dKZjVXOUdFZmVNUXZfM00xWHhPS0p0TVlKM0pFdl90TzRrdE5fMkh3cnNMR1dKazZxWlVOaVpKUDdOVmdwdS1xanhMMmdJTGYyMGVnYzdnVkYtS0stZFgxUjVlYWU5OU5IX1ZVVG5lTUl6ampKMEw0cUZVeQ?oc=5",
-   "categoria": "financas"
-  },
-  {
-   "id": "b34ceb46aa5b",
-   "titulo": "BC aponta crescimento nas estimativas de inflação e percepção de desaceleração mais rápida da atividade",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797332912,
-   "trecho": "O Banco Central informou nesta terça-feira (15) que as expectativas de inflação elevaram-se e permaneceram acima da meta de inflação nos horizontes mais longos (próximos anos) e…",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
-   "categoria": "financas"
-  },
-  {
-   "id": "5ad09a913cca",
-   "titulo": "Minidólar (WDOF27) mantém viés de alta, mas fechamento acende alerta para correção",
-   "fonte": "InfoMoney",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797329280,
-   "trecho": "Contrato sobe 0,42%, mas encerra abaixo das médias móveis curtas; rompimento dos 5.805 pontos poderá fortalecer fluxo comprador. The post Minidólar (WDOF27) mantém viés de alta…",
-   "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-15122026/",
-   "categoria": "financas"
-  },
-  {
-   "id": "8a23735e3777",
-   "titulo": "Consumidores de maior renda também buscam descontos no Natal, diz Serasa",
-   "fonte": "InfoMoney",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797325200,
-   "trecho": "(Foto: Valter Campanato/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/05/compras_natal_dsc_0295.jpg?fit=1170%2C700&quality=70&strip=all\"…",
-   "link": "https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/",
-   "categoria": "financas"
   },
   {
    "id": "80d4302373d2",
@@ -527,18 +599,6 @@
    "ts": 1797265200,
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMC14c2l4N3pEejJwdWlzX1FWLURSRWpocmx3RFQ3VkpaUU9YOFpjVXAzZkV2OFBVZTM3ejFxR1pTRVZBY3ROc3RDdUdHaE1SV3VDT3V6ODJxYVFBUUJqa1ZPbnRVSUVpQ2FJTGd1ZmNoWllKbjFIaUlzamZFVEZaMGFXWmp2Z2JRM2RqNFhXcXBBSW1KQ2UxbVdiQTQ2SDBaUFZiNFNQbGNjUUJXRjJ1djRqNk5OUERvN3M3bDduVVM3Nl81b0FjMFlIcFZlQkdfUUJ0S1N4ZzFDbFNGd05vbWZKRWtUWVNYU19nTEJZSkhWNFNCSFZJRkhwN2xiOEV1YVVySg?oc=5",
-   "categoria": "credito"
-  },
-  {
-   "id": "49573f72e919",
-   "titulo": "Ações da Raízen sobem mais de 20% após plano para renegociar dívida de R$ 61,4 bilhões",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797263067,
-   "trecho": "Raizen e Grupo Pão de Açúcar entram em recuperação extrajudicial As ações da Raízen subiam mais de 20% por volta das 11h desta segunda-feira (14), após a companhia divulgar as…",
-   "link": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
    "categoria": "credito"
   },
   {
@@ -600,54 +660,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2lWTjJKM3lwaUVoLTlVeHdQUTdoR0VoaVBtYjZKb0F0SUlqeTJaRkg4bmFZbk1wb3VvRUFUUk5Za1NGZ0Nlb19NNGpZV1NLU3lOYXRTbjdGSFB0eURqeGZvbFg2Q1RrUFNiXzkxVkRSN3dOR0FCUUw2WW5MRVR2ZU5PZVYtdnc3eHMzT3hHMA?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "cc733843aa37",
-   "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-   "fonte": "Agência Brasil",
-   "via": "",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1797024720,
-   "trecho": "Os estados, os municípios e o Distrito Federal terão R$ 1 bilhão a mais para pegarem emprestados no sistema financeiro até o fim do ano. Em reunião extraordinária, o Conselho…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-   "categoria": "credito"
-  },
-  {
-   "id": "08ae187d92a5",
-   "titulo": "CMN amplia limites de crédito para estados, Distrito Federal e municípios em 2026 — Ministério da Fazenda",
-   "fonte": "Governo Federal",
-   "via": "Google Notícias",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1797024331,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS2llQTJUcnRqZEQ5TE5YNUI1Z01xaFRfWkp6WjRGcThBNjlicFRTcmRuYXBibE9acUF5SGh2aUtzN09mNGZxTERxbUZmVkx4YTVHcnlrSG9HU2VyQkpTLW9tVjc3ZVpzY3Z0bnRndDBCdmJHTU1pUFUwWEhnV243bEo5N19GX0xvaVZYdkMxallpaWxIekpMempOeDBPNXk1TjEza1hrMjRpeWVyME9URU15akFKUFZvVG1hU21PUVgzRWotOEp0LUJ4OGxGYWFlY2FVRTg2Rzl0WEpjR1BkcjVhSHZCX29xbWc5Y3hSOENBOGYzSllZcWhWU2Q?oc=5",
-   "categoria": "credito"
-  },
-  {
-   "id": "4791b036a51b",
-   "titulo": "SPA encerra quadriênio com recordes no crédito rural e avanços nas políticas agrícolas",
-   "fonte": "Governo Federal",
-   "via": "Google Notícias",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1797017400,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUWtXcGMyQzd2SVZQZmZZNVQ4dEhMc01JX0FIZm0zTWYzN25YeUt6R1dVYXotaVpXYkRuSjhmVUN0VWtmQmNhNFZzeWRock1CRElsQWEzN2RuR0doaHRINDFzRFdzZjNXV1VKRzhuRmFrelM3cktXdkhFMklrUUpXUS1VQlh1RlBoTGpnUW8tR3UtMTBkdDFKLU53U2tGd0FrRXFubDd2d0plQXo2Um5iZkx5Vm5vTzZnTmt1SkRVdnh1RzBXWWRuUF9fRWNlMW9MRDhPY2xWeTIwcmVKdVVR?oc=5",
-   "categoria": "credito"
-  },
-  {
-   "id": "9f2341558204",
-   "titulo": "Fazenda debate financiamento da Transformação Ecológica e caminhos para fortalecer a sustentabilidade das contas públicas",
-   "fonte": "Governo Federal",
-   "via": "Google Notícias",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1797008160,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRmtnbUVVRUstN1BTZlZxcXc2RWViejhmMFdqZXZhTzcxN1kxNmhmRVNrMzE5OG1XbF9xMGpEWWZONGFkd2t3QmZIbk9vMlcxNGJiblRvN05tN2JvbFVUZGdSY1VmMl95OVRIR3hqaXFYa01jZGt0SW15czZBOGp5QkRaZlNmUEZ6Y3dlc3k4ZVczMGszM203ZUpiY0ptNjctY1ZGREdFMi1PendYX3Zac01iTkF5WkNLNlVHa0NTTi0tTTYyOFJaR3ZJemhVejdQV3p1UXdnS2ZNTEFFa0hwaFZESVpSYlc0RE1Hd0o4Nncwa0F4SE1pZFFrdU9hRVVxMHd1QXlQV2phRnFtdmVSVndrWjU?oc=5",
-   "categoria": "credito"
   },
   {
    "id": "b9e5b94386f7",
@@ -763,7 +775,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 1
+   "itens": 2
   },
   {
    "fonte": "Google Notícias",
@@ -775,7 +787,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 60
+   "itens": 63
   },
   {
    "fonte": "Google Notícias",
@@ -787,43 +799,43 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 20
+   "itens": 25
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 9
+   "itens": 12
   },
   {
    "fonte": "Banco Central",
    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/notasImprensa",
    "ok": true,
-   "itens": 1
+   "itens": 0
   },
   {
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "ok": true,
-   "itens": 0
+   "itens": 2
   },
   {
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/feed/",
    "ok": true,
-   "itens": 0
+   "itens": 2
   },
   {
    "fonte": "Estadão",
    "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
    "ok": true,
-   "itens": 4
+   "itens": 2
   },
   {
    "fonte": "g1 Economia",
    "url": "https://g1.globo.com/rss/g1/economia/",
    "ok": true,
-   "itens": 8
+   "itens": 10
   },
   {
    "fonte": "Agência Gov",

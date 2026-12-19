@@ -1,6 +1,20 @@
 {
- "gerado_em": "18/12/2026 06:53",
+ "gerado_em": "19/12/2026 06:55",
  "itens": [
+  {
+   "id": "cam-2667220",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 6388/2026",
+   "titulo": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações realizadas por meio de cartão de crédito consignado, assegurar a amortização progressiva do saldo devedor, prevenir o prolongamento excessivo do endividamento e ampliar a transparência e a proteção…",
+   "autor": "Duda Ramos",
+   "situacao": "Apresentação de Proposição",
+   "data": "2026-12-17",
+   "ultima": "2026-12-17",
+   "tema": "consignado",
+   "impacto": "Pode mudar limites de juros ou de margem do crédito consignado.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667220"
+  },
   {
    "id": "cam-2631196",
    "casa": "Câmara dos Deputados",
@@ -28,6 +42,20 @@
    "tema": "credito",
    "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667225"
+  },
+  {
+   "id": "cam-2667222",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 6389/2026",
+   "titulo": "Dispõe sobre a portabilidade competitiva de operações de crédito contratadas por pessoas naturais, para ampliar a concorrência, reduzir o custo das dívidas e assegurar ao consumidor acesso transparente e padronizado a propostas concorrentes.",
+   "autor": "Duda Ramos",
+   "situacao": "Apresentação de Proposição",
+   "data": "2026-12-17",
+   "ultima": "2026-12-17",
+   "tema": "credito",
+   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667222"
   },
   {
    "id": "cam-2631246",
@@ -860,7 +888,7 @@
   {
    "fonte": "Câmara",
    "ok": true,
-   "itens": 30
+   "itens": 32
   },
   {
    "fonte": "Senado",

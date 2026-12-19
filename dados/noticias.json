@@ -1,6 +1,186 @@
 {
- "gerado_em": "18/12/2026 06:53",
+ "gerado_em": "19/12/2026 06:55",
  "itens": [
+  {
+   "id": "dc35278a2fe5",
+   "titulo": "É um equívoco a Selic tão alta, mas decisão não surpreendeu, diz CNI",
+   "fonte": "Poder360",
+   "via": "Google Notícias",
+   "data": "2026-12-19",
+   "data_br": "19/12/2026",
+   "ts": 1797671621,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTl1NTJOekxEYWJOeTZwVmxBMk4xT2VPOXJpWDRORHFEUlY5d2FEaWZYc1NVekkzZ0NVZHJZMXJldFBNY0pTeUpESEg1UjJxZ2phUFlKQkQ5QUp0RVFSQzRxN3phX0JvNzZnWU1XUTVzMTlxYUVHcjc3Q043azFKYzhpZ2l1bDVoR3Z3akRXb2Y1SGJFZjAxd01LU1RxQlBScUpSTXYybUoxOGtRYTZV?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "2dd19b5750a0",
+   "titulo": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+   "fonte": "Estadão",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797642000,
+   "trecho": "",
+   "link": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
+   "categoria": "juros"
+  },
+  {
+   "id": "bc6ee8cc71d6",
+   "titulo": "Vítima de 'golpe do consórcio' perdeu R$ 5,6 mil ao pagar entrada de carro que usaria para buscar filho em MG: 'Muito frustrante'",
+   "fonte": "G1",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797636062,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdUx5a2Z4emFXMWQ1V0lNbXZfckxLc0t4OHVfX3pnS2t6N184bW9ULTZ0MTlTMjFvS2w5Nkd5VDM0bXFTVjA1ZkxONWdsVjg5bE1ERGlSQzJGc3dsRUlCZ2xLZFJlSmZrOG9meEx6Z1dMazVTNlc5WlRnb0xPQ3YxcmxsWnIxM2hYT09scl9pOE54YTBPd05RN3FWQ2dTU0dmVnlidkZkdFNaTGRfUlFwbmFSa3ZWRGh1OXVCVlNFMnVDVEdIS21feHRLNVptTlFHYWtTZTVreEFhMGRZeEJnR3JOOHpJZkhWSVljRkRKR0hHYkl0b1V4UUFoNFBRbkRKd1pkcjg5eXFLNi1NRmZWZXJud1hnQ1hYS25HLVNR0gGsAkFVX3lxTE1EYU1nc2c5NHhBTWU2T3VzcmVFSmpLNjdyUWdUSWtrZDdvUk5YcVFNaUJUUHp5M1QxdU9majFVTW5LWVA3cVBuSlJkZkdvOGhKLWI1N2ZJWHVSS0lfOHVDWkxGVWdjXzRUXzlEX3RaTnRRb1dnaVRUUUNKTm9Ia05zZ1kwWDhOTGFSOG00OWdRbVV6NnRvWUdvRUdDeHAxeDR0c0ZTRDU5c2xmWXdFd2pENTUtdzRpVm9iLTZhQW5xYXNRa1pjNjhSM2hkSHlqSHVtaVEwRFBrdHcxQVdxSlBwUlVicE5obEJQbHd2YzZwVF9VbnN6aXlkOHZIbjB5VS1nSXJZd3RMcy1wT2ZXS1FZVm45RnV3NlRBNWpIMDk5TG5lbzd6MDZaOXJfaw?oc=5",
+   "categoria": "consorcio"
+  },
+  {
+   "id": "4d635d5f3a91",
+   "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+   "fonte": "Agência Brasil",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797632400,
+   "trecho": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+   "categoria": "financas"
+  },
+  {
+   "id": "2afee99de1ce",
+   "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797625552,
+   "trecho": "Presidente do México, Claudia Sheinbaum, durante cúpula do G20 em dezembro de 2026. REUTERS/Jonathan Ernst A dívida pública mexicana atingiu em outubro seu nível mais alto dos…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+   "categoria": "credito"
+  },
+  {
+   "id": "38287013c07f",
+   "titulo": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027",
+   "fonte": "Poder360",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797620731,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJYX00wTHNnLVkzdzZtN1ljeWZ6UzREaUIySTY3WmZTSkZXNUtFNVVCSnBTaDFvdG9HUVcxRDgtNnFZa00xWG1ZZUpIQkthakxHNzZBZHhscENOZjJpcWx0SENLQmRPRDB3MC12VzFqRE8zWk9Fc2I2QXJ2S2FRdF9wd0wxNUFBRmNhR29sbWdlcERKSWYxbUtUUFpmWnNZM0JWSEJvZV8?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "da3ee064fbb8",
+   "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+   "fonte": "Agência Brasil",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797620700,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmdQUE1oSDFRQ3lmQ1NETUxCUzVaZlItYUVEaXBWcFV2UEllby0yc19UNHEycU01TDdSX0RtWjJYU1J0ODIyeVFOekFTOWJEREN4THVRQ0JwS2NEUldaUThUQ2VXOVNOR3ZzZHBLSFlkOXdEY0h2QjhwNFdRVUxzSG9TQlIybE1fSXBUYTNuOWZSRFkxYzdIZDVPVG1lel90SXVmYkdaTW90dkotUExLOWo0MHp2enpMdmxQa3ZR?oc=5",
+   "categoria": "credito"
+  },
+  {
+   "id": "778f0ffb5673",
+   "titulo": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
+   "fonte": "Folha de S.Paulo",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797620640,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUkxBcDJCT0xrb1NuWFhvT1FsMktvX2kyRFJtbzlxc3gyeUpnbUpCSE9SaWg4OVBtSWNDSHVNUFNyRUhfZWx0SXpCem90UFdMN2ZxVDR5cHZIQ0ttRHdicjk3Wm9ZYUVWV3lfSDRSWTRuWnNmd2RaS0tqYV9qbE0tUXJQOUJtWU9qX0ZPc3FsclFqRG5UbUNVU1JQd0dtQ3NBb2VXYUlkNHZ5TzNaYjdCQ2hoSHFEVVgzeXRFZ0htc0J1MFB3ZUNWYzZUNVp6SHlpdnBSR256TFhtdw?oc=5",
+   "categoria": "juros"
+  },
+  {
+   "id": "43ac88589ae8",
+   "titulo": "STJ vê risco de calote e manda retomar desconto dos consignados em MT",
+   "fonte": "FOLHAMAX",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797618000,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa1RKcWxGelZnd0FKamxLdU5udEhqbFRocWtxTGNOUXhzdkhkM3h5SW84WUQ4My1sYlJSRHBSMl84djZzUWFuaGJtYlR1V3B2TXpIRWRVbmx5V0FCdmptby1oUDN1XzRPdVZ5RHluUS1mS29WNXRQYVhCT1ZjRkY2Rjd6c3RWekpGQTVnQ2d2M3BTeWJCSVBfZUVpZFRUcW1HSkFCdVQzNnU1SFdaLW1R?oc=5",
+   "categoria": "consignado"
+  },
+  {
+   "id": "f306dca58c04",
+   "titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797616656,
+   "trecho": "A Dívida Pública Federal (DPF) poderá chegar a R$ 11,5 trilhões no fim de 2027, de acordo com projeções divulgadas pelo Tesouro Nacional nesta sexta-feira (18). O órgão trabalha…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+   "categoria": "credito"
+  },
+  {
+   "id": "92dd83aec25e",
+   "titulo": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797607725,
+   "trecho": "Logo da Raízen Divulgação A Raízen anunciou nesta sexta-feira (18) a conclusão de seu processo de recuperação extrajudicial, iniciado em março deste ano. Com dívidas de R$ 61,4…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
+   "categoria": "financas"
+  },
+  {
+   "id": "694ddc060149",
+   "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+   "fonte": "Agência Brasil",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797605520,
+   "trecho": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+   "categoria": "financas"
+  },
+  {
+   "id": "3a7ceefd8387",
+   "titulo": "Escritório de consórcio é alvo de buscas por suspeita de esquema com anúncios clonados de carros no interior de SP",
+   "fonte": "G1",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797605235,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPa1d4aHdCNGxsdU1NOEoxTFhmVzRJbElUQndDMDBtOUVnMHAtV2tmU0FNaG1sNjlWYUNuQ1dPdjRuNHpIR056RUp6Z2Rnd2t1dGtfWFFKYXJkcjhtUHdIMWhlb3RURmpTN2Jwa2hiMUZZcWNMc29KbEpxODV4dnV5Y0FSX196SHlrclBRMnVaVlVjYnRmVGZwOFhtQm1pUjJMWXA2Tk5hZnVndmx4Vm5BR1FGWVdMUUgwdzlKSVVWcTVHY0FPLWl6TUdVdjFBVE1YS0loZ0FzSTQtaVYxVDdXdVVJNlJqVU5xX2EtMFVQOHFjX3ZJRWtGM19WQU1OcUhlakpvQm1lMVFIVHdw0gGbAkFVX3lxTE5WYlZpMllDWFZkU3BxQUN4OGVWOHRFWDgyMm0yTmtNMGw0UmZGMVY5bXpBSUtHMk1iWEsxcHJXdUNyeXNSS05oWWdTUnU0SHlaMUQ5dTZhUVh0alR6NGljVHFhamZnb1Y5RDkwZmxaa1ZqYlZWNFNLTGRsMW94Rkt5RWxxeE1udDlBN191VVdiOFBCWjBVeHVIRGZWdzlWcXJ6UXQ2QUpTN3R5MG02YUhMVVV5VkZxTkJxeFpYbXgzREdkVVotd0ViTzBaMHdYZWt1ME9MN05TRGV3WXdEeUhtbTFLUWRqU2hMNl9OSldrcEVETGxpdm1HaFo5Wl9NOVJrNTJFd3lWMHRITFU2TzlXRWNQUXpYc040bGM?oc=5",
+   "categoria": "consorcio"
+  },
+  {
+   "id": "e6eea2df7eb7",
+   "titulo": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
+   "fonte": "g1 Economia",
+   "via": "",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797604200,
+   "trecho": "A Instituição Fiscal Independente (IFI), ligada ao Senado Federal, estimou nesta sexta-feira (18) que o superávit primário necessário do setor público consolidado para manter o…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
+   "categoria": "credito"
+  },
+  {
+   "id": "929ae5cb1e02",
+   "titulo": "Tecnologia impulsiona gestão do crédito consignado no setor público",
+   "fonte": "Valor Econômico",
+   "via": "Google Notícias",
+   "data": "2026-12-18",
+   "data_br": "18/12/2026",
+   "ts": 1797595200,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeE53aHUwbUVCdktvNTY0SVlDNXFJX29OTmdOYndDVVRTMTJ6MmFuRVFNSGxDRmRZSnJVXzNUZDR2ZEM1QXcxSmFMYXZjcHBGTnBFYlV0QmtPYnd0aU5KMmVlQ3hMc0kzd3B5UlJzOV9xdGlyckdDRWhpbUJHdWRKS3BhWGdTTXdiOVoxdEVRQlVmOTZqbVpzemtLSFVoRnRrTXlUOF84Q1N6S3NWamR3ajljR2pUZnMtU3VMUGlnQllGR1VGUGZNeEIwdHRKSm1HU1F1QWQ2ZTdGUU5tS29MWlQwcWHSAfMBQVVfeXFMUEZQOW5pMjRpQTFZanh2cG1wOERQbFk5b1dLMDdiMlJLZ3JOV1RSZW9UdGs4SGt4MWhrVjV4YjA5NjdMdnZ2RmhWa2VPQ0dRcHpseFcySlhramNFVVdocE9Kbnl3RGVUSG5MQk40S3BRWml4YnVTOGJVSXplbHB4MEM2dHZ1Si1ReWgtc1RUcU5ESXYyNFhieno5RDdSTTJmQWRtQV9EdjRJb2dVRFpyXzYycEptYW52NG1KRnVydVo3aEM0YXV3WnY5M3FybVZUMWFFaUNkSWticWpXTXBPQU9mSEdldmwxQWdlTTFDamUweWhr?oc=5",
+   "categoria": "consignado"
+  },
   {
    "id": "4e4583ec0154",
    "titulo": "Suzano reduz investimento para R$10 bi em 2027",
@@ -44,7 +224,7 @@
    "via": "Google Notícias",
    "data": "2026-12-18",
    "data_br": "18/12/2026",
-   "ts": 1797577852,
+   "ts": 1797567052,
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUtCd0p5Q2xULVVKclgtaHJlMllsNlJnT0xpZi1RLXctTGhPRTg0NG9NbVJtSDMwZXJad1g5bk0tYThOMUU2ZkVxNC1xcENDZF82dUduV0tlTkc0V2o1N3YwaThrWmJUQmpxbGpzTjBkaGUtMThVYUdIdGRKZ09peGlIa09jbWxZOVQ5RUNtUTE5dmJ5dktKVzE3c0djTmhqbjdPSzYteUtjRWw3NzRic2RSMFNSMXp2QU1maXRhMDlrSHlxaWFtMlhGQWNONGtTVGFaTlljRQ?oc=5",
    "categoria": "juros"
@@ -110,13 +290,25 @@
    "categoria": "credito"
   },
   {
+   "id": "3bbef387e8d9",
+   "titulo": "CMN autoriza instituições financeiras a contratar linha de crédito para compor dívidas para liquidação/amortização de operações de crédito rural",
+   "fonte": "www.gov.br",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797544308,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeDlOSDZ2TDlOdjU1OC0yUUNWY2lEbDZEeDVqRDV6b3Ayb003V2hQUGJfbnRpMW5hYk5nSGgxYzE1bUU1R1R6bXVTaDlmck95ZDB3Vm5PckcxZVc5eVBTOU5Zc1Vuc25scjRSZ3FyVVhIM3JtMzdfTXZ2MDA0TXJlSmpjVUVORUdnQTlzTUxSbTMwSlBZQU4wdWxlblJ1MVBqWXdGelZ5M0g4ckRHS1I1SUROTFdteW5FdHotbE9HeTFLckd0MXFKYmR0MVNicG5Vb1gtRWYwT184ejVmTnc3VmJuVnJTRVRVc0tpeU51endkcHczQkN0YUVuM1lLc2ItWTV5QmpMcVoxaTVZT0UyNlZjWHF6THAzaElKakp3WVo1XzA5aUNVTkw1OXU2VFRFekFkOWdpS0IzUklyTjl4UGJFdHk2Vk5oUVJLU0xDMFFRQQ?oc=5",
+   "categoria": "credito"
+  },
+  {
    "id": "6cc7b4c4c2c2",
    "titulo": "Novo ciclo do MCMV terá reajuste dos valores dos imóveis para faixas 1 e 2 e juros diferenciados nas faixas 3 e 4",
    "fonte": "www.gov.br",
    "via": "Google Notícias",
    "data": "2026-12-17",
    "data_br": "17/12/2026",
-   "ts": 1797543244,
+   "ts": 1797543240,
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13WTloWFVpUmpleEJpZmlYbmZrV21ZcWRUQzR4M0VqdWsyWkhRMy1rNU1rWnZvRXNXby1Ha3RUbUQ5X2s2RjBQNV83RGFDTnlqOTVBb3VrM0oyZy1ISXI1TEZHOWx2YnpLQzZCWFJTeGszdVM3eFBsbjF3cUI?oc=5",
    "categoria": "juros"
@@ -156,6 +348,30 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTEZvRU1DNnJxWXp0Q1MyTzVsVGQ5YnhMamxhM01oVmNSdHhsdEdubWc4WjBZeThiS2xFYUdtbjNEZzhELV9RbHQwcmtRWC1qcWRpbHRRTENtS0R4MktNMW9ZNjFsc1RxaV9HMlBKR1R1dzYwMk1JLXdESGtjOVprX1gtd0lkZzlhV1RKZ2J6b0JlSGNKUWhpbFl1cXFRWDFtRW9qTnZtWHM3cXpkakdoY2l6YmY0NkFuX3pGVHVEZTQ4NTYtYmVfN0pteVJ2V2hHdGRVaU9GRHNrM1JZZ2tqeG5DMWJaM2swZmJQZlhNMkQ5eW42eE50WWtsWWI1QWh6Z3pWdWFrcXlKSExRcDRRMGNGT01yQV9BbHhHRQ?oc=5",
    "categoria": "juros"
+  },
+  {
+   "id": "f8091b564925",
+   "titulo": "Mais de 34 mil fundos de investimento ao alcance de uma pergunta: Anbima integra IA à base de dados",
+   "fonte": "Estadão",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797532268,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZkd0M2t4RUhjbTJFYkFvbmxYaDBzelpQLXVaVU9OTW1JX21jODlTT21BdWhvdktnNkx5Y0RRQWk5S3RKNzdYa1RSVFZhaXJtNUZVR0syMmtpanQ2NHNTdU5LWkwwTnRFanNSano0SmNIV3N6Q3E5ZFp2a1RuSXJaZWFRUVlTekMwaWc5N3gxUWMwV3NVbUtPaEdmRFdnZ1lucV9BREJIaXhqUlFWMEtBdldOYXFBMEt5NzBZbUVXOTIyZXliZ1JGMVZLUTN3RmtRZDFYMEpodW1zTVA0WWNWdy1ncTgyOTZqVkZXONIB8gFBVV95cUxQczhNc3FiWXhwWXpYbUl3dFQzalJaV0pBOHgtREJiLUw3OGlWaGxVS2F1WnEzY1NiY05JbWh4aEtZSGFXZXE4X3NhMDBodmp0TnZXWFpzN0JPY3ZWWlRrWHRQWXBKdjZuOUZJZF9NU3J2bW05WUxYWlAxSTg0Wm0tSkcwcnJHRHJmMEoydzNJMHVRT2c0WGx2QkxhbHVlb1NxMFVRcjBHc3IxRTd5SmVTMUxjSzg3NEJuRTIxMFgxX0J6OGp1Y3lMS3EyUExrRXZnZll5d2F2dXVyWnd3Vlk1dnphSzJMRUh6YUh5Si10TWFNZw?oc=5",
+   "categoria": "financas"
+  },
+  {
+   "id": "54d29bbd4a5c",
+   "titulo": "Acordo Paulista renegocia R$ 70 bilhões em dívidas e beneficia 66 mil contribuintes",
+   "fonte": "agenciasp.sp.gov.br",
+   "via": "Google Notícias",
+   "data": "2026-12-17",
+   "data_br": "17/12/2026",
+   "ts": 1797525420,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTV9uLURpdDg1cWNQQl8xT00zbXhCWkFxSjEwU2FXdTMxSjdQNS16WnlDRWQwMWhwNm5LZ2pLQmR1UUxRMlExSjlPbElpN2VDUVRBX3dRa1NxR180ZTA0cXNQb2dhLWMxTmFjQ1hqemJacmxsRFV4ZU5laUZBZFpUcHQzLUFqT3NMQk1YTXYxeTBmZW9EbU5uQkhWR2lEWFF5Y29sdGRtT0FBRWI0Z09XOVd1OThqb2E0bVExdE1BUlZCWDBhOG41Z0tpcw?oc=5",
+   "categoria": "credito"
   },
   {
    "id": "9e337ef930f7",
@@ -302,42 +518,6 @@
    "categoria": "financas"
   },
   {
-   "id": "ea48268c754c",
-   "titulo": "Com crédito caro, empresas usam consórcio para investir e até montar holding",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-17",
-   "data_br": "17/12/2026",
-   "ts": 1797508800,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01cVBSMkpuaUtyZzJmbktzRGtRVHY3d2t4bEZvTVNjTXhNcXdwRVpzNkJsZThTQzV5b203WmVscEIxeEFfQXhvRVFvNGxibmtwSFc2R3JyeUoxcmYxMHl0Z1U0eS1PejkyYzZjR9IBckFVX3lxTE5DZnpvYmRhMG9XaHhBU3hCX3dqeUF4NkFwTERvWFdaX0hNNWlUUDVSYUJSWV9Hb2JQQXowV240MklGX0pyOXhvVkhHYTJ1THJNYVU0ZjRjb3NtR1o0WW1kTkNBenJUQUEwTFlBVEpsQVRVdw?oc=5",
-   "categoria": "consorcio"
-  },
-  {
-   "id": "6a469069dcd9",
-   "titulo": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-17",
-   "data_br": "17/12/2026",
-   "ts": 1797505318,
-   "trecho": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz…",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
-   "categoria": "financas"
-  },
-  {
-   "id": "202640509c8c",
-   "titulo": "Quanto custa financiar o carro mais barato do Brasil com a Selic a 13,75%",
-   "fonte": "Exame",
-   "via": "Google Notícias",
-   "data": "2026-12-17",
-   "data_br": "17/12/2026",
-   "ts": 1797494672,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGtYd2ZvNElUQ3pkYmowYk5nOWZ6TEFhZmlCOTRqWkhTVHozN2NzQ1Zfb3RfeFdadnR5N2piS2VvNlVuclg1MW1ZVm4yTFNacjAxUFUtVi1XcVNxNEZOemZoUW00UG9qX3E4TWZUVlo2ek5WbWdYQi02TmpuYzQyWGVRU1pldkpYMFFicTQ3MjdkcFBTQVFnQXdIQU5GdHlSYnJiNlA5Zy16dXo2amN3bG5OVQ?oc=5",
-   "categoria": "juros"
-  },
-  {
    "id": "beb1d9811838",
    "titulo": "Grupo 3RN Expande Negócios E Leva Tecnologia Ao Mercado De Crédito Consignado",
    "fonte": "Forbes Brasil",
@@ -350,16 +530,16 @@
    "categoria": "consignado"
   },
   {
-   "id": "24cc64c4f450",
-   "titulo": "Consumidores pagarão R$47,8 bilhões em subsídios na conta de energia elétrica em 2027; entenda",
-   "fonte": "g1 Economia",
-   "via": "",
-   "data": "2026-12-17",
-   "data_br": "17/12/2026",
-   "ts": 1797476400,
-   "trecho": "O orçamento da Conta de Desenvolvimento Energético (CDE) para 2027 prevê que os consumidores paguem R$ 47,8 bilhões em subsídios ao setor elétrico. 🔎A CDE é um dos principais…",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
-   "categoria": "financas"
+   "id": "ea48268c754c",
+   "titulo": "Com crédito caro, empresas usam consórcio para investir e até montar holding",
+   "fonte": "InfoMoney",
+   "via": "Google Notícias",
+   "data": "2026-12-16",
+   "data_br": "16/12/2026",
+   "ts": 1797471798,
+   "trecho": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01cVBSMkpuaUtyZzJmbktzRGtRVHY3d2t4bEZvTVNjTXhNcXdwRVpzNkJsZThTQzV5b203WmVscEIxeEFfQXhvRVFvNGxibmtwSFc2R3JyeUoxcmYxMHl0Z1U0eS1PejkyYzZjR9IBckFVX3lxTE5DZnpvYmRhMG9XaHhBU3hCX3dqeUF4NkFwTERvWFdaX0hNNWlUUDVSYUJSWV9Hb2JQQXowV240MklGX0pyOXhvVkhHYTJ1THJNYVU0ZjRjb3NtR1o0WW1kTkNBenJUQUEwTFlBVEpsQVRVdw?oc=5",
+   "categoria": "consorcio"
   },
   {
    "id": "f32f3f2f9e3a",
@@ -410,102 +590,6 @@
    "categoria": "credito"
   },
   {
-   "id": "07284e869e38",
-   "titulo": "Educação financeira nas escolas",
-   "fonte": "FOLHAMAX",
-   "via": "Google Notícias",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797448800,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZV1JLQXRkOHZkMkJxMFAwQms3YzhOeVh6Q3E2eG0wVFl5aU9QWkJEMXpQazlwOFowSnhtZlZKWFlObldRY1lIRm1jaDRkdDdwV2JRelNyVzdYODBiRzVZdm5CbUV6X2pCNXRkX2hHRTlCcThfY045MF9pOA?oc=5",
-   "categoria": "financas"
-  },
-  {
-   "id": "67d718d4ec9e",
-   "titulo": "Endividamento e dificuldade de crédito lideram riscos para empresas em 2027, alertam conselheiros",
-   "fonte": "Estadão",
-   "via": "",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797446737,
-   "trecho": "",
-   "link": "https://www.estadao.com.br/economia/governanca/endividamento-credito-riscos-empresas-2027-conselheiros/",
-   "categoria": "credito"
-  },
-  {
-   "id": "025405fc86cf",
-   "titulo": "Projetos pedagógicos transformam arte e educação financeira em ações de solidariedade em Vilhena",
-   "fonte": "ro.gov.br",
-   "via": "Google Notícias",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797443390,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1BmT1BwbXBWMHNJUTNRaGk0UkJFa1F4YmpMRUR6TW1Va0JGaG9pUGs3TkZ3dUM1cjVXS1dvUjlRNlpqUllNY1JzdDJndGhJWkJNY3FXTHAtUUNTbTFpanhtN2UxLXlGcXgzaHRXdmhNXzhLREZXTnBzeDBJNk1zTUdUMGdDWWhwZkJ5MGMwLXY1blJDUmhQSTZQMWRoRHFGUzVoNG91ZXF1cFM0Tlg0aXVXYTJ0ZFZyTWYyd0M0akdzQQ?oc=5",
-   "categoria": "financas"
-  },
-  {
-   "id": "9b0639ff5374",
-   "titulo": "Selic e IPCA no mesmo ETF: como funciona o CDIB11",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "via": "Google Notícias",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797442120,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xMjUzYVZ3N0ZaZEdvUG5UbDRlbFRNNXJINGN4WkdTU05KNnJpVkpBM1pPQjYtbEdaRDlVMHVoc044cXlzUnhtRDRja1EweDJ4N2MtRG1oS2szTFUyMWZvb3dzaDVXandWYl94NTM3cDJtSi1NQi1sWDlSNVDSAYIBQVVfeXFMT2JMMVV0QTMxMXdydXlycGRxMWhDYWp1VWFYSnk4SHFpSVVubE1wWng5MC0tZzVNOWJIMFVJUXVJSTVta2lPWFRpSjd0WU5hN25CV200dWE4M2poSm94NXJPX3ZNM1N2M1g3c200Z0NfbGxZSHBnaGdwNFFwZTFkYWpUQQ?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "1407d4a769bf",
-   "titulo": "Santander muda de lado e vê na XP uma oportunidade antes da queda da Selic",
-   "fonte": "Estadão",
-   "via": "Google Notícias",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797436342,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUnQ3YTFNMDRsNWhhcXNfcXE2SUJUSjZSWFNISktsRXNTOG12VnR4S21SbWhOSzRxY3ZSTGg4NVBUU2ZaSWg4OW1sbENhWWJlSU43YXo3bUVoUXhzZkNfNHBScUxibXRZLVpVdHpZeFV1VGJ1V2lOcHlRdmJPeWVaaS1KaHlHaHJkM0pDTEw4dVpSWTJBMlhxalVleGlMUlZGQ1h4MEN1U09aa3BaaVJrNFpocHlCWXVzRTVGblFMTjFPb0NLTkdIMVJYRTM5Qndyd3c?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "5045c42a4aab",
-   "titulo": "Governo do Ceará lança Portal Impacta Territórios e amplia acesso ao crédito para negócios de impacto",
-   "fonte": "Governo do Estado do Ceará",
-   "via": "Google Notícias",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797431403,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOUpfWE9zZTlyQmNvOGFtYV9idGRPMWlHS091aEhudGZoOUtoX1dMMmNZVzNsMHB0WDV3S193d0ZDRWJ6bFFFdDBBcXYtOW5WVnF5alBFXzh5eVB5TUtyWThUX1R0dUVROTZnZDNkT2pUSkJoS3hxSU5xeWU4bjFfZE5Va0tnNFJTQTMyUUtsdzJZdFM4Rl9kUHJQUlltZ3FJcWFBRDRlVmFpaHhNU3dwSGs4LUJWYW40dnpWa0pvX3ltMkYwd1J0eXpNUGZMb2Rx?oc=5",
-   "categoria": "credito"
-  },
-  {
-   "id": "9f7adeebea1f",
-   "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
-   "fonte": "InfoMoney",
-   "via": "Google Notícias",
-   "data": "2026-12-16",
-   "data_br": "16/12/2026",
-   "ts": 1797411600,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGJibHAtbW51SzlNZTVqOF81eEtGeUlYOWR5a2h5WXFaMndJak5XbVBrRTVFRVUtSl9JMUNWVzhZQzdVelEzMEg2QTIwOTgwLTYwS2ZoN2o5TTR6TnFpUVFuTnRWN1Y5X3QxZnkzM2t3Z3BRUUZsQWlQVWQxbG50YzMtaWM5VUc4bzF5MmJiS3NQZmVtOE14UTFJQ0NiTXZOdktkYlUtc1k5SEk1cmgyTTczcGdUbmk0YUU4UzNBRWzSAcYBQVVfeXFMTlJZR3RxRmJkOXBVZHRJeWJkZHhqNkg0OUs0QnFVUWxIZE1LOTN4NExWSV9pMnlDWTB6Q1BWWWVIVmM5M2R4VkJ2OUd1Z2N5X2tmVXZIUU44RWF4TmdRYmhwYVBWcWVJSjFoNWRZZHc0ZWNxdWZ5SEVrcTMxWEN4SEplMHhucXRURHVVN3pQMlBhTG5jWVE5SEhmOFRncFNXcWZ4TUh1SDZTSzZ6ZVp4MHo1TjFISHhJOWJyekRmTTlkZENOaXlB?oc=5",
-   "categoria": "juros"
-  },
-  {
-   "id": "8890698b4838",
-   "titulo": "Seguradoras já pagam o dobro do que arrecadam com seguro de crédito",
-   "fonte": "Estadão",
-   "via": "",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797382800,
-   "trecho": "",
-   "link": "https://www.estadao.com.br/economia/coluna-da-broad/seguradoras-ja-pagam-o-dobro-do-que-arrecadam-com-seguro-de-credito/",
-   "categoria": "credito"
-  },
-  {
    "id": "4bfe038ff54b",
    "titulo": "Opinião - Bernardo Guimarães: R$ 200 bilhões de consignado em 20 meses",
    "fonte": "Folha de S.Paulo",
@@ -528,18 +612,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDFOWUNuVG5TY1g5TllhakpqNS1KNGZRZnFKTjhxRFR3NGdObFVTYXNlQ0dydXhHVnFDX1RrYnRzbzUzYW5JTU1SczU2VV9NNW83QWxsc010aEpBWFdtdmFDRkh0SmZEQmFySHZoaWdsbjFYWUlKZFZBeV81ZWRrXy00a09zcjFwZDRZSEVncFZzYVAwOURRVUl4VzR4REtITkdLNmhPazY?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "9dbe87b6a564",
-   "titulo": "ÁUDIO: Crédito do Bolsa Presença será realizado nesta terça-feira (15) | SECOM - Secretaria de Comunicação Social",
-   "fonte": "ba.gov.br",
-   "via": "Google Notícias",
-   "data": "2026-12-15",
-   "data_br": "15/12/2026",
-   "ts": 1797350284,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGZKUEVOVVFVNEhTZFV1VGlLM0tyb1I5ckZGNVFnWjdCU0pSTlR3N2RoQ21GTk94RXR0ZTQwRjRHSE9ub3BRd2tSUTlPLTFoVEpnRzlza1ZBS1hfZWxqRWFTU1FnVGZkVExnM09uTHhxMjA1UTFELXE2ZkxaNTVHdC1DMTF1NDV2MldrZS1qRjh2aGduWTFmUnlMTk5fVHRLUFlIZTd6dnF4VEtqcnhpMlhFY3h4dUFiRkNPbmczbXNPUQ?oc=5",
-   "categoria": "credito"
   },
   {
    "id": "1fa0781d2a1a",
@@ -566,18 +638,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "80d4302373d2",
-   "titulo": "Crédito do Bolsa Presença será realizado nesta terça-feira (15) | SEC - Secretaria de Educação",
-   "fonte": "ba.gov.br",
-   "via": "Google Notícias",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797278630,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTgxRWQzb016MHRnbkliejVDa2Rkeng3VzZncTNFSE9fZldvMHlwcUQtcmRyVzVweUYtZUkxVTY2X1FiVVh3aW5ybS1ISWotQWZPNWdNN3RNYU9MMnJEN2U4em16dmhMTVpYeVNfQS1aTklvZTV5ams4cncxZnFGY0lwV0NzN1NBSUNrMG5ocXNYNmp5bU1Jc1lOLTdtcDU0RUV4dzNRbUZzWjdLUmhiNQ?oc=5",
-   "categoria": "credito"
-  },
-  {
    "id": "646d09e45aba",
    "titulo": "Credcesta: o que é cartão consignado citado em delação sobre Jaques Wagner",
    "fonte": "UOL Notícias",
@@ -588,18 +648,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONUpDNUNEaU9WLXVWSF9YSWNvUFdzQ2VtOERRczNLQ0x0Z2xna1BFX3p0UWdHUDhWR015c09abHZHU2JFd1N5V3RKRlh0LXo1MjhMTnBMUHlHazlDeUp1a0lNV0RGMWwzOGtzM3VXYjRKQlNmbnFHSGNIMjBULVFKa01ybF9xWWJLc0NJbEtpRzhEWmQ0RkNfU05vTi03X3V3NTd6T01STTBsU1lrMnlndlhsNGxEdXNEYlo5WU94QUpiM1Y2S1FpSUoxSGpJZ1JLYkd1YXdvLWJvd21lalFSa2VySUxXdFk?oc=5",
    "categoria": "consignado"
-  },
-  {
-   "id": "ddeda180aa2d",
-   "titulo": "Fernanda Machiaveli aborda crédito para agricultura familiar, reforma agrária e autonomia das mulheres rurais no “Bom Dia, Ministra”",
-   "fonte": "www.gov.br",
-   "via": "Google Notícias",
-   "data": "2026-12-14",
-   "data_br": "14/12/2026",
-   "ts": 1797265200,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMC14c2l4N3pEejJwdWlzX1FWLURSRWpocmx3RFQ3VkpaUU9YOFpjVXAzZkV2OFBVZTM3ejFxR1pTRVZBY3ROc3RDdUdHaE1SV3VDT3V6ODJxYVFBUUJqa1ZPbnRVSUVpQ2FJTGd1ZmNoWllKbjFIaUlzamZFVEZaMGFXWmp2Z2JRM2RqNFhXcXBBSW1KQ2UxbVdiQTQ2SDBaUFZiNFNQbGNjUUJXRjJ1djRqNk5OUERvN3M3bDduVVM3Nl81b0FjMFlIcFZlQkdfUUJ0S1N4ZzFDbFNGd05vbWZKRWtUWVNYU19nTEJZSkhWNFNCSFZJRkhwN2xiOEV1YVVySg?oc=5",
-   "categoria": "credito"
   },
   {
    "id": "41fb0821ae0a",
@@ -662,18 +710,6 @@
    "categoria": "consignado"
   },
   {
-   "id": "b9e5b94386f7",
-   "titulo": "Daycoval negocia US$ 450 milhões com o Banco Mundial para consignado",
-   "fonte": "VEJA",
-   "via": "Google Notícias",
-   "data": "2026-12-11",
-   "data_br": "11/12/2026",
-   "ts": 1797004807,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEZ6SU03OFdmeV9SY0dyWlZTdFQ5NGFBRm1FaDJnRmVqTDU1dHAyRnpINGVNblVMekZsTWZ0VUVEMS12SlFxeGxpaFFKTDhCNFhsMk5KdkgzR2QzNUktN0Utb2o5UzF0aGg1dWF5U2FmWlZxSXlPclotc0ZJa09ySEpldW5UTXdoVEdJVjRnNFVtZDI2aWtiVklmaENzWjhXMXVDeldR?oc=5",
-   "categoria": "consignado"
-  },
-  {
    "id": "0287a59c525e",
    "titulo": "Jeitto passa de R$ 75 mi em consórcios em menos de um ano",
    "fonte": "Let's Money",
@@ -696,18 +732,6 @@
    "trecho": "",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWRkTVdqQ21JWW9ubFh0VXN5U1hGamZoY3hNMHR6ZnN0RHdJUnFUUXQtVG5ULVBrNnlSZ0FIZTRvRkIyVTl2TzdVLWtBVnJDNElLSjVleGV0czZRYXVualM1eFE3Qzl4dldqMlVNQ0FrWFkwcm44QnI5dFJFYmNmeE1zNktZUWRvdkVjaWNn?oc=5",
    "categoria": "consorcio"
-  },
-  {
-   "id": "99647745f953",
-   "titulo": "Servidor municipal do Rio, veja como contestar desconto indevido do cartão consignado",
-   "fonte": "Extra online",
-   "via": "Google Notícias",
-   "data": "2026-12-10",
-   "data_br": "10/12/2026",
-   "ts": 1796921701,
-   "trecho": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYld2T2pGejJzQ1cxV1pxbmZEQVMyZTlvUDdBZjJYbTBOaWZKV2tIcVBDOXZnaEx4RjJ1b3l4a1UtWi1DNm1ETkRzQTFWRDR2UzJaMFZfTUkyQ1lMUGpNQkVMNW1wQ2JhU3Fid0JOb1BIQ0Zud0d3Q2FfZzU0c1BPa0U0dVAwdkVYaUUwWjRhTGROMi0zSFBHaFY5dk9Camw5UXhXTlg0Um1uVjBqUmtuQi1XOWlaUGRkOVZ1ejVuZ0V6T3hIdjNYbjRmN1Y5VWVuZ1pBdFZiakRnbkV2VjZPU2pDWDJRWTNKd1NyMtIB-wFBVV95cUxPNXJCWENveWh1Mlc2MTc0UXpTWHd3LUZVR3NfQURGUkZKQnFWU1ZEVmRJSnJMY19YdF8zbHZ5SjV1VUtGUktVMWc2NFJXZmM5Rl9NRFE2ZmN6LXpyTDN2VFRYWktJZDZwUk9FdmRTSHA5TlFJNWFVV1R3Y0pfR3N6ZjliWE5YUUdzWF8xT200NmpMbjU5QlBXVEtCNEMyYTZJQTZUMHNOWmtORzduTHJsdllaUlRmaUtRay1kTksyakpqcWIxb1dESHVEeE5veW56c3VkSWkyRlQwWHJ6eWxnNk42QzhIMTF5UzlsdTlGM0duWS01MkRYZVpHYw?oc=5",
-   "categoria": "consignado"
   },
   {
    "id": "7824bb79fa8a",
@@ -775,7 +799,7 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 2
+   "itens": 4
   },
   {
    "fonte": "Google Notícias",
@@ -787,25 +811,25 @@
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 63
+   "itens": 62
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 19
+   "itens": 23
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 25
+   "itens": 20
   },
   {
    "fonte": "Google Notícias",
    "url": "Google Notícias RSS",
    "ok": true,
-   "itens": 12
+   "itens": 10
   },
   {
    "fonte": "Banco Central",
@@ -817,25 +841,25 @@
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "ok": true,
-   "itens": 2
+   "itens": 3
   },
   {
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/feed/",
    "ok": true,
-   "itens": 2
+   "itens": 0
   },
   {
    "fonte": "Estadão",
    "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/",
    "ok": true,
-   "itens": 2
+   "itens": 1
   },
   {
    "fonte": "g1 Economia",
    "url": "https://g1.globo.com/rss/g1/economia/",
    "ok": true,
-   "itens": 10
+   "itens": 12
   },
   {
    "fonte": "Agência Gov",

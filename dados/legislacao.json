@@ -1,6 +1,20 @@
 {
- "gerado_em": "23/12/2026 07:02",
+ "gerado_em": "24/12/2026 06:56",
  "itens": [
+  {
+   "id": "cam-2612016",
+   "casa": "Câmara dos Deputados",
+   "tipo": "proposicao",
+   "numero": "PL 1413/2026",
+   "titulo": "Institui a Política Nacional de Reestruturação Financeira das Famílias, com diretrizes para prevenção e tratamento do superendividamento, e dá outras providências.",
+   "autor": "Lucas Abrahao",
+   "situacao": "Aguardando Designação de Relator(a) (Publicação de Proposição, CCP)",
+   "data": "2026-03-25",
+   "ultima": "2026-12-23",
+   "tema": "credito",
+   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612016"
+  },
   {
    "id": "cam-2667220",
    "casa": "Câmara dos Deputados",
@@ -294,20 +308,6 @@
    "tema": "outros",
    "impacto": "Relação com consórcio ou crédito a avaliar.",
    "link": "https://www.bcb.gov.br/detalhenoticia/21360/nota"
-  },
-  {
-   "id": "cam-2612016",
-   "casa": "Câmara dos Deputados",
-   "tipo": "proposicao",
-   "numero": "PL 1413/2026",
-   "titulo": "Institui a Política Nacional de Reestruturação Financeira das Famílias, com diretrizes para prevenção e tratamento do superendividamento, e dá outras providências.",
-   "autor": "Lucas Abrahao",
-   "situacao": "Aguardando Designação de Relator(a) (Recebimento, CFT)",
-   "data": "2026-03-25",
-   "ultima": "2026-12-14",
-   "tema": "credito",
-   "impacto": "Pode mudar regras de crédito, financiamento ou tratamento do superendividamento.",
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612016"
   },
   {
    "id": "cam-2518124",
